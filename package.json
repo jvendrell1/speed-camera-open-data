@@ -8,7 +8,22 @@
   "engines": {
     "node": ">=22"
   },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./fixtures/*": "./test/fixtures/*"
+  },
+  "files": [
+    "dist",
+    "test/fixtures"
+  ],
   "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "tsc -p tsconfig.build.json",
     "build-dataset": "tsx src/build-dataset.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"

@@ -50,6 +50,22 @@ npm run build-dataset
 
 Requires Node.js 22 or later.
 
+### Use as a library
+
+The adapters are also importable, for example as a Git dependency pinned to a commit:
+
+```sh
+npm install github:jvendrell1/speed-camera-open-data#<commit>
+```
+
+```ts
+import { parseDgtDatex2 } from 'speed-camera-open-data';
+
+const { radars, rejected, publicationTime } = parseDgtDatex2(xml);
+```
+
+Installing from Git runs `prepare`, which compiles `dist/`. A synthetic test fixture is exported as `speed-camera-open-data/fixtures/dgt_datex2_v1_SYNTHETIC.xml`.
+
 ## Attribution
 
 When you use the data, credit the original publishers. For Spain, the required attribution is:
