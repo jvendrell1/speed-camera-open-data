@@ -11,14 +11,15 @@ import { fileURLToPath } from 'node:url';
 import { parseCatSct } from './adapters/esCatSct.js';
 import { parseDgtDatex2 } from './adapters/esDgtDatex2.js';
 import { parseMadCity } from './adapters/esMadCity.js';
+import { parseFrInterieur } from './adapters/frInterieur.js';
+import { downloadSource } from './fetch.js';
 import { toFeatureCollection, type RadarFeatureCollection } from './geojson.js';
 import { checkRecordCount } from './safety.js';
-import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, type SourceInfo } from './sources.js';
+import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, FR_INTERIEUR, type SourceInfo } from './sources.js';
 import type { AdapterResult, RejectedRecord } from './types.js';
 
 const DATA_DIR = new URL('../data/', import.meta.url);
 const MANIFEST = new URL('manifest.json', DATA_DIR);
-const USER_AGENT = 'speed-camera-open-data (+https://github.com/jvendrell1/speed-camera-open-data)';
 
 interface ManifestEntry {
   id: string;
@@ -37,6 +38,10 @@ interface ManifestEntry {
   recordCount: number;
   countsByType: Record<string, number>;
   rejected: RejectedRecord[];
+  /** Valid records deliberately left out (e.g. overseas territories). */
+  excluded: RejectedRecord[];
+  /** The file actually downloaded, when sourceUrl is a catalogue API. */
+  resolvedUrl?: string;
 }
 
 interface Manifest {
@@ -49,6 +54,7 @@ const ADAPTERS: Array<{ source: SourceInfo; parse: (body: string) => AdapterResu
   { source: ES_DGT, parse: parseDgtDatex2 },
   { source: ES_CAT_SCT, parse: parseCatSct },
   { source: ES_MAD_CITY, parse: parseMadCity },
+  { source: FR_INTERIEUR, parse: parseFrInterieur },
 ];
 
 async function readJson<T>(url: URL): Promise<T | undefined> {
@@ -59,11 +65,6 @@ async function readJson<T>(url: URL): Promise<T | undefined> {
   }
 }
 
-async function fetchText(url: string): Promise<string> {
-  const res = await fetch(url, { headers: { 'user-agent': USER_AGENT }, signal: AbortSignal.timeout(120_000) });
-  if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
-  return res.text();
-}
 
 const json = (v: unknown) => `${JSON.stringify(v, null, 2)}\n`;
 
@@ -76,7 +77,10 @@ async function main(): Promise<number> {
   for (const { source, parse } of ADAPTERS) {
     const fileUrl = new URL(source.output, DATA_DIR);
     try {
-      const result = parse(await fetchText(source.url));
+      const download = await downloadSource(source.url);
+      const result = parse(download.body);
+      if (!result.publicationTime && download.publicationTime) result.publicationTime = download.publicationTime;
+      const excluded = result.excluded ?? [];
       const collection = toFeatureCollection(result.radars);
       const previous = await readJson<RadarFeatureCollection>(fileUrl);
 
@@ -89,7 +93,8 @@ async function main(): Promise<number> {
       const dataChanged =
         json(previous) !== json(collection) ||
         old?.publicationTime !== (result.publicationTime ?? null) ||
-        json(old?.rejected) !== json(result.rejected);
+        json(old?.rejected) !== json(result.rejected) ||
+        json(old?.excluded ?? []) !== json(excluded);
 
       console.log(
         `${source.id}: ${collection.features.length} records ${JSON.stringify(countsByType)}, ` +
@@ -97,6 +102,7 @@ async function main(): Promise<number> {
           (dataChanged ? '' : ' (unchanged)'),
       );
       for (const r of result.rejected) console.log(`  rejected ${r.sourceRecordId}: ${r.reason}`);
+      if (excluded.length > 0) console.log(`  excluded ${excluded.length}: ${[...new Set(excluded.map((e) => e.reason))].join('; ')}`);
       if (dataChanged || !old) await writeFile(fileUrl, json(collection));
       const entry: ManifestEntry = {
         id: source.id,
@@ -115,6 +121,8 @@ async function main(): Promise<number> {
         recordCount: collection.features.length,
         countsByType,
         rejected: result.rejected,
+        excluded,
+        ...(download.resolvedUrl !== source.url ? { resolvedUrl: download.resolvedUrl } : {}),
       };
       if (json(entry) !== json(old)) {
         entries.set(source.id, entry);

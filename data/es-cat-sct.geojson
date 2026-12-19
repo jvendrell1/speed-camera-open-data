@@ -30,6 +30,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-26",
           "PK": "69,729",
@@ -68,6 +70,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-26",
           "PK": "74,64",
@@ -106,6 +110,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-26",
           "PK": "82,641",
@@ -144,6 +150,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "445,35",
@@ -182,6 +190,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "477,4",
@@ -220,6 +230,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "510",
@@ -258,6 +270,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "522,046",
@@ -296,6 +310,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "524",
@@ -334,6 +350,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "534,15",
@@ -372,6 +390,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "539,2-545,1",
@@ -410,6 +430,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "545,1-539,2",
@@ -448,6 +470,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "560,25",
@@ -486,6 +510,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "570,3",
@@ -524,6 +550,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "579,4",
@@ -562,6 +590,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "597,45",
@@ -600,6 +630,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "602,75",
@@ -638,6 +670,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "603,2",
@@ -676,6 +710,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "608,2",
@@ -714,6 +750,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "609,075",
@@ -752,6 +790,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-2",
           "PK": "707,467",
@@ -790,6 +830,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-7",
           "PK": "1159-1163",
@@ -828,6 +870,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "A-7",
           "PK": "1163-1159",
@@ -866,6 +910,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-2",
           "PK": "154,85",
@@ -904,6 +950,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-2",
           "PK": "164,967",
@@ -942,6 +990,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-2",
           "PK": "173,857",
@@ -980,6 +1030,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-7",
           "PK": "164",
@@ -1018,6 +1070,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-7",
           "PK": "294,48",
@@ -1056,6 +1110,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-7",
           "PK": "308,608",
@@ -1094,6 +1150,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-7",
           "PK": "337,045",
@@ -1132,6 +1190,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "AP-7",
           "PK": "343-325",
@@ -1170,6 +1230,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-124",
           "PK": "4,7",
@@ -1208,6 +1270,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-140",
           "PK": "3,12",
@@ -1246,6 +1310,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-20",
           "PK": "18,1",
@@ -1284,6 +1350,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-20",
           "PK": "21,5",
@@ -1322,6 +1390,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-23",
           "PK": "11,65",
@@ -1360,6 +1430,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-23",
           "PK": "3,35",
@@ -1398,6 +1470,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-23",
           "PK": "4,76",
@@ -1436,6 +1510,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "B-23",
           "PK": "9,26",
@@ -1474,6 +1550,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "BV-1248",
           "PK": "4",
@@ -1512,6 +1590,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "BV-1433",
           "PK": "2,01",
@@ -1550,6 +1630,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "BV-1435",
           "PK": "9,57",
@@ -1588,6 +1670,8 @@
         "speed_limit_kmh": 50,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "BV-1462",
           "PK": "6,567",
@@ -1626,6 +1710,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "BV-2113",
           "PK": "1,432",
@@ -1664,6 +1750,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "BV-5001",
           "PK": "11,596",
@@ -1702,6 +1790,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "BV-5001",
           "PK": "7,89",
@@ -1740,6 +1830,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-12",
           "PK": "120,26",
@@ -1778,6 +1870,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-12",
           "PK": "14,259",
@@ -1816,6 +1910,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-12",
           "PK": "144,96",
@@ -1854,6 +1950,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-12",
           "PK": "147,509",
@@ -1892,6 +1990,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-12",
           "PK": "21,411",
@@ -1930,6 +2030,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-12",
           "PK": "30,719",
@@ -1968,6 +2070,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-12",
           "PK": "65,729",
@@ -2006,6 +2110,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-13",
           "PK": "27,925",
@@ -2044,6 +2150,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-13",
           "PK": "89,686",
@@ -2082,6 +2190,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-1412a",
           "PK": "19,3",
@@ -2120,6 +2230,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-1412a",
           "PK": "39,873",
@@ -2158,6 +2270,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-1412a",
           "PK": "41,618",
@@ -2196,6 +2310,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-1412a",
           "PK": "53,235",
@@ -2234,6 +2350,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-1413a",
           "PK": "2,4",
@@ -2272,6 +2390,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "120,628",
@@ -2310,6 +2430,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "124,7-134,3",
@@ -2348,6 +2470,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "13,916",
@@ -2386,6 +2510,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "134,3-124,8",
@@ -2424,6 +2550,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "154,33",
@@ -2462,6 +2590,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "161,016",
@@ -2500,6 +2630,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "20,029",
@@ -2538,6 +2670,8 @@
         "speed_limit_kmh": 60,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "28,15",
@@ -2576,6 +2710,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-14",
           "PK": "4,35",
@@ -2614,6 +2750,8 @@
         "speed_limit_kmh": 50,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-155",
           "PK": "10,35",
@@ -2652,6 +2790,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-155",
           "PK": "14,7",
@@ -2690,6 +2830,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-15",
           "PK": "24,238",
@@ -2728,6 +2870,8 @@
         "speed_limit_kmh": 110,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "11,85-8,325",
@@ -2766,6 +2910,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "113,555",
@@ -2804,6 +2950,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "51,088",
@@ -2842,6 +2990,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "51,183",
@@ -2880,6 +3030,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "63,29",
@@ -2918,6 +3070,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "68,294",
@@ -2956,6 +3110,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "78",
@@ -2994,6 +3150,8 @@
         "speed_limit_kmh": 110,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "8,675-11,22",
@@ -3032,6 +3190,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-16",
           "PK": "94,219",
@@ -3070,6 +3230,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-17",
           "PK": "42,662",
@@ -3108,6 +3270,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-17",
           "PK": "42,717",
@@ -3146,6 +3310,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-17",
           "PK": "7,9",
@@ -3184,6 +3350,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-244",
           "PK": "22,113",
@@ -3222,6 +3390,8 @@
         "speed_limit_kmh": 50,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-245",
           "PK": "4,067",
@@ -3260,6 +3430,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-251",
           "PK": "12,28",
@@ -3298,6 +3470,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-251",
           "PK": "5,156",
@@ -3336,6 +3510,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-25",
           "PK": "111,635",
@@ -3374,6 +3550,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-25",
           "PK": "128,724",
@@ -3412,6 +3590,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-25",
           "PK": "143,359",
@@ -3450,6 +3630,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-25",
           "PK": "162,76",
@@ -3488,6 +3670,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-25",
           "PK": "180,551",
@@ -3526,6 +3710,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-25",
           "PK": "230,075",
@@ -3564,6 +3750,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-26",
           "PK": "30,613",
@@ -3602,6 +3790,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-26",
           "PK": "8,45",
@@ -3640,6 +3830,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-26",
           "PK": "89,335",
@@ -3678,6 +3870,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31a",
           "PK": "366",
@@ -3716,6 +3910,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31b",
           "PK": "8,235",
@@ -3754,6 +3950,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "137,457",
@@ -3792,6 +3990,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "150,4-157,0",
@@ -3830,6 +4030,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "157,0-150,4",
@@ -3868,6 +4070,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "186,068",
@@ -3906,6 +4110,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "186,84",
@@ -3944,6 +4150,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "191,207",
@@ -3982,6 +4190,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "194,688",
@@ -4020,6 +4230,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "212,2-215",
@@ -4058,6 +4270,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "214,8-211,4",
@@ -4096,6 +4310,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "312,787",
@@ -4134,6 +4350,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "319,775",
@@ -4172,6 +4390,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "336,13",
@@ -4210,6 +4430,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-31",
           "PK": "376,51",
@@ -4248,6 +4470,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-32 nord",
           "PK": "85",
@@ -4286,6 +4510,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-32 sud",
           "PK": "48,085",
@@ -4324,6 +4550,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-32",
           "PK": "50,07",
@@ -4362,6 +4590,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-32",
           "PK": "51,97",
@@ -4400,6 +4630,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-32",
           "PK": "53,777",
@@ -4438,6 +4670,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-32",
           "PK": "9,17",
@@ -4476,6 +4710,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-33",
           "PK": "80,048",
@@ -4514,6 +4750,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-35",
           "PK": "29,15",
@@ -4552,6 +4790,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-35",
           "PK": "52,1",
@@ -4590,6 +4830,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-35",
           "PK": "69,887",
@@ -4628,6 +4870,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-35",
           "PK": "91,2",
@@ -4666,6 +4910,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-37z",
           "PK": "71,485",
@@ -4704,6 +4950,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-37",
           "PK": "3,2",
@@ -4742,6 +4990,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-38",
           "PK": "1,635",
@@ -4780,6 +5030,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "15,297",
@@ -4818,6 +5070,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "18,52",
@@ -4856,6 +5110,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "25,5",
@@ -4894,6 +5150,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "27",
@@ -4932,6 +5190,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "3,89",
@@ -4970,6 +5230,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "39,129",
@@ -5008,6 +5270,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "53,74",
@@ -5046,6 +5310,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-55",
           "PK": "68,193",
@@ -5084,6 +5350,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58cc",
           "PK": "1,8 -3,0",
@@ -5122,6 +5390,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58cc",
           "PK": "3,0 -1,8",
@@ -5160,6 +5430,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "14,97-13,49",
@@ -5198,6 +5470,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "15,726",
@@ -5236,6 +5510,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "25,38",
@@ -5274,6 +5550,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "26,85",
@@ -5312,6 +5590,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "29,27",
@@ -5350,6 +5630,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "29,8",
@@ -5388,6 +5670,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "30,95",
@@ -5426,6 +5710,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "38,15",
@@ -5464,6 +5750,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-58",
           "PK": "5,89",
@@ -5502,6 +5790,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-59",
           "PK": "11,05",
@@ -5540,6 +5830,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-59",
           "PK": "15,354",
@@ -5578,6 +5870,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-59",
           "PK": "19,014",
@@ -5616,6 +5910,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-59",
           "PK": "37,365",
@@ -5654,6 +5950,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-60",
           "PK": "3,364",
@@ -5692,6 +5990,8 @@
         "speed_limit_kmh": 120,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-60",
           "PK": "3,413",
@@ -5730,6 +6030,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-63",
           "PK": "10,778",
@@ -5768,6 +6070,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-63",
           "PK": "21,194",
@@ -5806,6 +6110,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-63",
           "PK": "4,1",
@@ -5844,6 +6150,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-63",
           "PK": "4,8",
@@ -5882,6 +6190,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-65",
           "PK": "17,22-12,43",
@@ -5920,6 +6230,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-65",
           "PK": "22,613",
@@ -5958,6 +6270,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-65",
           "PK": "6,662",
@@ -5996,6 +6310,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-66",
           "PK": "15,88-24,69",
@@ -6034,6 +6350,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-66",
           "PK": "24,69-15,89",
@@ -6072,6 +6390,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-66",
           "PK": "38,107",
@@ -6110,6 +6430,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-66",
           "PK": "38,147",
@@ -6148,6 +6470,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-66",
           "PK": "5,57",
@@ -6186,6 +6510,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "C-66",
           "PK": "54,117",
@@ -6224,6 +6550,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "GI-512",
           "PK": "2,69",
@@ -6262,6 +6590,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "GI-552",
           "PK": "13,345",
@@ -6300,6 +6630,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "GI-623",
           "PK": "6,249",
@@ -6338,6 +6670,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "GI-682",
           "PK": "18,468",
@@ -6376,6 +6710,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "GI-682",
           "PK": "3,55",
@@ -6414,6 +6750,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "L-200",
           "PK": "1,733",
@@ -6452,6 +6790,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "L-310",
           "PK": "13,81",
@@ -6490,6 +6830,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "L-310",
           "PK": "5,403",
@@ -6528,6 +6870,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-141a",
           "PK": "108,811",
@@ -6566,6 +6910,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-150",
           "PK": "15,555",
@@ -6604,6 +6950,8 @@
         "speed_limit_kmh": 40,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-150",
           "PK": "3,318",
@@ -6642,6 +6990,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-230",
           "PK": "130,157",
@@ -6680,6 +7030,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-230",
           "PK": "150,5-156",
@@ -6718,6 +7070,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-230",
           "PK": "156-150,5",
@@ -6756,6 +7110,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-230",
           "PK": "186,7",
@@ -6794,6 +7150,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-230",
           "PK": "27,505",
@@ -6832,6 +7190,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-240",
           "PK": "118,16",
@@ -6870,6 +7230,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-240",
           "PK": "15,7",
@@ -6908,6 +7270,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-240",
           "PK": "39,638",
@@ -6946,6 +7310,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-240",
           "PK": "53,188",
@@ -6984,6 +7350,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-240",
           "PK": "71,95",
@@ -7022,6 +7390,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-240",
           "PK": "80,475",
@@ -7060,6 +7430,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-260",
           "PK": "121,497",
@@ -7098,6 +7470,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-260",
           "PK": "199,075",
@@ -7136,6 +7510,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-260",
           "PK": "209,105",
@@ -7174,6 +7550,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-260",
           "PK": "233,302",
@@ -7212,6 +7590,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-260",
           "PK": "26,32",
@@ -7250,6 +7630,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-260",
           "PK": "50",
@@ -7288,6 +7670,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "687,863",
@@ -7326,6 +7710,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "709,5-713,8",
@@ -7364,6 +7750,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "713,8-709,5",
@@ -7402,6 +7790,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "716,6-719,5",
@@ -7440,6 +7830,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "719,5-716,6",
@@ -7478,6 +7870,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "736,539",
@@ -7516,6 +7910,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "761",
@@ -7554,6 +7950,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "769-771,67",
@@ -7592,6 +7990,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-2",
           "PK": "771,67-769",
@@ -7630,6 +8030,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1068,355",
@@ -7668,6 +8070,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1074-1079",
@@ -7706,6 +8110,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1079-1074",
@@ -7744,6 +8150,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1084,318",
@@ -7782,6 +8190,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1091,842",
@@ -7820,6 +8230,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1104,766",
@@ -7858,6 +8270,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1125,327",
@@ -7896,6 +8310,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1137,838",
@@ -7934,6 +8350,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1176,25",
@@ -7972,6 +8390,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1200,703",
@@ -8010,6 +8430,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1208,271",
@@ -8048,6 +8470,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1226,862",
@@ -8086,6 +8510,8 @@
         "speed_limit_kmh": 60,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-340",
           "PK": "1242,245",
@@ -8124,6 +8550,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-420a",
           "PK": "879,314",
@@ -8162,6 +8590,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-420",
           "PK": "825,428",
@@ -8200,6 +8630,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-420",
           "PK": "856,97",
@@ -8238,6 +8670,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-420",
           "PK": "862,945",
@@ -8276,6 +8710,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-II",
           "PK": "453,514",
@@ -8314,6 +8750,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-II",
           "PK": "636,415",
@@ -8352,6 +8790,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-II",
           "PK": "642,608",
@@ -8390,6 +8830,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-II",
           "PK": "648,355",
@@ -8428,6 +8870,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-II",
           "PK": "657,9",
@@ -8466,6 +8910,8 @@
         "speed_limit_kmh": 60,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "N-II",
           "PK": "665,159",
@@ -8504,6 +8950,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "T-11",
           "PK": "2,337",
@@ -8542,6 +8990,8 @@
         "speed_limit_kmh": 100,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "T-11",
           "PK": "5,87",
@@ -8580,6 +9030,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "T-310",
           "PK": "2,8",
@@ -8618,6 +9070,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "T-310",
           "PK": "9,296",
@@ -8656,6 +9110,8 @@
         "speed_limit_kmh": 70,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "TP-2031",
           "PK": "4,766",
@@ -8694,6 +9150,8 @@
         "speed_limit_kmh": 90,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "TP-2125",
           "PK": "4,795",
@@ -8732,6 +9190,8 @@
         "speed_limit_kmh": 80,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": {
           "Via": "TV-3141",
           "PK": "5,224",

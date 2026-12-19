@@ -13,7 +13,7 @@
       "attribution": "Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit",
       "file": "data/es-cat-sct.geojson",
       "notes": "The file states no update date, record ids, directions or device types; publicationTime is therefore null and ids are derived from road, PK and coordinates. Original values are kept unchanged in `original`. Records whose published coordinates are not valid UTM 31N are listed as rejected, not corrected. A PK range (e.g. \"539,2-545,1\") may indicate an average-speed section; such records are published as fixed points with the range kept in `original`.",
-      "fetchedAt": "2026-12-19T15:10:02.028Z",
+      "fetchedAt": "2026-12-19T15:21:12.522Z",
       "publicationTime": null,
       "recordCount": 230,
       "countsByType": {
@@ -88,7 +88,8 @@
           "sourceRecordId": "N-2|758,8-751,3|468220401|467652113",
           "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
         }
-      ]
+      ],
+      "excluded": []
     },
     {
       "id": "es_dgt_datex2",
@@ -101,14 +102,15 @@
       "attribution": "Contains data from Dirección General de Tráfico (DGT), CC BY",
       "file": "data/es-dgt.geojson",
       "notes": null,
-      "fetchedAt": "2026-12-19T15:09:27.400Z",
+      "fetchedAt": "2026-12-19T15:21:12.444Z",
       "publicationTime": "2025-12-18T09:56:52.406+01:00",
       "recordCount": 737,
       "countsByType": {
         "section": 47,
         "fixed": 690
       },
-      "rejected": []
+      "rejected": [],
+      "excluded": []
     },
     {
       "id": "es_mad_city",
@@ -121,14 +123,452 @@
       "attribution": "Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0",
       "file": "data/es-mad-city.geojson",
       "notes": "One record per camera (per lane where lanes are listed). Sections give the exit camera, with the start point when published. Directions are free text (\"Sentido\") and kept as direction_name. The publisher states no update frequency.",
-      "fetchedAt": "2026-12-19T15:09:29.426Z",
+      "fetchedAt": "2026-12-19T15:21:15.893Z",
       "publicationTime": null,
       "recordCount": 36,
       "countsByType": {
         "fixed": 27,
         "section": 9
       },
-      "rejected": []
+      "rejected": [],
+      "excluded": []
+    },
+    {
+      "id": "fr_interieur_fixed",
+      "country": "FR",
+      "publisher": "Ministère de l'Intérieur, France",
+      "dataset": "Liste des radars fixes en France (data.gouv.fr)",
+      "sourceUrl": "https://www.data.gouv.fr/api/1/datasets/6712583387af110196942793/",
+      "licence": "Licence Ouverte / Open Licence 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "attribution": "Ministère de l'Intérieur, Liste des radars fixes en France (data.gouv.fr), Licence Ouverte 2.0",
+      "file": "data/fr-radars.geojson",
+      "notes": "Metropolitan France and Corsica only: records in overseas territories are counted in `excluded` and left out. publicationTime is the last-modified date of the CSV resource on data.gouv.fr. Device codes (ETF, ETD, ETT, ETU, ETVM, ETFR, ETPN) are kept in device_type. ETVM (average speed) gives a single point, not start and end. French law restricts how a driving aid may signal camera positions to drivers.",
+      "fetchedAt": "2026-12-19T15:21:16.545Z",
+      "publicationTime": "2025-12-30T13:42:47.222000+00:00",
+      "recordCount": 3206,
+      "countsByType": {
+        "fixed": 2575,
+        "section": 66,
+        "red_light": 496,
+        "level_crossing": 69
+      },
+      "rejected": [],
+      "excluded": [
+        {
+          "sourceRecordId": "789",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "3153",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "4763",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "6676",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "6811",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "6814",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "7136",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "8575",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "8635",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "8637",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "8640",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "8641",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50005",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50006",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50007",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50008",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50009",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50010",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50011",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50015",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50018",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50020",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50022",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50023",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50026",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50028",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50029",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50030",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50031",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50032",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50033",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50037",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50051",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50052",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50054",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50055",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50060",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50092",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50202",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50204",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50210",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50231",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50235",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50236",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50238",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50239",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50241",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50242",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50243",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50244",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50245",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50246",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50247",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50251",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50255",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50258",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50259",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50260",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50261",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50268",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50272",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50279",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50280",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50281",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50284",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50285",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50294",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50296",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50299",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50307",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50308",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50309",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50310",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50311",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50312",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50313",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50316",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50318",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50319",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50401",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50403",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50404",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50405",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50406",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50408",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50409",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50414",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50418",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50419",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50420",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50421",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50422",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50424",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50425",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50438",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50439",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50447",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50448",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50449",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50461",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50475",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50479",
+          "reason": "outside metropolitan France (overseas territory)"
+        },
+        {
+          "sourceRecordId": "50483",
+          "reason": "outside metropolitan France (overseas territory)"
+        }
+      ],
+      "resolvedUrl": "https://static.data.gouv.fr/resources/liste-des-radars-fixes-en-france/20251230-134204/jeu-de-donnees-liste-des-radars-fixes-en-france-12-2025.csv"
     }
   ]
 }
