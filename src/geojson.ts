@@ -48,6 +48,8 @@ export function toFeatureCollection(radars: readonly Radar[]): RadarFeatureColle
         speed_limit_kmh: r.speedLimitKmh ?? null,
         lane: r.lane ?? null,
         location_name: r.locationName ?? null,
+        device_type: r.deviceType ?? null,
+        in_service_since: r.inServiceSince ?? null,
         original: r.original ?? null,
       },
     };

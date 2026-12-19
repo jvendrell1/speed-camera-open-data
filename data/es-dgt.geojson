@@ -30,6 +30,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -62,6 +64,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -94,6 +98,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -126,6 +132,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -158,6 +166,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -190,6 +200,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -222,6 +234,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -254,6 +268,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -286,6 +302,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -318,6 +336,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -350,6 +370,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -382,6 +404,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -414,6 +438,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -446,6 +472,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -478,6 +506,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -510,6 +540,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -542,6 +574,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -574,6 +608,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -606,6 +642,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -638,6 +676,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -670,6 +710,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -702,6 +744,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -734,6 +778,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -766,6 +812,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -798,6 +846,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -830,6 +880,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -862,6 +914,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -894,6 +948,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -926,6 +982,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -958,6 +1016,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -990,6 +1050,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1022,6 +1084,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1054,6 +1118,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1086,6 +1152,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1118,6 +1186,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1150,6 +1220,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1182,6 +1254,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1214,6 +1288,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1246,6 +1322,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1278,6 +1356,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1310,6 +1390,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1342,6 +1424,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1374,6 +1458,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1406,6 +1492,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1438,6 +1526,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1470,6 +1560,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1502,6 +1594,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1534,6 +1628,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1566,6 +1662,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1598,6 +1696,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1630,6 +1730,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1662,6 +1764,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1694,6 +1798,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1726,6 +1832,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1758,6 +1866,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1790,6 +1900,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1822,6 +1934,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1854,6 +1968,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1886,6 +2002,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1918,6 +2036,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1950,6 +2070,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -1982,6 +2104,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2014,6 +2138,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2046,6 +2172,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2078,6 +2206,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2110,6 +2240,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2142,6 +2274,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2174,6 +2308,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2206,6 +2342,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2238,6 +2376,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2270,6 +2410,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2302,6 +2444,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2334,6 +2478,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2366,6 +2512,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2398,6 +2546,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2430,6 +2580,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2462,6 +2614,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2494,6 +2648,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2526,6 +2682,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2558,6 +2716,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2590,6 +2750,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2622,6 +2784,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2654,6 +2818,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2686,6 +2852,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2718,6 +2886,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2750,6 +2920,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2782,6 +2954,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2814,6 +2988,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2846,6 +3022,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2878,6 +3056,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2910,6 +3090,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2942,6 +3124,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -2974,6 +3158,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3006,6 +3192,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3038,6 +3226,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3070,6 +3260,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3102,6 +3294,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3134,6 +3328,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3166,6 +3362,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3198,6 +3396,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3230,6 +3430,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3262,6 +3464,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3294,6 +3498,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3326,6 +3532,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3358,6 +3566,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3390,6 +3600,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3422,6 +3634,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3454,6 +3668,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3486,6 +3702,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3518,6 +3736,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3550,6 +3770,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3582,6 +3804,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3614,6 +3838,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3646,6 +3872,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3678,6 +3906,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3710,6 +3940,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3742,6 +3974,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3774,6 +4008,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3806,6 +4042,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3838,6 +4076,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3870,6 +4110,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3902,6 +4144,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3934,6 +4178,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3966,6 +4212,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -3998,6 +4246,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4030,6 +4280,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4062,6 +4314,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4094,6 +4348,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4126,6 +4382,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4158,6 +4416,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4190,6 +4450,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4222,6 +4484,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4254,6 +4518,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4286,6 +4552,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4318,6 +4586,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4350,6 +4620,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4382,6 +4654,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4414,6 +4688,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4446,6 +4722,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4478,6 +4756,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4510,6 +4790,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4542,6 +4824,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4574,6 +4858,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4606,6 +4892,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4638,6 +4926,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4670,6 +4960,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4702,6 +4994,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4734,6 +5028,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4766,6 +5062,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4798,6 +5096,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4830,6 +5130,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4862,6 +5164,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4894,6 +5198,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4926,6 +5232,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4958,6 +5266,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -4990,6 +5300,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5022,6 +5334,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5054,6 +5368,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5086,6 +5402,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5118,6 +5436,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5150,6 +5470,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5182,6 +5504,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5214,6 +5538,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5246,6 +5572,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5278,6 +5606,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5310,6 +5640,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5342,6 +5674,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5374,6 +5708,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5406,6 +5742,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5438,6 +5776,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5470,6 +5810,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5502,6 +5844,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5534,6 +5878,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5566,6 +5912,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5598,6 +5946,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5630,6 +5980,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5662,6 +6014,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5694,6 +6048,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5726,6 +6082,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5758,6 +6116,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5790,6 +6150,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5822,6 +6184,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5854,6 +6218,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5886,6 +6252,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5918,6 +6286,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5950,6 +6320,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -5982,6 +6354,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6014,6 +6388,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6046,6 +6422,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6078,6 +6456,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6110,6 +6490,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6142,6 +6524,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6174,6 +6558,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6206,6 +6592,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6238,6 +6626,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6270,6 +6660,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6302,6 +6694,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6334,6 +6728,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6366,6 +6762,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6398,6 +6796,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6430,6 +6830,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6462,6 +6864,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6494,6 +6898,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6526,6 +6932,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6558,6 +6966,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6590,6 +7000,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6622,6 +7034,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6654,6 +7068,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6686,6 +7102,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6718,6 +7136,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6750,6 +7170,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6782,6 +7204,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6814,6 +7238,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6846,6 +7272,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6878,6 +7306,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6910,6 +7340,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6942,6 +7374,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -6974,6 +7408,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7006,6 +7442,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7038,6 +7476,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7070,6 +7510,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7102,6 +7544,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7134,6 +7578,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7166,6 +7612,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7198,6 +7646,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7230,6 +7680,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7262,6 +7714,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7294,6 +7748,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7326,6 +7782,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7358,6 +7816,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7390,6 +7850,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7422,6 +7884,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7454,6 +7918,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7486,6 +7952,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7518,6 +7986,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7550,6 +8020,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7582,6 +8054,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7614,6 +8088,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7646,6 +8122,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7678,6 +8156,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7710,6 +8190,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7742,6 +8224,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7774,6 +8258,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7806,6 +8292,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7838,6 +8326,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7870,6 +8360,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7902,6 +8394,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7934,6 +8428,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7966,6 +8462,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -7998,6 +8496,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8030,6 +8530,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8062,6 +8564,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8094,6 +8598,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8126,6 +8632,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8158,6 +8666,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8190,6 +8700,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8222,6 +8734,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8254,6 +8768,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8286,6 +8802,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8318,6 +8836,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8350,6 +8870,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8382,6 +8904,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8414,6 +8938,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8446,6 +8972,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8478,6 +9006,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8510,6 +9040,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8542,6 +9074,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8574,6 +9108,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8606,6 +9142,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8638,6 +9176,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8670,6 +9210,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8702,6 +9244,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8734,6 +9278,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8766,6 +9312,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8798,6 +9346,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8830,6 +9380,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8862,6 +9414,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8894,6 +9448,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8926,6 +9482,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8958,6 +9516,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -8990,6 +9550,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9022,6 +9584,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9054,6 +9618,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9086,6 +9652,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9118,6 +9686,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9150,6 +9720,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9182,6 +9754,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9214,6 +9788,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9246,6 +9822,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9278,6 +9856,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9310,6 +9890,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9342,6 +9924,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9374,6 +9958,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9406,6 +9992,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9438,6 +10026,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9470,6 +10060,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9502,6 +10094,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9534,6 +10128,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9566,6 +10162,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9598,6 +10196,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9630,6 +10230,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9662,6 +10264,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9694,6 +10298,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9726,6 +10332,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9758,6 +10366,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9790,6 +10400,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9822,6 +10434,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9854,6 +10468,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9886,6 +10502,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9918,6 +10536,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9950,6 +10570,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -9982,6 +10604,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10014,6 +10638,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10046,6 +10672,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10078,6 +10706,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10110,6 +10740,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10142,6 +10774,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10174,6 +10808,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10206,6 +10842,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10238,6 +10876,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10270,6 +10910,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10302,6 +10944,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10334,6 +10978,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10366,6 +11012,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10398,6 +11046,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10430,6 +11080,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10462,6 +11114,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10494,6 +11148,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10526,6 +11182,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10558,6 +11216,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10590,6 +11250,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10622,6 +11284,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10654,6 +11318,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10686,6 +11352,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10718,6 +11386,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10750,6 +11420,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10782,6 +11454,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10814,6 +11488,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10846,6 +11522,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10878,6 +11556,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10910,6 +11590,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10942,6 +11624,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -10974,6 +11658,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11006,6 +11692,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11038,6 +11726,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11070,6 +11760,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11102,6 +11794,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11134,6 +11828,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11166,6 +11862,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11198,6 +11896,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11230,6 +11930,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11262,6 +11964,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11294,6 +11998,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11326,6 +12032,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11358,6 +12066,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11390,6 +12100,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11422,6 +12134,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11454,6 +12168,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11486,6 +12202,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11518,6 +12236,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11550,6 +12270,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11582,6 +12304,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11614,6 +12338,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11646,6 +12372,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11678,6 +12406,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11710,6 +12440,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11742,6 +12474,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11774,6 +12508,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11806,6 +12542,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11838,6 +12576,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11870,6 +12610,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11902,6 +12644,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11934,6 +12678,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11966,6 +12712,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -11998,6 +12746,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12030,6 +12780,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12062,6 +12814,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12094,6 +12848,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12126,6 +12882,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12158,6 +12916,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12190,6 +12950,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12222,6 +12984,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12254,6 +13018,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12286,6 +13052,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12318,6 +13086,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12350,6 +13120,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12382,6 +13154,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12414,6 +13188,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12446,6 +13222,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12478,6 +13256,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12510,6 +13290,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12542,6 +13324,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12574,6 +13358,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12606,6 +13392,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12638,6 +13426,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12670,6 +13460,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12702,6 +13494,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12734,6 +13528,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12766,6 +13562,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12798,6 +13596,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12830,6 +13630,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12862,6 +13664,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12894,6 +13698,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12926,6 +13732,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12958,6 +13766,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -12990,6 +13800,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13022,6 +13834,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13054,6 +13868,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13086,6 +13902,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13118,6 +13936,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13150,6 +13970,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13182,6 +14004,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13214,6 +14038,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13246,6 +14072,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13278,6 +14106,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13310,6 +14140,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13342,6 +14174,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13374,6 +14208,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13406,6 +14242,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13438,6 +14276,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13470,6 +14310,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13502,6 +14344,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13534,6 +14378,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13566,6 +14412,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13598,6 +14446,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13630,6 +14480,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13662,6 +14514,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13694,6 +14548,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13726,6 +14582,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13758,6 +14616,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13790,6 +14650,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13822,6 +14684,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13854,6 +14718,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13886,6 +14752,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13918,6 +14786,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13950,6 +14820,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -13982,6 +14854,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14014,6 +14888,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14046,6 +14922,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14078,6 +14956,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14110,6 +14990,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14142,6 +15024,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14174,6 +15058,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14206,6 +15092,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14238,6 +15126,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14270,6 +15160,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14302,6 +15194,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14334,6 +15228,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14366,6 +15262,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14398,6 +15296,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14430,6 +15330,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14462,6 +15364,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14494,6 +15398,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14526,6 +15432,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14558,6 +15466,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14590,6 +15500,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14622,6 +15534,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14654,6 +15568,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14686,6 +15602,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14718,6 +15636,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14750,6 +15670,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14782,6 +15704,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14814,6 +15738,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14846,6 +15772,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14878,6 +15806,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14910,6 +15840,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14942,6 +15874,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -14974,6 +15908,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15006,6 +15942,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15038,6 +15976,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15070,6 +16010,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15102,6 +16044,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15134,6 +16078,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15166,6 +16112,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15198,6 +16146,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15230,6 +16180,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15262,6 +16214,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15294,6 +16248,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15326,6 +16282,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15358,6 +16316,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15390,6 +16350,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15422,6 +16384,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15454,6 +16418,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15486,6 +16452,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15518,6 +16486,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15550,6 +16520,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15582,6 +16554,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15614,6 +16588,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15646,6 +16622,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15678,6 +16656,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15710,6 +16690,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15742,6 +16724,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15774,6 +16758,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15806,6 +16792,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15838,6 +16826,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15870,6 +16860,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15902,6 +16894,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15934,6 +16928,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15966,6 +16962,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -15998,6 +16996,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16030,6 +17030,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16062,6 +17064,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16094,6 +17098,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16126,6 +17132,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16158,6 +17166,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16190,6 +17200,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16222,6 +17234,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16254,6 +17268,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16286,6 +17302,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16318,6 +17336,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16350,6 +17370,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16382,6 +17404,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16414,6 +17438,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16446,6 +17472,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16478,6 +17506,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16510,6 +17540,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16542,6 +17574,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16574,6 +17608,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16606,6 +17642,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16638,6 +17676,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16670,6 +17710,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16702,6 +17744,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16734,6 +17778,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16766,6 +17812,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16798,6 +17846,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16830,6 +17880,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16862,6 +17914,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16894,6 +17948,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16926,6 +17982,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16958,6 +18016,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -16990,6 +18050,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17022,6 +18084,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17054,6 +18118,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17086,6 +18152,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17118,6 +18186,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17150,6 +18220,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17182,6 +18254,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17214,6 +18288,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17246,6 +18322,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17278,6 +18356,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17310,6 +18390,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17342,6 +18424,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17374,6 +18458,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17406,6 +18492,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17438,6 +18526,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17470,6 +18560,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17502,6 +18594,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17534,6 +18628,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17566,6 +18662,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17598,6 +18696,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17630,6 +18730,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17662,6 +18764,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17694,6 +18798,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17726,6 +18832,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17758,6 +18866,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17790,6 +18900,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17822,6 +18934,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17854,6 +18968,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17886,6 +19002,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17918,6 +19036,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17950,6 +19070,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -17982,6 +19104,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18014,6 +19138,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18046,6 +19172,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18078,6 +19206,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18110,6 +19240,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18142,6 +19274,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18174,6 +19308,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18206,6 +19342,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18238,6 +19376,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18270,6 +19410,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18302,6 +19444,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18334,6 +19478,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18366,6 +19512,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18398,6 +19546,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18430,6 +19580,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18462,6 +19614,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18494,6 +19648,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18526,6 +19682,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18558,6 +19716,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18590,6 +19750,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18622,6 +19784,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18654,6 +19818,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18686,6 +19852,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18718,6 +19886,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18750,6 +19920,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18782,6 +19954,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18814,6 +19988,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18846,6 +20022,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18878,6 +20056,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18910,6 +20090,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18942,6 +20124,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -18974,6 +20158,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19006,6 +20192,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19038,6 +20226,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19070,6 +20260,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19102,6 +20294,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19134,6 +20328,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19166,6 +20362,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19198,6 +20396,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19230,6 +20430,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19262,6 +20464,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19294,6 +20498,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19326,6 +20532,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19358,6 +20566,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19390,6 +20600,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19422,6 +20634,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19454,6 +20668,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19486,6 +20702,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19518,6 +20736,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19550,6 +20770,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19582,6 +20804,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19614,6 +20838,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19646,6 +20872,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19678,6 +20906,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19710,6 +20940,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19742,6 +20974,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19774,6 +21008,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19806,6 +21042,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19838,6 +21076,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19870,6 +21110,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19902,6 +21144,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19934,6 +21178,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19966,6 +21212,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -19998,6 +21246,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20030,6 +21280,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20062,6 +21314,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20094,6 +21348,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20126,6 +21382,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20158,6 +21416,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20190,6 +21450,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20222,6 +21484,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20254,6 +21518,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20286,6 +21552,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20318,6 +21586,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20350,6 +21620,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20382,6 +21654,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20414,6 +21688,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20446,6 +21722,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20478,6 +21756,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20510,6 +21790,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20542,6 +21824,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20574,6 +21858,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20606,6 +21892,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20638,6 +21926,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20670,6 +21960,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20702,6 +21994,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20734,6 +22028,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20766,6 +22062,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20798,6 +22096,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20830,6 +22130,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20862,6 +22164,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20894,6 +22198,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20926,6 +22232,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20958,6 +22266,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -20990,6 +22300,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21022,6 +22334,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21054,6 +22368,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21086,6 +22402,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21118,6 +22436,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21150,6 +22470,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21182,6 +22504,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21214,6 +22538,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21246,6 +22572,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21278,6 +22606,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21310,6 +22640,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21342,6 +22674,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21374,6 +22708,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21406,6 +22742,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21438,6 +22776,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21470,6 +22810,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21502,6 +22844,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21534,6 +22878,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21566,6 +22912,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21598,6 +22946,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21630,6 +22980,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21662,6 +23014,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21694,6 +23048,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21726,6 +23082,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21758,6 +23116,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21790,6 +23150,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21822,6 +23184,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21854,6 +23218,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21886,6 +23252,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21918,6 +23286,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21950,6 +23320,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -21982,6 +23354,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22014,6 +23388,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22046,6 +23422,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22078,6 +23456,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22116,6 +23496,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22154,6 +23536,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22192,6 +23576,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22230,6 +23616,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22268,6 +23656,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22306,6 +23696,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22344,6 +23736,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22382,6 +23776,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22420,6 +23816,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22458,6 +23856,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22496,6 +23896,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22534,6 +23936,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22572,6 +23976,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22610,6 +24016,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22648,6 +24056,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22686,6 +24096,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22724,6 +24136,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22762,6 +24176,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22800,6 +24216,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22838,6 +24256,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22876,6 +24296,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22914,6 +24336,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22952,6 +24376,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -22990,6 +24416,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23028,6 +24456,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23066,6 +24496,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23104,6 +24536,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23142,6 +24576,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23180,6 +24616,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23218,6 +24656,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23256,6 +24696,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23294,6 +24736,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23332,6 +24776,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23370,6 +24816,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23408,6 +24856,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23446,6 +24896,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23484,6 +24936,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23522,6 +24976,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23560,6 +25016,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23598,6 +25056,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23636,6 +25096,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23674,6 +25136,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23712,6 +25176,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23750,6 +25216,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23788,6 +25256,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23826,6 +25296,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     },
@@ -23864,6 +25336,8 @@
         "speed_limit_kmh": null,
         "lane": null,
         "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
         "original": null
       }
     }

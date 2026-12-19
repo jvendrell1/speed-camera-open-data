@@ -57,4 +57,22 @@ export const ES_MAD_CITY: SourceInfo = {
     'Directions are free text ("Sentido") and kept as direction_name. The publisher states no update frequency.',
 };
 
-export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY];
+export const FR_INTERIEUR: SourceInfo = {
+  id: 'fr_interieur_fixed',
+  country: 'FR',
+  publisher: "Ministère de l'Intérieur, France",
+  dataset: 'Liste des radars fixes en France (data.gouv.fr)',
+  // Dataset API: the CSV resource changes name with each release, so the newest one is looked up here.
+  url: 'https://www.data.gouv.fr/api/1/datasets/6712583387af110196942793/',
+  licence: 'Licence Ouverte / Open Licence 2.0',
+  licenceUrl: 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/',
+  attribution: "Ministère de l'Intérieur, Liste des radars fixes en France (data.gouv.fr), Licence Ouverte 2.0",
+  output: 'fr-radars.geojson',
+  notes:
+    'Metropolitan France and Corsica only: records in overseas territories are counted in `excluded` and left out. ' +
+    'publicationTime is the last-modified date of the CSV resource on data.gouv.fr. ' +
+    'Device codes (ETF, ETD, ETT, ETU, ETVM, ETFR, ETPN) are kept in device_type. ETVM (average speed) gives a single point, not start and end. ' +
+    'French law restricts how a driving aid may signal camera positions to drivers.',
+};
+
+export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY, FR_INTERIEUR];

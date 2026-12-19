@@ -5,8 +5,10 @@ export type CountryCode = 'ES' | 'FR';
  * - `fixed`: a fixed point where a speed camera can operate (in Spain, a roadside
  *   cabin: not every cabin holds a camera at all times).
  * - `section`: average-speed enforcement between a start and an end point.
+ * - `red_light`: red-light camera.
+ * - `level_crossing`: camera at a railway level crossing.
  */
-export type RadarType = 'fixed' | 'section';
+export type RadarType = 'fixed' | 'section' | 'red_light' | 'level_crossing';
 
 export type Direction = 'positive' | 'negative' | 'both' | 'unknown';
 
@@ -42,6 +44,10 @@ export interface Radar {
   lane?: string;
   /** Human-readable location as published. */
   locationName?: string;
+  /** The publisher's device type code, e.g. "ETF" (France). */
+  deviceType?: string;
+  /** Date the device entered service (ISO 8601 date), when published. */
+  inServiceSince?: string;
   /**
    * The publisher's own field values for this record, unchanged, for sources whose
    * licence asks that the content not be altered. Normalised fields are derived from these.
@@ -61,4 +67,6 @@ export interface AdapterResult {
   radars: Radar[];
   /** Records that could not be normalised. Never dropped silently. */
   rejected: RejectedRecord[];
+  /** Valid records deliberately left out of scope (e.g. overseas territories), with a reason. */
+  excluded?: RejectedRecord[];
 }

@@ -7,6 +7,7 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | [`data/es-dgt.geojson`](data/es-dgt.geojson) | Spain, national road network (DGT): fixed cameras and average-speed sections |
 | [`data/es-cat-sct.geojson`](data/es-cat-sct.geojson) | Spain, Catalonia (Servei Català de Trànsit): fixed cameras |
 | [`data/es-mad-city.geojson`](data/es-mad-city.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): fixed cameras and average-speed sections |
+| [`data/fr-radars.geojson`](data/fr-radars.geojson) | Metropolitan France (Ministère de l'Intérieur): speed, average-speed, red-light and level-crossing cameras |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
 
 ## Sources
@@ -16,16 +17,17 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | Spain | Dirección General de Tráfico (DGT) | [Radares fijos DGT, DATEX II](https://nap.dgt.es/datex2/dgt/PredefinedLocationsPublication/radares/content.xml) via the [National Access Point](https://nap.dgt.es/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Declared hourly; checked every 6 h | ✅ Published |
 | Spain (Catalonia) | Servei Català de Trànsit, Generalitat de Catalunya | [Radars fixos de Catalunya](https://analisi.transparenciacatalunya.cat/d/re3y-fftf) ([file](https://transit.gencat.cat/web/.content/documents/seguretat_viaria/radars.txt)) | [Llicència oberta d'ús d'informació - Catalunya](https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies) | Declared daily; no date in the file | ✅ Published |
 | Spain (Madrid city) | Ayuntamiento de Madrid | [Radares fijos y móviles](https://datos.madrid.es/dataset/300049-0-radares-fijos-moviles) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Not stated | ✅ Published |
-| France | Ministère de l'Intérieur | [Liste des radars fixes en France](https://www.data.gouv.fr/) (CSV) | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) | About once a year | 🔜 Next adapter |
+| France (metropolitan) | Ministère de l'Intérieur | [Liste des radars fixes en France](https://www.data.gouv.fr/datasets/liste-des-radars-fixes-en-france) (CSV; the newest file is found through the data.gouv.fr API) | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) | About once a year; checked every 6 h | ✅ Published |
 
-Only openly licensed sources are included. **Portugal** and the **Basque Country** are intentionally excluded until their reuse terms are confirmed in writing. Other Spanish regional and municipal open datasets may be added later. Source-specific caveats are in the `notes` field of the manifest.
+Only openly licensed sources are included. French overseas territories are left out for now; their records are counted in the manifest's `excluded`. **Portugal** and the **Basque Country** are intentionally excluded until their reuse terms are confirmed in writing. Other Spanish regional and municipal open datasets may be added later. Source-specific caveats are in the `notes` field of the manifest.
 
 ## Data model
 
 GeoJSON follows [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946) (`[longitude, latitude]`, WGS 84).
 
 - **Fixed cameras** (`type: "fixed"`) are `Point`s. In Spain these are roadside cabins: a cabin does not hold a working camera at all times.
-- **Average-speed sections** (`type: "section"`) are `LineString`s from section start to section end.
+- **Average-speed sections** (`type: "section"`) are `LineString`s from section start to section end. France publishes a single point per section, so French sections are `Point`s.
+- **Red-light** (`type: "red_light"`) and **level-crossing** (`type: "level_crossing"`) cameras are `Point`s (France).
 
 | Property | Meaning |
 | --- | --- |
@@ -38,7 +40,8 @@ GeoJSON follows [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946) (`[longitude,
 | `province`, `road_category` | As published |
 | `speed_limit_kmh` | Posted limit at the camera, when the publisher gives it |
 | `lane`, `location_name` | Lane(s) and location description, as published (Madrid) |
-| `original` | The publisher's field values, unchanged (Catalonia, Madrid) |
+| `device_type`, `in_service_since` | Publisher's device code and service date (France: ETF, ETD, ETT, ETU = speed; ETVM = average speed; ETFR = red light; ETPN = level crossing) |
+| `original` | The publisher's field values, unchanged (Catalonia, Madrid, France) |
 | `source`, `source_record_id` | Source id (see the manifest) and the publisher's record id |
 
 Feature ids are `<source>:<source_record_id>` and stable across refreshes.
@@ -82,6 +85,8 @@ When you use the data, credit the original publishers. The required attributions
 > Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit
 
 > Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0
+
+> Ministère de l'Intérieur, Liste des radars fixes en France (data.gouv.fr), Licence Ouverte 2.0, with the date of the last update given in the manifest's `publicationTime`
 
 The Catalan licence also asks reusers not to alter or distort the information and to state its last update date. This repository keeps the original values in `original`; the publisher's file states no update date, so the manifest gives the fetch time instead.
 
