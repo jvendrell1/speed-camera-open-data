@@ -1,0 +1,1823 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "es_mad_city:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67433808,
+          40.47934148
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "1",
+        "enforcement_point": [
+          -3.67433808,
+          40.47934148
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 0.5,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo carril 4",
+        "location_name": "M-30, ENTRADA DE LA A-1, SENTIDO PUENTE DE VENTAS P.K. 0,500",
+        "original": {
+          "Nº RADAR": "1",
+          "Ubicacion": "M-30, ENTRADA DE LA A-1, SENTIDO PUENTE DE VENTAS P.K. 0,500",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "00NC50",
+          "PK": "0+500",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 4",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "442843.00",
+          "Y (WGS84)": "4481180.00",
+          "Longitud": "-3.67433808",
+          "Latitud": "40.47934148",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69499826,
+          40.38678654
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "10",
+        "enforcement_point": [
+          -3.69499826,
+          40.38678654
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 13.25,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo carril 3",
+        "location_name": "ENTRADA TÚNEL M-30, DESDE NUDO SUR HACIA PTE. DE LOS FRANCESES",
+        "original": {
+          "Nº RADAR": "10",
+          "Ubicacion": "ENTRADA TÚNEL M-30, DESDE NUDO SUR HACIA PTE. DE LOS FRANCESES",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "13NL25",
+          "PK": "13+250",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.69499826",
+          "Latitud": "40.38678654",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.699691,
+          40.39118
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "11",
+        "enforcement_point": [
+          -3.699691,
+          40.39118
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 13.86,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 1",
+        "location_name": "TÚNEL M-30, SENTIDO NUDO SUR - PTE. DE LOS FRANCESES, (GTA. LEGAZPI - Pº STA. Mª DE LA CABEZA)",
+        "original": {
+          "Nº RADAR": "11",
+          "Ubicacion": "TÚNEL M-30, SENTIDO NUDO SUR - PTE. DE LOS FRANCESES, (GTA. LEGAZPI - Pº STA. Mª DE LA CABEZA)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "13NL86",
+          "PK": "13+860",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 1",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.699691",
+          "Latitud": "40.39118",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.703274,
+          40.394924
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "12",
+        "enforcement_point": [
+          -3.703274,
+          40.394924
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 14.2,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 3",
+        "location_name": "TÚNEL BYPASS, SENTIDO A-3 A PTE. FRANCESES, (GTA. LEGAZPI - Pº STA. Mª DE LA CABEZA)",
+        "original": {
+          "Nº RADAR": "12",
+          "Ubicacion": "TÚNEL BYPASS, SENTIDO A-3 A PTE. FRANCESES, (GTA. LEGAZPI - Pº STA. Mª DE LA CABEZA)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "14NC20",
+          "PK": "14+200",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.703274",
+          "Latitud": "40.394924",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71017703,
+          40.39052318
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "13",
+        "enforcement_point": [
+          -3.71017703,
+          40.39052318
+        ],
+        "section_length_m": null,
+        "road": "PASEO DE SANTA MARIA DE LA CABEZA",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "ENTRADA",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Todos",
+        "location_name": "PASEO DE STA. Mª DE LA CABEZA Nº 115, ENTRADA",
+        "original": {
+          "Nº RADAR": "13",
+          "Ubicacion": "PASEO DE STA. Mª DE LA CABEZA Nº 115, ENTRADA",
+          "Carretara o vial": "PASEO DE SANTA MARIA DE LA CABEZA",
+          "UBICACIÓN Calle 30": "",
+          "PK": "115",
+          "Sentido": "ENTRADA",
+          "Tipo": "Fijo",
+          "Carril": "Todos",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "439726.00",
+          "Y (WGS84)": "4471345.00",
+          "Longitud": "-3.71017703",
+          "Latitud": "40.39052318",
+          "Velocidad límite": "50",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.708108,
+          40.39657
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "14",
+        "enforcement_point": [
+          -3.708108,
+          40.39657
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 14.74,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 1",
+        "location_name": "TÚNEL BYPASS, SENTIDO A3 A PTE. DE LOS FRANCESES, (ENLACE Pº STA. Mª DE LA CABEZA)",
+        "original": {
+          "Nº RADAR": "14",
+          "Ubicacion": "TÚNEL BYPASS, SENTIDO A3 A PTE. DE LOS FRANCESES, (ENLACE Pº STA. Mª DE LA CABEZA)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "14NC74",
+          "PK": "14+740",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 1",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.708108",
+          "Latitud": "40.39657",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.709684,
+          40.397139
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "15",
+        "enforcement_point": [
+          -3.709684,
+          40.397139
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 15.01,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 3",
+        "location_name": "TÚNEL BYPASS, SENTIDO A3 A PTE. DE LOS FRANCESES, (Pº STA. Mª DE LA CABEZA - GTA. PIRÁMIDES)",
+        "original": {
+          "Nº RADAR": "15",
+          "Ubicacion": "TÚNEL BYPASS, SENTIDO A3 A PTE. DE LOS FRANCESES, (Pº STA. Mª DE LA CABEZA - GTA. PIRÁMIDES)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "15NL01",
+          "PK": "15+010",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.709684",
+          "Latitud": "40.397139",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.722988,
+          40.403114
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "16",
+        "enforcement_point": [
+          -3.722988,
+          40.403114
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 16.53,
+        "direction": "unknown",
+        "direction_name": "Calzada exterior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo multicarril",
+        "location_name": "TÚNEL M-30, SENTIDO PTE. DE LOS FRANCESES - A3 (PTE. SAN ISIDRO - GTA. MARQUÉS DE VADILLO)",
+        "original": {
+          "Nº RADAR": "16",
+          "Ubicacion": "TÚNEL M-30, SENTIDO PTE. DE LOS FRANCESES - A3 (PTE. SAN ISIDRO - GTA. MARQUÉS DE VADILLO)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "16XC53",
+          "PK": "16+530",
+          "Sentido": "Calzada exterior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo multicarril",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.722988",
+          "Latitud": "40.403114",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.721414,
+          40.40939
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "17",
+        "enforcement_point": [
+          -3.721414,
+          40.40939
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 17.17,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 1",
+        "location_name": "TÚNEL M-30, SENTIDO NUDO SUR - PTE. DE LOS FRANCESES, (PASADA SALIDA VIRGEN DEL PUERTO)",
+        "original": {
+          "Nº RADAR": "17",
+          "Ubicacion": "TÚNEL M-30, SENTIDO NUDO SUR - PTE. DE LOS FRANCESES, (PASADA SALIDA VIRGEN DEL PUERTO)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "17NC17",
+          "PK": "17+170",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 1",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.721414",
+          "Latitud": "40.40939",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.731092,
+          40.41389
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "18",
+        "enforcement_point": [
+          -3.731092,
+          40.41389
+        ],
+        "section_length_m": null,
+        "road": "A5",
+        "km": 4.15,
+        "direction": "unknown",
+        "direction_name": "Entrada de Madrid",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 1",
+        "location_name": "TÚNEL AVDA. DE PORTUGAL, SENTIDO M-30",
+        "original": {
+          "Nº RADAR": "18",
+          "Ubicacion": "TÚNEL AVDA. DE PORTUGAL, SENTIDO M-30",
+          "Carretara o vial": "A5",
+          "UBICACIÓN Calle 30": "04FT15",
+          "PK": "4+150",
+          "Sentido": "Entrada de Madrid",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 1",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.731092",
+          "Latitud": "40.41389",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73102,
+          40.413797
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "19",
+        "enforcement_point": [
+          -3.73102,
+          40.413797
+        ],
+        "section_length_m": null,
+        "road": "A5",
+        "km": 4.15,
+        "direction": "unknown",
+        "direction_name": "Entrada de Madrid",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 4",
+        "location_name": "TÚNEL AVDA. DE PORTUGAL, SENTIDO M-30",
+        "original": {
+          "Nº RADAR": "19",
+          "Ubicacion": "TÚNEL AVDA. DE PORTUGAL, SENTIDO M-30",
+          "Carretara o vial": "A5",
+          "UBICACIÓN Calle 30": "04FT15",
+          "PK": "4+150",
+          "Sentido": "Entrada de Madrid",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 4",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.73102",
+          "Latitud": "40.413797",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67429089,
+          40.47934175
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "2",
+        "enforcement_point": [
+          -3.67429089,
+          40.47934175
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 0.5,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo carril 5",
+        "location_name": "M-30, ENTRADA DE LA A-1, SENTIDO PUENTE DE VENTAS P.K. 0,500",
+        "original": {
+          "Nº RADAR": "2",
+          "Ubicacion": "M-30, ENTRADA DE LA A-1, SENTIDO PUENTE DE VENTAS P.K. 0,500",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "00NC50",
+          "PK": "0+500",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 5",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "442847.00",
+          "Y (WGS84)": "4481180.00",
+          "Longitud": "-3.67429089",
+          "Latitud": "40.47934175",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74545156,
+          40.40744539
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "20",
+        "enforcement_point": [
+          -3.74545156,
+          40.40744539
+        ],
+        "section_length_m": null,
+        "road": "A5",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Salida",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 3",
+        "location_name": "A-5 PK 4,000, SALIDA",
+        "original": {
+          "Nº RADAR": "20",
+          "Ubicacion": "A-5 PK 4,000, SALIDA",
+          "Carretara o vial": "A5",
+          "UBICACIÓN Calle 30": "",
+          "PK": "4",
+          "Sentido": "Salida",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "436748.00",
+          "Y (WGS84)": "4473248.00",
+          "Longitud": "-3.74545156",
+          "Latitud": "40.40744539",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.727663,
+          40.422937
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "21",
+        "enforcement_point": [
+          -3.727663,
+          40.422937
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 19.06,
+        "direction": "unknown",
+        "direction_name": "Calzada exterior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 1",
+        "location_name": "ENTRADA TÚNEL EN MARQUÉS DE MONISTROL, P.K. 19,060",
+        "original": {
+          "Nº RADAR": "21",
+          "Ubicacion": "ENTRADA TÚNEL EN MARQUÉS DE MONISTROL, P.K. 19,060",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "19XC06",
+          "PK": "19+060",
+          "Sentido": "Calzada exterior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 1",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.727663",
+          "Latitud": "40.422937",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.727724,
+          40.422839
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "22",
+        "enforcement_point": [
+          -3.727724,
+          40.422839
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 19.06,
+        "direction": "unknown",
+        "direction_name": "Calzada exterior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 4",
+        "location_name": "ENTRADA TÚNEL EN MARQUÉS DE MONISTROL, P.K. 19,060",
+        "original": {
+          "Nº RADAR": "22",
+          "Ubicacion": "ENTRADA TÚNEL EN MARQUÉS DE MONISTROL, P.K. 19,060",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "19XC06",
+          "PK": "19+060",
+          "Sentido": "Calzada exterior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 4",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.727724",
+          "Latitud": "40.422839",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73482875,
+          40.42763957
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "23",
+        "enforcement_point": [
+          -3.73482875,
+          40.42763957
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 19.9,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 3",
+        "location_name": "M-30 MARQUÉS DE MONISTROL, SENTIDO PTE. DE LOS FRANCESES (PTE. DEL REY - PTE. FRANCESES) P.K. 19,800",
+        "original": {
+          "Nº RADAR": "23",
+          "Ubicacion": "M-30  MARQUÉS DE MONISTROL, SENTIDO PTE. DE LOS FRANCESES (PTE. DEL REY - PTE. FRANCESES) P.K. 19,800",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "19NC90",
+          "PK": "19+900",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "437668.00",
+          "Y (WGS84)": "4475482.00",
+          "Longitud": "-3.73482875",
+          "Latitud": "40.42763957",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73482875,
+          40.42763957
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "24",
+        "enforcement_point": [
+          -3.73482875,
+          40.42763957
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 19.9,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 2",
+        "location_name": "M-30 MARQUÉS DE MONISTROL, SENTIDO PTE. DE LOS FRANCESES (PTE. DEL REY - PTE. FRANCESES) P.K. 19,800",
+        "original": {
+          "Nº RADAR": "24",
+          "Ubicacion": "M-30  MARQUÉS DE MONISTROL, SENTIDO PTE. DE LOS FRANCESES (PTE. DEL REY - PTE. FRANCESES) P.K. 19,800",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "19NC90",
+          "PK": "19+900",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 2",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "437668.00",
+          "Y (WGS84)": "4475482.00",
+          "Longitud": "-3.73482875",
+          "Latitud": "40.42763957",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74530618,
+          40.4743471
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "25",
+        "enforcement_point": [
+          -3.74530618,
+          40.4743471
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 25.7,
+        "direction": "unknown",
+        "direction_name": "Calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Todos",
+        "location_name": "M-30 SENTIDO AVDA. DE LA ILUSTRACIÓN (CTRA. DEL PARDO - AVDA. DE LA ILUSTRACIÓN) P.K. 25,700",
+        "original": {
+          "Nº RADAR": "25",
+          "Ubicacion": "M-30 SENTIDO AVDA. DE LA ILUSTRACIÓN (CTRA. DEL PARDO - AVDA. DE LA ILUSTRACIÓN) P.K. 25,700",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "25NC80",
+          "PK": "25+700",
+          "Sentido": "Calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Todos",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "436823.00",
+          "Y (WGS84)": "4480674.00",
+          "Longitud": "-3.74530618",
+          "Latitud": "40.47434710",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73089695,
+          40.47279048
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "26",
+        "enforcement_point": [
+          -3.73089695,
+          40.47279048
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 27.3,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo multicarril",
+        "location_name": "M-30 SENTIDO CTRA DEL PARDO (AVDA. DE LA ILUSTRACIÓN - CTRA. DEL PARDO) P.K. 27,300",
+        "original": {
+          "Nº RADAR": "26",
+          "Ubicacion": "M-30  SENTIDO CTRA DEL PARDO (AVDA. DE LA ILUSTRACIÓN - CTRA. DEL PARDO) P.K. 27,300",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "",
+          "PK": "27+300",
+          "Sentido": "",
+          "Tipo": "Fijo",
+          "Carril": "Fijo multicarril",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "438043.00",
+          "Y (WGS84)": "4480491.00",
+          "Longitud": "-3.73089695",
+          "Latitud": "40.47279048",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68542793,
+          40.48048344
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "27",
+        "enforcement_point": [
+          -3.68542793,
+          40.48048344
+        ],
+        "section_length_m": null,
+        "road": "PASEO DE LA CASTELLANA",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Salida",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Todos",
+        "location_name": "PASEO DE LA CASTELLANA Nº 300, SALIDA",
+        "original": {
+          "Nº RADAR": "27",
+          "Ubicacion": "PASEO DE LA CASTELLANA Nº 300, SALIDA",
+          "Carretara o vial": "PASEO DE LA CASTELLANA",
+          "UBICACIÓN Calle 30": "",
+          "PK": "300",
+          "Sentido": "Salida",
+          "Tipo": "Fijo",
+          "Carril": "Todos",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "441904.00",
+          "Y (WGS84)": "4481314.00",
+          "Longitud": "-3.68542793",
+          "Latitud": "40.48048344",
+          "Velocidad límite": "50",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:28",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.69938,
+            40.387572
+          ],
+          [
+            -3.696519,
+            40.37859
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "28",
+        "enforcement_point": [
+          -3.696519,
+          40.37859
+        ],
+        "section_length_m": 1028,
+        "road": "AVENIDA DE CÓRDOBA",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Salida",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Salida, radar de tramo",
+        "location_name": "AVENIDA DE CÓRDOBA CON CALLE DOCTOR TOLOSA LATOUR, SENTIDO GLORIETA DE MÁLAGA",
+        "original": {
+          "Nº RADAR": "28",
+          "Ubicacion": "AVENIDA DE CÓRDOBA CON CALLE DOCTOR TOLOSA LATOUR, SENTIDO GLORIETA DE MÁLAGA",
+          "Carretara o vial": "AVENIDA DE CÓRDOBA",
+          "UBICACIÓN Calle 30": "",
+          "PK": "Inicio: GLORIETA DE CÁDIZ\nFin: AVENIDA DE CÓRDOBA CON CALLE DOCTOR TOLOSA LATOUR",
+          "Sentido": "Salida",
+          "Tipo": "Radar de tramo",
+          "Carril": "Salida, radar de tramo",
+          "Longitud inicio tramo": "-3.699380",
+          "Latitud inicio tramo": "40.387572",
+          "X (WGS84)": "440873.00",
+          "Y (WGS84)": "4470025.29",
+          "Longitud": "-3.696519",
+          "Latitud": "40.378590",
+          "Velocidad límite": "50",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:29",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.74574755307117,
+            40.4072412609861
+          ],
+          [
+            -3.76358611606955,
+            40.4001241953525
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "29",
+        "enforcement_point": [
+          -3.76358611606955,
+          40.4001241953525
+        ],
+        "section_length_m": 1705,
+        "road": "A5",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Salida",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Salida, radar de tramo",
+        "location_name": "A-5 PK 5+750, SENTIDO SALIDA",
+        "original": {
+          "Nº RADAR": "29",
+          "Ubicacion": "A-5 PK 5+750, SENTIDO SALIDA",
+          "Carretara o vial": "A5",
+          "UBICACIÓN Calle 30": "",
+          "PK": "P.K  4+000 ----- P.K. 5+750",
+          "Sentido": "Salida",
+          "Tipo": "Radar de tramo",
+          "Carril": "Salida, radar de tramo",
+          "Longitud inicio tramo": "-3.74574755307117",
+          "Latitud inicio tramo": "40.4072412609861",
+          "X (WGS84)": "435202.237655954",
+          "Y (WGS84)": "4472448.48639425",
+          "Longitud": "-3.76358611606955",
+          "Latitud": "40.4001241953525",
+          "Velocidad límite": "70",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66880283,
+          40.45892328
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "3",
+        "enforcement_point": [
+          -3.66880283,
+          40.45892328
+        ],
+        "section_length_m": null,
+        "road": "PASO INFERIOR (Túnel)",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Todos",
+        "location_name": "PASO INFERIOR COSTA RICA, SENTIDO PRÍNCIPE DE VERGARA",
+        "original": {
+          "Nº RADAR": "3",
+          "Ubicacion": "PASO INFERIOR COSTA RICA, SENTIDO PRÍNCIPE DE VERGARA",
+          "Carretara o vial": "PASO INFERIOR (Túnel)",
+          "UBICACIÓN Calle 30": "",
+          "PK": "",
+          "Sentido": "",
+          "Tipo": "Fijo",
+          "Carril": "Todos",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "443295.00",
+          "Y (WGS84)": "4478910.00",
+          "Longitud": "-3.66880283",
+          "Latitud": "40.45892328",
+          "Velocidad límite": "50",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:30",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.76358611606955,
+            40.4001241953525
+          ],
+          [
+            -3.74574755307117,
+            40.4072412609861
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "30",
+        "enforcement_point": [
+          -3.74574755307117,
+          40.4072412609861
+        ],
+        "section_length_m": 1705,
+        "road": "A5",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Entrada",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Entrada, radar de tramo",
+        "location_name": "A-5 PK 4+000, SENTIDO ENTRADA",
+        "original": {
+          "Nº RADAR": "30",
+          "Ubicacion": "A-5 PK 4+000, SENTIDO ENTRADA",
+          "Carretara o vial": "A5",
+          "UBICACIÓN Calle 30": "",
+          "PK": "P.K. 5+750 ----- P.K  4+000",
+          "Sentido": "Entrada",
+          "Tipo": "Radar de tramo",
+          "Carril": "Entrada, radar de tramo",
+          "Longitud inicio tramo": "-3.76358611606955",
+          "Latitud inicio tramo": "40.4001241953525",
+          "X (WGS84)": "436722.693562517",
+          "Y (WGS84)": "4473225.55366121",
+          "Longitud": "-3.74574755307117",
+          "Latitud": "40.4072412609861",
+          "Velocidad límite": "70",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:31",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.712945,
+            40.469247
+          ],
+          [
+            -3.714454,
+            40.467149
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "31",
+        "enforcement_point": [
+          -3.714454,
+          40.467149
+        ],
+        "section_length_m": 266,
+        "road": "Calle Sinesio Delgado",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Ciudad Universitaria",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Radar de tramo",
+        "location_name": "Sinesio Delgado, Sentido Ciudad Universitaria, Farolas 144 -152",
+        "original": {
+          "Nº RADAR": "31",
+          "Ubicacion": "Sinesio Delgado, Sentido Ciudad Universitaria, Farolas 144 -152",
+          "Carretara o vial": "Calle Sinesio Delgado",
+          "UBICACIÓN Calle 30": "",
+          "PK": "",
+          "Sentido": "Ciudad Universitaria",
+          "Tipo": "Radar de tramo",
+          "Carril": "Radar de tramo",
+          "Longitud inicio tramo": "-3.712945",
+          "Latitud inicio tramo": "40.469247",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.714454",
+          "Latitud": "40.467149",
+          "Velocidad límite": "50",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:32",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.714454,
+            40.467149
+          ],
+          [
+            -3.728241,
+            40.460303
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "32",
+        "enforcement_point": [
+          -3.728241,
+          40.460303
+        ],
+        "section_length_m": 1393,
+        "road": "Calle Sinesio Delgado",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Ciudad Universitaria",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Radar de tramo",
+        "location_name": "Sinesio Delgado, Sentido Ciudad Universitaria, Farolas 152 - 188",
+        "original": {
+          "Nº RADAR": "32",
+          "Ubicacion": "Sinesio Delgado, Sentido Ciudad Universitaria, Farolas 152 - 188",
+          "Carretara o vial": "Calle Sinesio Delgado",
+          "UBICACIÓN Calle 30": "",
+          "PK": "",
+          "Sentido": "Ciudad Universitaria",
+          "Tipo": "Radar de tramo",
+          "Carril": "Radar de tramo",
+          "Longitud inicio tramo": "-3.714454",
+          "Latitud inicio tramo": "40.467149",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.728241",
+          "Latitud": "40.460303",
+          "Velocidad límite": "50",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:33",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.712945,
+            40.469247
+          ],
+          [
+            -3.728241,
+            40.460303
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "33",
+        "enforcement_point": [
+          -3.728241,
+          40.460303
+        ],
+        "section_length_m": 1632,
+        "road": "Calle Sinesio Delgado",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Ciudad Universitaria",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Radar de tramo",
+        "location_name": "Sinesio Delgado, Sentido Ciudad Universitaria, Farolas 144 -188",
+        "original": {
+          "Nº RADAR": "33",
+          "Ubicacion": "Sinesio Delgado, Sentido Ciudad Universitaria, Farolas 144 -188",
+          "Carretara o vial": "Calle Sinesio Delgado",
+          "UBICACIÓN Calle 30": "",
+          "PK": "",
+          "Sentido": "Ciudad Universitaria",
+          "Tipo": "Radar de tramo",
+          "Carril": "Radar de tramo",
+          "Longitud inicio tramo": "-3.712945",
+          "Latitud inicio tramo": "40.469247",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.728241",
+          "Latitud": "40.460303",
+          "Velocidad límite": "50",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:34",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.728207,
+            40.460208
+          ],
+          [
+            -3.714454,
+            40.467149
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "34",
+        "enforcement_point": [
+          -3.714454,
+          40.467149
+        ],
+        "section_length_m": 1396,
+        "road": "Calle Sinesio Delgado",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Av Betanzos",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Radar de tramo",
+        "location_name": "Sinesio Delgado, Sentido Av Betanzos, Farola 187-152",
+        "original": {
+          "Nº RADAR": "34",
+          "Ubicacion": "Sinesio Delgado, Sentido Av Betanzos, Farola 187-152",
+          "Carretara o vial": "Calle Sinesio Delgado",
+          "UBICACIÓN Calle 30": "",
+          "PK": "",
+          "Sentido": "Av Betanzos",
+          "Tipo": "Radar de tramo",
+          "Carril": "Radar de tramo",
+          "Longitud inicio tramo": "-3.728207",
+          "Latitud inicio tramo": "40.460208",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.714454",
+          "Latitud": "40.467149",
+          "Velocidad límite": "50",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:35",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.714454,
+            40.467149
+          ],
+          [
+            -3.712743,
+            40.469208
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "35",
+        "enforcement_point": [
+          -3.712743,
+          40.469208
+        ],
+        "section_length_m": 271,
+        "road": "Calle Sinesio Delgado",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Av Betanzos",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Radar de tramo",
+        "location_name": "Sinesio Delgado, Sentido Av Betanzos, Farola 152- 143",
+        "original": {
+          "Nº RADAR": "35",
+          "Ubicacion": "Sinesio Delgado, Sentido Av Betanzos, Farola 152- 143",
+          "Carretara o vial": "Calle Sinesio Delgado",
+          "UBICACIÓN Calle 30": "",
+          "PK": "",
+          "Sentido": "Av Betanzos",
+          "Tipo": "Radar de tramo",
+          "Carril": "Radar de tramo",
+          "Longitud inicio tramo": "-3.714454",
+          "Latitud inicio tramo": "40.467149",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.712743",
+          "Latitud": "40.469208",
+          "Velocidad límite": "50",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:36",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.728207,
+            40.460208
+          ],
+          [
+            -3.712743,
+            40.469208
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_mad_city",
+        "source_record_id": "36",
+        "enforcement_point": [
+          -3.712743,
+          40.469208
+        ],
+        "section_length_m": 1647,
+        "road": "Calle Sinesio Delgado",
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "Av Betanzos",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": "Radar de tramo",
+        "location_name": "Sinesio Delgado, Sentido Av Betanzos, Farola 187-143",
+        "original": {
+          "Nº RADAR": "36",
+          "Ubicacion": "Sinesio Delgado, Sentido Av Betanzos, Farola 187-143",
+          "Carretara o vial": "Calle Sinesio Delgado",
+          "UBICACIÓN Calle 30": "",
+          "PK": "",
+          "Sentido": "Av Betanzos",
+          "Tipo": "Radar de tramo",
+          "Carril": "Radar de tramo",
+          "Longitud inicio tramo": "-3.728207",
+          "Latitud inicio tramo": "40.460208",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.712743",
+          "Latitud": "40.469208",
+          "Velocidad límite": "50",
+          "Responsable": "DGGVC"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66014384,
+          40.42618023
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "4",
+        "enforcement_point": [
+          -3.66014384,
+          40.42618023
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 6.7,
+        "direction": "unknown",
+        "direction_name": "Tronco calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo carril 1",
+        "location_name": "M-30, PTE. DE VENTAS. SENTIDO SUR A O´DONNELL P.K. 6,700",
+        "original": {
+          "Nº RADAR": "4",
+          "Ubicacion": "M-30, PTE. DE VENTAS. SENTIDO SUR A O´DONNELL P.K. 6,700",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "M-30",
+          "PK": "6+700",
+          "Sentido": "Tronco calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 1",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "444002.00",
+          "Y (WGS84)": "4475270.00",
+          "Longitud": "-3.66014384",
+          "Latitud": "40.42618023",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66006141,
+          40.42618971
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "5",
+        "enforcement_point": [
+          -3.66006141,
+          40.42618971
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 6.7,
+        "direction": "unknown",
+        "direction_name": "Tronco calzada interior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo carril 3",
+        "location_name": "M-30, PTE. DE VENTAS. SENTIDO SUR A O´DONNELL P.K. 6,700",
+        "original": {
+          "Nº RADAR": "5",
+          "Ubicacion": "M-30, PTE. DE VENTAS. SENTIDO SUR A O´DONNELL P.K. 6,700",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "M-30",
+          "PK": "6+700",
+          "Sentido": "Tronco calzada interior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "444009.00",
+          "Y (WGS84)": "4475271.00",
+          "Longitud": "-3.66006141",
+          "Latitud": "40.42618971",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65926082,
+          40.41663568
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "6",
+        "enforcement_point": [
+          -3.65926082,
+          40.41663568
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 7.8,
+        "direction": "unknown",
+        "direction_name": "Tronco calzada exterior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo carril 2",
+        "location_name": "M-30, ENLACE O´DONNELL SENTIDO NORTE A PTE. DE VENTAS PK 7,800",
+        "original": {
+          "Nº RADAR": "6",
+          "Ubicacion": "M-30, ENLACE O´DONNELL SENTIDO NORTE A PTE. DE VENTAS PK 7,800",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "M-30",
+          "PK": "7+800",
+          "Sentido": "Tronco calzada exterior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 2",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "444069.00",
+          "Y (WGS84)": "4474210.00",
+          "Longitud": "-3.65926082",
+          "Latitud": "40.41663568",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65929627,
+          40.41664449
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "7",
+        "enforcement_point": [
+          -3.65929627,
+          40.41664449
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 7.8,
+        "direction": "unknown",
+        "direction_name": "Tronco calzada exterior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 90,
+        "lane": "Fijo carril 3",
+        "location_name": "M-30, ENLACE O´DONNELL SENTIDO NORTE A PTE. DE VENTAS PK 7,800",
+        "original": {
+          "Nº RADAR": "7",
+          "Ubicacion": "M-30, ENLACE O´DONNELL SENTIDO NORTE A PTE. DE VENTAS PK 7,800",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "M-30",
+          "PK": "7+800",
+          "Sentido": "Tronco calzada exterior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "444066.00",
+          "Y (WGS84)": "4474211.00",
+          "Longitud": "-3.65929627",
+          "Latitud": "40.41664449",
+          "Velocidad límite": "90",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.670048,
+          40.397352
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "8",
+        "enforcement_point": [
+          -3.670048,
+          40.397352
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 10.3,
+        "direction": "unknown",
+        "direction_name": "Calzada exterior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 1",
+        "location_name": "TÚNEL BAIPÁS, SENTIDO NORTE A PTE. DE VENTAS (MÉNDEZ ÁLVARO-AVDA. DEL METITARRÁNEO)",
+        "original": {
+          "Nº RADAR": "8",
+          "Ubicacion": "TÚNEL BAIPÁS, SENTIDO NORTE A PTE. DE VENTAS (MÉNDEZ ÁLVARO-AVDA. DEL METITARRÁNEO)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "10XC30",
+          "PK": "10+300",
+          "Sentido": "Calzada exterior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 1",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.670048",
+          "Latitud": "40.397352",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_city:9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.669973,
+          40.397323
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_mad_city",
+        "source_record_id": "9",
+        "enforcement_point": [
+          -3.669973,
+          40.397323
+        ],
+        "section_length_m": null,
+        "road": "M-30",
+        "km": 10.3,
+        "direction": "unknown",
+        "direction_name": "Calzada exterior",
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": 70,
+        "lane": "Fijo carril 3",
+        "location_name": "TÚNEL BAIPÁS, SENTIDO NORTE A PTE. DE VENTAS (MÉNDEZ ÁLVARO-AVDA. DEL METITARRÁNEO)",
+        "original": {
+          "Nº RADAR": "9",
+          "Ubicacion": "TÚNEL BAIPÁS, SENTIDO NORTE A PTE. DE VENTAS (MÉNDEZ ÁLVARO-AVDA. DEL METITARRÁNEO)",
+          "Carretara o vial": "M-30",
+          "UBICACIÓN Calle 30": "10XC30",
+          "PK": "10+300",
+          "Sentido": "Calzada exterior",
+          "Tipo": "Fijo",
+          "Carril": "Fijo carril 3",
+          "Longitud inicio tramo": "",
+          "Latitud inicio tramo": "",
+          "X (WGS84)": "",
+          "Y (WGS84)": "",
+          "Longitud": "-3.669973",
+          "Latitud": "40.397323",
+          "Velocidad límite": "70",
+          "Responsable": "DGP"
+        }
+      }
+    }
+  ]
+}
