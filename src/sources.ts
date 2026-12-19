@@ -10,6 +10,8 @@ export interface SourceInfo {
   attribution: string;
   /** File under data/ written for this source. */
   output: string;
+  /** Caveats users of the data should know. */
+  notes?: string;
 }
 
 export const ES_DGT: SourceInfo = {
@@ -24,4 +26,35 @@ export const ES_DGT: SourceInfo = {
   output: 'es-dgt.geojson',
 };
 
-export const SOURCES: readonly SourceInfo[] = [ES_DGT];
+export const ES_CAT_SCT: SourceInfo = {
+  id: 'es_cat_sct',
+  country: 'ES',
+  publisher: "Servei Català de Trànsit, Departament d'Interior i Seguretat Pública, Generalitat de Catalunya",
+  dataset: 'Radars fixos de Catalunya (re3y-fftf, Dades obertes de Catalunya)',
+  url: 'https://transit.gencat.cat/web/.content/documents/seguretat_viaria/radars.txt',
+  licence: "Llicència oberta d'ús d'informació - Catalunya",
+  licenceUrl: 'https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies',
+  attribution: "Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit",
+  output: 'es-cat-sct.geojson',
+  notes:
+    'The file states no update date, record ids, directions or device types; publicationTime is therefore null and ids are derived from road, PK and coordinates. ' +
+    'Original values are kept unchanged in `original`. Records whose published coordinates are not valid UTM 31N are listed as rejected, not corrected. ' +
+    'A PK range (e.g. "539,2-545,1") may indicate an average-speed section; such records are published as fixed points with the range kept in `original`.',
+};
+
+export const ES_MAD_CITY: SourceInfo = {
+  id: 'es_mad_city',
+  country: 'ES',
+  publisher: 'Ayuntamiento de Madrid',
+  dataset: 'Radares fijos y móviles (300049-0-radares-fijos-moviles, datos.madrid.es)',
+  url: 'https://datos.madrid.es/dataset/300049-0-radares-fijos-moviles/resource/300049-1-radares-fijos-moviles-csv/download/300049-1-radares-fijos-moviles-csv.csv',
+  licence: 'CC BY 4.0',
+  licenceUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  attribution: 'Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0',
+  output: 'es-mad-city.geojson',
+  notes:
+    'One record per camera (per lane where lanes are listed). Sections give the exit camera, with the start point when published. ' +
+    'Directions are free text ("Sentido") and kept as direction_name. The publisher states no update frequency.',
+};
+
+export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY];

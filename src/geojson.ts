@@ -6,7 +6,7 @@ export interface RadarFeature {
   type: 'Feature';
   id: string;
   geometry: { type: 'Point'; coordinates: Position } | { type: 'LineString'; coordinates: Position[] };
-  properties: Record<string, string | number | Position | null>;
+  properties: Record<string, string | number | Position | Record<string, string> | null>;
 }
 
 export interface RadarFeatureCollection {
@@ -45,6 +45,10 @@ export function toFeatureCollection(radars: readonly Radar[]): RadarFeatureColle
         direction_name: r.directionName ?? null,
         province: r.province ?? null,
         road_category: r.roadCategory ?? null,
+        speed_limit_kmh: r.speedLimitKmh ?? null,
+        lane: r.lane ?? null,
+        location_name: r.locationName ?? null,
+        original: r.original ?? null,
       },
     };
   });

@@ -36,6 +36,17 @@ export interface Radar {
   province?: string;
   /** Road category as given by the publisher, e.g. "AUTOPISTA / AUTOVÍA". */
   roadCategory?: string;
+  /** Posted speed limit enforced at this point, in km/h, when the publisher gives it. */
+  speedLimitKmh?: number;
+  /** Lane(s) covered, as published (e.g. "Fijo carril 3"). */
+  lane?: string;
+  /** Human-readable location as published. */
+  locationName?: string;
+  /**
+   * The publisher's own field values for this record, unchanged, for sources whose
+   * licence asks that the content not be altered. Normalised fields are derived from these.
+   */
+  original?: Record<string, string>;
 }
 
 export interface RejectedRecord {

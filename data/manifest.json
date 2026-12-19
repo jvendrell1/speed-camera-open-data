@@ -3,6 +3,94 @@
   "disclaimer": "Unofficial redistribution of official open data. May be outdated or incomplete. Not legal advice. Always obey posted speed limits.",
   "sources": [
     {
+      "id": "es_cat_sct",
+      "country": "ES",
+      "publisher": "Servei Català de Trànsit, Departament d'Interior i Seguretat Pública, Generalitat de Catalunya",
+      "dataset": "Radars fixos de Catalunya (re3y-fftf, Dades obertes de Catalunya)",
+      "sourceUrl": "https://transit.gencat.cat/web/.content/documents/seguretat_viaria/radars.txt",
+      "licence": "Llicència oberta d'ús d'informació - Catalunya",
+      "licenceUrl": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies",
+      "attribution": "Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit",
+      "file": "data/es-cat-sct.geojson",
+      "notes": "The file states no update date, record ids, directions or device types; publicationTime is therefore null and ids are derived from road, PK and coordinates. Original values are kept unchanged in `original`. Records whose published coordinates are not valid UTM 31N are listed as rejected, not corrected. A PK range (e.g. \"539,2-545,1\") may indicate an average-speed section; such records are published as fixed points with the range kept in `original`.",
+      "fetchedAt": "2026-12-19T15:10:02.028Z",
+      "publicationTime": null,
+      "recordCount": 230,
+      "countsByType": {
+        "fixed": 230
+      },
+      "rejected": [
+        {
+          "sourceRecordId": "A-2|501,5-506,5|3401992,722|4612186,153",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "A-2|506,3-501,5|3446117,802|4613692,82",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "A-2|563,2-570,1|392583,63|398125,43",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "AP-7|146,6-140,6|4596258,74|4599775",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "B-10|18,5|42552972|457695385",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "B-10|18,5|42552972|457695385|2",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-16|2,103-5,148|42617478|42412504",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-16|5,150-2,101|42412417|42617608",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-17|33,546|43952336|461854323",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-17|18,17-16,21|4374322,16|4602628,76",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-17|19,77-18,17|4385430,2|4605850,68",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-17|37,79-41,0|462228682|462463775",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-17|41,1-37,83|462473824|462230358",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-59|4,9-8,754|460110597|460488471",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "C-59|8,76-4,905|460489385|460111091",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "N-2|751,4-758,9|467654430|468222495",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        },
+        {
+          "sourceRecordId": "N-2|758,8-751,3|468220401|467652113",
+          "reason": "coordinates are not valid UTM 31N inside Catalonia as published (not corrected)"
+        }
+      ]
+    },
+    {
       "id": "es_dgt_datex2",
       "country": "ES",
       "publisher": "Dirección General de Tráfico (DGT), Spain",
@@ -12,12 +100,33 @@
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
       "attribution": "Contains data from Dirección General de Tráfico (DGT), CC BY",
       "file": "data/es-dgt.geojson",
-      "fetchedAt": "2026-12-19T13:30:45.333Z",
+      "notes": null,
+      "fetchedAt": "2026-12-19T15:09:27.400Z",
       "publicationTime": "2025-12-18T09:56:52.406+01:00",
       "recordCount": 737,
       "countsByType": {
         "section": 47,
         "fixed": 690
+      },
+      "rejected": []
+    },
+    {
+      "id": "es_mad_city",
+      "country": "ES",
+      "publisher": "Ayuntamiento de Madrid",
+      "dataset": "Radares fijos y móviles (300049-0-radares-fijos-moviles, datos.madrid.es)",
+      "sourceUrl": "https://datos.madrid.es/dataset/300049-0-radares-fijos-moviles/resource/300049-1-radares-fijos-moviles-csv/download/300049-1-radares-fijos-moviles-csv.csv",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0",
+      "file": "data/es-mad-city.geojson",
+      "notes": "One record per camera (per lane where lanes are listed). Sections give the exit camera, with the start point when published. Directions are free text (\"Sentido\") and kept as direction_name. The publisher states no update frequency.",
+      "fetchedAt": "2026-12-19T15:09:29.426Z",
+      "publicationTime": null,
+      "recordCount": 36,
+      "countsByType": {
+        "fixed": 27,
+        "section": 9
       },
       "rejected": []
     }

@@ -1,0 +1,39 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+
+import { parseCatSct } from '../src/adapters/esCatSct.js';
+
+// Synthetic fixture (see fixtures/README.md).
+const text = readFileSync(new URL('./fixtures/es_cat_sct_SYNTHETIC.txt', import.meta.url), 'utf8');
+
+describe('Servei Català de Trànsit adapter', () => {
+  const r = parseCatSct(text);
+
+  it('reads every data row and rejects, never drops, bad ones', () => {
+    expect(r.radars).toHaveLength(5);
+    expect(r.rejected).toEqual([{ sourceRecordId: 'X-5|10|900000,0000|4580000,0000', reason: 'coordinates are not valid UTM 31N inside Catalonia as published (not corrected)' }]);
+  });
+
+  it('cuts columns by header offset, keeping road names with spaces', () => {
+    const nord = r.radars.find((x) => x.road === 'X-2 nord')!;
+    expect(nord).toMatchObject({ type: 'fixed', km: 85, speedLimitKmh: 120, direction: 'unknown' });
+  });
+
+  it('converts UTM 31N to WGS84', () => {
+    const x1 = r.radars.find((x) => x.road === 'X-1')!;
+    expect(x1.point.lat).toBeCloseTo(41.55, 1);
+    expect(x1.point.lon).toBeCloseTo(0.45, 1);
+    expect(x1.km).toBe(445.35);
+  });
+
+  it('keeps a PK range in the original values instead of guessing a kilometre point', () => {
+    const range = r.radars.find((x) => x.road === 'X-3cc')!;
+    expect(range.km).toBeUndefined();
+    expect(range.original).toEqual({ Via: 'X-3cc', PK: '1,8 -3,0', Velocitat: '90', X: '431016,9542', Y: '4590851,6618' });
+  });
+
+  it('gives identical rows distinct, stable ids', () => {
+    const ids = r.radars.filter((x) => x.road === 'X-4').map((x) => x.sourceRecordId);
+    expect(ids).toEqual(['X-4|18,5|430500,0000|4580000,0000', 'X-4|18,5|430500,0000|4580000,0000|2']);
+  });
+});

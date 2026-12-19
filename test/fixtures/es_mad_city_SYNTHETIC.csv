@@ -1,0 +1,7 @@
+﻿Nº RADAR;Ubicacion;Carretara o vial;UBICACIÓN Calle 30;PK;Sentido;Tipo;Carril;Longitud inicio tramo;Latitud inicio tramo;X (WGS84);Y (WGS84);Longitud;Latitud;Velocidad límite;Responsable
+1;SYNTHETIC ROAD ENTRANCE P.K. 0,500;X-30;00TEST;0+500;Calzada interior;Fijo;Fijo carril 4;;;442843.00;4481180.00;-3.67433808;40.47934148;90;TEST
+2;SYNTHETIC TUNNEL;PASO INFERIOR (Túnel);;;;Fijo;Todos;;;443295.00;4478910.00;-3.66880283;40.45892328;50;TEST
+3;SYNTHETIC SECTION, SENTIDO TEST;AVENIDA TEST;;"Inicio: TEST A
+Fin: TEST B";Salida;Radar de tramo;Salida, radar de tramo;-3.699380;40.387572;440873.00;4470025.29;-3.696519;40.378590;50;TEST
+4;OUTSIDE MADRID;X-99;;;;Fijo;Todos;;;;;2.1734;41.3851;50;TEST
+5;UNKNOWN TYPE;X-98;;;;Móvil;Todos;;;;;-3.70;40.41;50;TEST

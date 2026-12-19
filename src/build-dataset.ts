@@ -8,10 +8,12 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
+import { parseCatSct } from './adapters/esCatSct.js';
 import { parseDgtDatex2 } from './adapters/esDgtDatex2.js';
+import { parseMadCity } from './adapters/esMadCity.js';
 import { toFeatureCollection, type RadarFeatureCollection } from './geojson.js';
 import { checkRecordCount } from './safety.js';
-import { ES_DGT, type SourceInfo } from './sources.js';
+import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, type SourceInfo } from './sources.js';
 import type { AdapterResult, RejectedRecord } from './types.js';
 
 const DATA_DIR = new URL('../data/', import.meta.url);
@@ -28,6 +30,7 @@ interface ManifestEntry {
   licenceUrl: string;
   attribution: string;
   file: string;
+  notes: string | null;
   /** When the data in `file` was fetched (only updated when the data changed). */
   fetchedAt: string;
   publicationTime: string | null;
@@ -44,6 +47,8 @@ interface Manifest {
 
 const ADAPTERS: Array<{ source: SourceInfo; parse: (body: string) => AdapterResult }> = [
   { source: ES_DGT, parse: parseDgtDatex2 },
+  { source: ES_CAT_SCT, parse: parseCatSct },
+  { source: ES_MAD_CITY, parse: parseMadCity },
 ];
 
 async function readJson<T>(url: URL): Promise<T | undefined> {
@@ -92,10 +97,8 @@ async function main(): Promise<number> {
           (dataChanged ? '' : ' (unchanged)'),
       );
       for (const r of result.rejected) console.log(`  rejected ${r.sourceRecordId}: ${r.reason}`);
-      if (!dataChanged && old) continue;
-
-      await writeFile(fileUrl, json(collection));
-      entries.set(source.id, {
+      if (dataChanged || !old) await writeFile(fileUrl, json(collection));
+      const entry: ManifestEntry = {
         id: source.id,
         country: source.country,
         publisher: source.publisher,
@@ -105,13 +108,18 @@ async function main(): Promise<number> {
         licenceUrl: source.licenceUrl,
         attribution: source.attribution,
         file: `data/${source.output}`,
-        fetchedAt: new Date().toISOString(),
+        notes: source.notes ?? null,
+        // fetchedAt only moves when the data changed, so unchanged runs commit nothing.
+        fetchedAt: dataChanged || !old ? new Date().toISOString() : old.fetchedAt,
         publicationTime: result.publicationTime ?? null,
         recordCount: collection.features.length,
         countsByType,
         rejected: result.rejected,
-      });
-      changed = true;
+      };
+      if (json(entry) !== json(old)) {
+        entries.set(source.id, entry);
+        changed = true;
+      }
     } catch (err) {
       failures++;
       console.error(`${source.id}: FAILED, keeping the last valid data. ${(err as Error).message}`);

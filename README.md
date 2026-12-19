@@ -5,6 +5,8 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | File | Contents |
 | --- | --- |
 | [`data/es-dgt.geojson`](data/es-dgt.geojson) | Spain, national road network (DGT): fixed cameras and average-speed sections |
+| [`data/es-cat-sct.geojson`](data/es-cat-sct.geojson) | Spain, Catalonia (Servei Català de Trànsit): fixed cameras |
+| [`data/es-mad-city.geojson`](data/es-mad-city.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): fixed cameras and average-speed sections |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
 
 ## Sources
@@ -12,9 +14,11 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | Country | Publisher | Dataset | Licence | Update frequency | Status |
 | --- | --- | --- | --- | --- | --- |
 | Spain | Dirección General de Tráfico (DGT) | [Radares fijos DGT, DATEX II](https://nap.dgt.es/datex2/dgt/PredefinedLocationsPublication/radares/content.xml) via the [National Access Point](https://nap.dgt.es/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Declared hourly; checked every 6 h | ✅ Published |
+| Spain (Catalonia) | Servei Català de Trànsit, Generalitat de Catalunya | [Radars fixos de Catalunya](https://analisi.transparenciacatalunya.cat/d/re3y-fftf) ([file](https://transit.gencat.cat/web/.content/documents/seguretat_viaria/radars.txt)) | [Llicència oberta d'ús d'informació - Catalunya](https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies) | Declared daily; no date in the file | ✅ Published |
+| Spain (Madrid city) | Ayuntamiento de Madrid | [Radares fijos y móviles](https://datos.madrid.es/dataset/300049-0-radares-fijos-moviles) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Not stated | ✅ Published |
 | France | Ministère de l'Intérieur | [Liste des radars fixes en France](https://www.data.gouv.fr/) (CSV) | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) | About once a year | 🔜 Next adapter |
 
-Only openly licensed sources are included. **Portugal** and the **Basque Country** are intentionally excluded until their reuse terms are confirmed in writing. Other Spanish regional and municipal open datasets (e.g. Catalonia, Madrid) may be added later.
+Only openly licensed sources are included. **Portugal** and the **Basque Country** are intentionally excluded until their reuse terms are confirmed in writing. Other Spanish regional and municipal open datasets may be added later. Source-specific caveats are in the `notes` field of the manifest.
 
 ## Data model
 
@@ -32,6 +36,9 @@ GeoJSON follows [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946) (`[longitude,
 | `direction` | `positive` / `negative` (direction of increasing / decreasing kilometre points) or `unknown` |
 | `direction_name` | Destination named by the publisher for that direction |
 | `province`, `road_category` | As published |
+| `speed_limit_kmh` | Posted limit at the camera, when the publisher gives it |
+| `lane`, `location_name` | Lane(s) and location description, as published (Madrid) |
+| `original` | The publisher's field values, unchanged (Catalonia, Madrid) |
 | `source`, `source_record_id` | Source id (see the manifest) and the publisher's record id |
 
 Feature ids are `<source>:<source_record_id>` and stable across refreshes.
@@ -68,9 +75,15 @@ Installing from Git runs `prepare`, which compiles `dist/`. A synthetic test fix
 
 ## Attribution
 
-When you use the data, credit the original publishers. For Spain, the required attribution is:
+When you use the data, credit the original publishers. The required attributions are:
 
 > Contains data from Dirección General de Tráfico (DGT), CC BY
+
+> Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit
+
+> Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0
+
+The Catalan licence also asks reusers not to alter or distort the information and to state its last update date. This repository keeps the original values in `original`; the publisher's file states no update date, so the manifest gives the fetch time instead.
 
 The `attribution` field of each source in `data/manifest.json` holds the exact text.
 
