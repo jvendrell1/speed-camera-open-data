@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SYNTHETIC TEST FIXTURE. NOT REAL DATA.
+  Shaped like the DGT DATEX II v1.0 radar feed; every identifier, coordinate and road below is invented.
+-->
+<d2LogicalModel modelBaseVersion="1.0" xmlns="http://datex2.eu/schema/1_0/1_0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <exchange><supplierIdentification><country>es</country><nationalIdentifier>dgt</nationalIdentifier></supplierIdentification></exchange>
+  <payloadPublication lang="es" xsi:type="_0:PredefinedLocationsPublication" xmlns:_0="http://datex2.eu/schema/1_0/1_0">
+    <_0:publicationTime>2030-01-02T03:04:05.000+01:00</_0:publicationTime>
+    <_0:predefinedLocationSet id="SET_SECTIONS">
+      <_0:predefinedLocation id="SYN_SECTION_1">
+        <_0:predefinedLocationName><_0:value lang="es">SYN_SECTION_1</_0:value></_0:predefinedLocationName>
+        <_0:predefinedLocation xsi:type="_0:Linear">
+          <_0:tpeglinearLocation>
+            <_0:to xsi:type="_0:TPEGNonJunctionPoint"><_0:pointCoordinates><_0:latitude>40.72</_0:latitude><_0:longitude>-4.13</_0:longitude></_0:pointCoordinates></_0:to>
+            <_0:from xsi:type="_0:TPEGNonJunctionPoint"><_0:pointCoordinates><_0:latitude>40.70</_0:latitude><_0:longitude>-4.10</_0:longitude></_0:pointCoordinates></_0:from>
+          </_0:tpeglinearLocation>
+          <_0:referencePointLinear>
+            <_0:referencePointPrimaryLocation>
+              <_0:referencePoint>
+                <_0:administrativeArea><_0:value>TESTPROVINCE</_0:value></_0:administrativeArea>
+                <_0:roadNumber>X-1</_0:roadNumber>
+                <_0:directionRelative>positive</_0:directionRelative>
+                <_0:referencePointDistance>53126.0</_0:referencePointDistance>
+                <_0:referencePointExtension><_0:ExtendedReferencePoint><_0:directionNamed>TESTTOWN</_0:directionNamed><_0:singularity>AUTOPISTA / AUTOVÍA</_0:singularity></_0:ExtendedReferencePoint></_0:referencePointExtension>
+              </_0:referencePoint>
+            </_0:referencePointPrimaryLocation>
+            <_0:referencePointSecondaryLocation>
+              <_0:referencePoint><_0:referencePointDistance>56608.0</_0:referencePointDistance></_0:referencePoint>
+            </_0:referencePointSecondaryLocation>
+          </_0:referencePointLinear>
+        </_0:predefinedLocation>
+      </_0:predefinedLocation>
+    </_0:predefinedLocationSet>
+    <_0:predefinedLocationSet id="SET_POINTS">
+      <_0:predefinedLocation id="SYN_POINT_2">
+        <_0:predefinedLocation xsi:type="_0:Point">
+          <_0:tpegpointLocation xsi:type="_0:TPEGSimplePoint">
+            <_0:point xsi:type="_0:TPEGNonJunctionPoint"><_0:pointCoordinates><_0:latitude>39.47</_0:latitude><_0:longitude>-0.38</_0:longitude></_0:pointCoordinates></_0:point>
+          </_0:tpegpointLocation>
+          <_0:referencePoint>
+            <_0:roadNumber>X-2</_0:roadNumber>
+            <_0:directionRelative>negative</_0:directionRelative>
+            <_0:referencePointDistance>202330.0</_0:referencePointDistance>
+          </_0:referencePoint>
+        </_0:predefinedLocation>
+      </_0:predefinedLocation>
+      <_0:predefinedLocation id="SYN_POINT_OUTSIDE">
+        <_0:predefinedLocation xsi:type="_0:Point">
+          <_0:tpegpointLocation xsi:type="_0:TPEGSimplePoint">
+            <_0:point xsi:type="_0:TPEGNonJunctionPoint"><_0:pointCoordinates><_0:latitude>48.85</_0:latitude><_0:longitude>2.35</_0:longitude></_0:pointCoordinates></_0:point>
+          </_0:tpegpointLocation>
+        </_0:predefinedLocation>
+      </_0:predefinedLocation>
+      <_0:predefinedLocation id="SYN_POINT_NO_COORDS">
+        <_0:predefinedLocation xsi:type="_0:Point"><_0:tpegpointLocation xsi:type="_0:TPEGSimplePoint"><_0:point/></_0:tpegpointLocation></_0:predefinedLocation>
+      </_0:predefinedLocation>
+    </_0:predefinedLocationSet>
+  </payloadPublication>
+</d2LogicalModel>

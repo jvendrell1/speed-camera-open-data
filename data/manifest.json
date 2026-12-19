@@ -1,0 +1,25 @@
+{
+  "generatedBy": "https://github.com/jvendrell1/speed-camera-open-data",
+  "disclaimer": "Unofficial redistribution of official open data. May be outdated or incomplete. Not legal advice. Always obey posted speed limits.",
+  "sources": [
+    {
+      "id": "es_dgt_datex2",
+      "country": "ES",
+      "publisher": "Dirección General de Tráfico (DGT), Spain",
+      "dataset": "Radares fijos DGT (DATEX II PredefinedLocationsPublication), National Access Point",
+      "sourceUrl": "https://nap.dgt.es/datex2/dgt/PredefinedLocationsPublication/radares/content.xml",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Dirección General de Tráfico (DGT), CC BY",
+      "file": "data/es-dgt.geojson",
+      "fetchedAt": "2026-12-19T13:30:45.333Z",
+      "publicationTime": "2025-12-18T09:56:52.406+01:00",
+      "recordCount": 737,
+      "countsByType": {
+        "section": 47,
+        "fixed": 690
+      },
+      "rejected": []
+    }
+  ]
+}

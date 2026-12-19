@@ -1,0 +1,25 @@
+{
+  "name": "speed-camera-open-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Official open data on speed camera locations in Spain and France, refreshed automatically from government sources",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build-dataset": "tsx src/build-dataset.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

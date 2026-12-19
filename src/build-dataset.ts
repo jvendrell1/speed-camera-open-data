@@ -1,0 +1,135 @@
+/**
+ * Fetch every source, normalise it and write data/<source>.geojson plus data/manifest.json.
+ *
+ * Safety rule: if a source fails, or its record count drops more than 5% against the
+ * committed file, that source's files are left untouched and the process exits non-zero.
+ * Files are only rewritten when the data actually changed.
+ */
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+
+import { parseDgtDatex2 } from './adapters/esDgtDatex2.js';
+import { toFeatureCollection, type RadarFeatureCollection } from './geojson.js';
+import { checkRecordCount } from './safety.js';
+import { ES_DGT, type SourceInfo } from './sources.js';
+import type { AdapterResult, RejectedRecord } from './types.js';
+
+const DATA_DIR = new URL('../data/', import.meta.url);
+const MANIFEST = new URL('manifest.json', DATA_DIR);
+const USER_AGENT = 'speed-camera-open-data (+https://github.com/jvendrell1/speed-camera-open-data)';
+
+interface ManifestEntry {
+  id: string;
+  country: string;
+  publisher: string;
+  dataset: string;
+  sourceUrl: string;
+  licence: string;
+  licenceUrl: string;
+  attribution: string;
+  file: string;
+  /** When the data in `file` was fetched (only updated when the data changed). */
+  fetchedAt: string;
+  publicationTime: string | null;
+  recordCount: number;
+  countsByType: Record<string, number>;
+  rejected: RejectedRecord[];
+}
+
+interface Manifest {
+  generatedBy: string;
+  disclaimer: string;
+  sources: ManifestEntry[];
+}
+
+const ADAPTERS: Array<{ source: SourceInfo; parse: (body: string) => AdapterResult }> = [
+  { source: ES_DGT, parse: parseDgtDatex2 },
+];
+
+async function readJson<T>(url: URL): Promise<T | undefined> {
+  try {
+    return JSON.parse(await readFile(url, 'utf8')) as T;
+  } catch {
+    return undefined;
+  }
+}
+
+async function fetchText(url: string): Promise<string> {
+  const res = await fetch(url, { headers: { 'user-agent': USER_AGENT }, signal: AbortSignal.timeout(120_000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
+  return res.text();
+}
+
+const json = (v: unknown) => `${JSON.stringify(v, null, 2)}\n`;
+
+async function main(): Promise<number> {
+  const previousManifest = await readJson<Manifest>(MANIFEST);
+  const entries = new Map(previousManifest?.sources.map((s) => [s.id, s]) ?? []);
+  let failures = 0;
+  let changed = false;
+
+  for (const { source, parse } of ADAPTERS) {
+    const fileUrl = new URL(source.output, DATA_DIR);
+    try {
+      const result = parse(await fetchText(source.url));
+      const collection = toFeatureCollection(result.radars);
+      const previous = await readJson<RadarFeatureCollection>(fileUrl);
+
+      const verdict = checkRecordCount(previous?.features.length, collection.features.length);
+      if (!verdict.ok) throw new Error(verdict.reason);
+
+      const countsByType: Record<string, number> = {};
+      for (const r of result.radars) countsByType[r.type] = (countsByType[r.type] ?? 0) + 1;
+      const old = entries.get(source.id);
+      const dataChanged =
+        json(previous) !== json(collection) ||
+        old?.publicationTime !== (result.publicationTime ?? null) ||
+        json(old?.rejected) !== json(result.rejected);
+
+      console.log(
+        `${source.id}: ${collection.features.length} records ${JSON.stringify(countsByType)}, ` +
+          `${result.rejected.length} rejected, published ${result.publicationTime ?? 'n/a'}` +
+          (dataChanged ? '' : ' (unchanged)'),
+      );
+      for (const r of result.rejected) console.log(`  rejected ${r.sourceRecordId}: ${r.reason}`);
+      if (!dataChanged && old) continue;
+
+      await writeFile(fileUrl, json(collection));
+      entries.set(source.id, {
+        id: source.id,
+        country: source.country,
+        publisher: source.publisher,
+        dataset: source.dataset,
+        sourceUrl: source.url,
+        licence: source.licence,
+        licenceUrl: source.licenceUrl,
+        attribution: source.attribution,
+        file: `data/${source.output}`,
+        fetchedAt: new Date().toISOString(),
+        publicationTime: result.publicationTime ?? null,
+        recordCount: collection.features.length,
+        countsByType,
+        rejected: result.rejected,
+      });
+      changed = true;
+    } catch (err) {
+      failures++;
+      console.error(`${source.id}: FAILED, keeping the last valid data. ${(err as Error).message}`);
+    }
+  }
+
+  if (changed) {
+    const manifest: Manifest = {
+      generatedBy: 'https://github.com/jvendrell1/speed-camera-open-data',
+      disclaimer:
+        'Unofficial redistribution of official open data. May be outdated or incomplete. Not legal advice. Always obey posted speed limits.',
+      sources: [...entries.values()].sort((a, b) => a.id.localeCompare(b.id)),
+    };
+    await writeFile(MANIFEST, json(manifest));
+  }
+  return failures === 0 ? 0 : 1;
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  process.exitCode = await main();
+}
