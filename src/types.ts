@@ -24,7 +24,10 @@ export interface Radar {
   sourceId: string;
   /** Identifier used by the publisher for this record. */
   sourceRecordId: string;
-  /** Point where enforcement happens. For a section: the section end. */
+  /**
+   * Point where enforcement happens. For a section: the section end, or the start when the
+   * publisher gives no end coordinate (then `sectionLengthM` gives the length).
+   */
   point: LatLon;
   sectionStart?: LatLon;
   sectionEnd?: LatLon;

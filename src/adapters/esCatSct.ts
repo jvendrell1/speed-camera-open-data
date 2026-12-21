@@ -10,7 +10,15 @@ import { utmToLatLon } from '../utm.js';
  * (ETRS89); kilometre points and coordinates use a decimal comma. Road names may contain
  * spaces ("C-32 nord") and a PK may be a range ("1,8 -3,0"), so columns are cut by offset,
  * not split on whitespace. The file has no record id, no direction and no device type:
- * the id is derived from road + PK + coordinates, and every record is a fixed camera.
+ * the id is derived from road + PK + coordinates.
+ *
+ * A PK range is an average-speed section ("radar de tram"), one record per direction, from
+ * the first PK to the second: SCT lists its section cameras separately
+ * (transit.gencat.cat, "Ubicació cinemòmetres per trams") and announces new ones with the same
+ * ranges (e.g. govern.cat, 2021-03-03: C-31 Badalona, PK 212,276–215,095 and 214,890–211,447).
+ * The file gives one coordinate per range, at the section start, and no end coordinate, so a
+ * section has `sectionStart` (= `point`) and `sectionLengthM` from the PK range, and no
+ * `sectionEnd`. Single-PK records are fixed cameras.
  *
  * Licence: Llicència oberta d'ús d'informació - Catalunya. The content may not be
  * altered, so every record keeps the publisher's values unchanged in `original`.
@@ -57,9 +65,10 @@ export function parseCatSct(text: string): AdapterResult {
       result.rejected.push({ sourceRecordId: id, reason: 'coordinates are not valid UTM 31N inside Catalonia as published (not corrected)' });
       continue;
     }
+    const range = /^(\d+(?:,\d+)?)\s*-\s*(\d+(?:,\d+)?)$/.exec(pk);
     const radar: Radar = {
       country: 'ES',
-      type: 'fixed',
+      type: range ? 'section' : 'fixed',
       sourceId: ES_CAT_SCT.id,
       sourceRecordId: id,
       point,
@@ -68,9 +77,17 @@ export function parseCatSct(text: string): AdapterResult {
       province: 'CATALUNYA',
       original: { Via: via, PK: pk, Velocitat: velocitat, X: x, Y: y },
     };
-    // A single PK only; ranges such as "1,8 -3,0" stay in `original`.
-    const km = /^\d+(,\d+)?$/.test(pk) ? decimal(pk) : undefined;
-    if (km !== undefined) radar.km = km;
+    if (range) {
+      const from = decimal(range[1]!)!;
+      const to = decimal(range[2]!)!;
+      radar.km = from;
+      radar.sectionStart = point;
+      radar.sectionLengthM = Math.round(Math.abs(to - from) * 1000);
+      radar.direction = to >= from ? 'positive' : 'negative';
+    } else {
+      const km = /^\d+(,\d+)?$/.test(pk) ? decimal(pk) : undefined;
+      if (km !== undefined) radar.km = km;
+    }
     const limit = decimal(velocitat);
     if (limit !== undefined) radar.speedLimitKmh = limit;
     result.radars.push(radar);

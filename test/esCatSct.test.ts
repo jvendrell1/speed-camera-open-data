@@ -26,9 +26,11 @@ describe('Servei Català de Trànsit adapter', () => {
     expect(x1.km).toBe(445.35);
   });
 
-  it('keeps a PK range in the original values instead of guessing a kilometre point', () => {
+  it('reads a PK range as an average-speed section: start point and length, no guessed end', () => {
     const range = r.radars.find((x) => x.road === 'X-3cc')!;
-    expect(range.km).toBeUndefined();
+    expect(range).toMatchObject({ type: 'section', km: 1.8, sectionLengthM: 1200, direction: 'positive' });
+    expect(range.sectionStart).toEqual(range.point);
+    expect(range.sectionEnd).toBeUndefined();
     expect(range.original).toEqual({ Via: 'X-3cc', PK: '1,8 -3,0', Velocitat: '90', X: '431016,9542', Y: '4590851,6618' });
   });
 
