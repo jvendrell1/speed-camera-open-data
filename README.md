@@ -5,7 +5,7 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | File | Contents |
 | --- | --- |
 | [`data/es-dgt.geojson`](data/es-dgt.geojson) | Spain, national road network (DGT): fixed cameras and average-speed sections |
-| [`data/es-cat-sct.geojson`](data/es-cat-sct.geojson) | Spain, Catalonia (Servei Català de Trànsit): fixed cameras |
+| [`data/es-cat-sct.geojson`](data/es-cat-sct.geojson) | Spain, Catalonia (Servei Català de Trànsit): fixed cameras and average-speed sections |
 | [`data/es-mad-city.geojson`](data/es-mad-city.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): fixed cameras and average-speed sections |
 | [`data/fr-radars.geojson`](data/fr-radars.geojson) | Metropolitan France (Ministère de l'Intérieur): speed, average-speed, red-light and level-crossing cameras |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
@@ -26,13 +26,13 @@ Only openly licensed sources are included. French overseas territories are left 
 GeoJSON follows [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946) (`[longitude, latitude]`, WGS 84).
 
 - **Fixed cameras** (`type: "fixed"`) are `Point`s. In Spain these are roadside cabins: a cabin does not hold a working camera at all times.
-- **Average-speed sections** (`type: "section"`) are `LineString`s from section start to section end. France publishes a single point per section, so French sections are `Point`s.
+- **Average-speed sections** (`type: "section"`) are `LineString`s from section start to section end. France publishes a single point per section, so French sections are `Point`s. Catalonia publishes each section ("radar de tram") as a kilometre-point range with one coordinate at its start, so Catalan sections are `Point`s at the start, with `section_length_m` from the range.
 - **Red-light** (`type: "red_light"`) and **level-crossing** (`type: "level_crossing"`) cameras are `Point`s (France).
 
 | Property | Meaning |
 | --- | --- |
 | `type` | `fixed` or `section` |
-| `enforcement_point` | `[lon, lat]` where enforcement happens (for sections: the section end) |
+| `enforcement_point` | `[lon, lat]` where enforcement happens (for sections: the section end; Catalonia: the start) |
 | `section_length_m` | Section length in metres, from the official kilometre points (sections only) |
 | `road`, `km` | Road reference and kilometre point (for sections: at the start) |
 | `direction` | `positive` / `negative` (direction of increasing / decreasing kilometre points) or `unknown` |
