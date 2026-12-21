@@ -13,11 +13,12 @@
       "attribution": "Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit",
       "file": "data/es-cat-sct.geojson",
       "notes": "The file states no update date, record ids, directions or device types; publicationTime is therefore null and ids are derived from road, PK and coordinates. Original values are kept unchanged in `original`. Records whose published coordinates are not valid UTM 31N are listed as rejected, not corrected. A PK range (e.g. \"539,2-545,1\") may indicate an average-speed section; such records are published as fixed points with the range kept in `original`.",
-      "fetchedAt": "2026-12-19T15:21:12.522Z",
+      "fetchedAt": "2026-12-21T12:40:29.438Z",
       "publicationTime": null,
       "recordCount": 230,
       "countsByType": {
-        "fixed": 230
+        "fixed": 201,
+        "section": 29
       },
       "rejected": [
         {
