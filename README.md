@@ -8,6 +8,7 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | [`data/es-cat-sct.geojson`](data/es-cat-sct.geojson) | Spain, Catalonia (Servei Català de Trànsit): fixed cameras and average-speed sections |
 | [`data/es-mad-city.geojson`](data/es-mad-city.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): fixed cameras and average-speed sections |
 | [`data/fr-radars.geojson`](data/fr-radars.geojson) | Metropolitan France (Ministère de l'Intérieur): speed, average-speed, red-light and level-crossing cameras |
+| [`data/es-directions.geojson`](data/es-directions.geojson) | Spain: direction of travel enforced by fixed cameras, where derivable from OpenStreetMap (**ODbL**, © OpenStreetMap contributors, see [licence note](data/LICENSE-es-directions.md)) |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
 
 ## Sources
@@ -100,3 +101,9 @@ This is an **unofficial redistribution** of official open data. It may be outdat
 
 - **Code:** [MIT](LICENSE).
 - **Data:** each source keeps its original licence (see the table above and the manifest).
+
+## Camera directions (Spain)
+
+The official sources do not say which direction of travel a fixed camera enforces. `data/es-directions.geojson` adds it where OpenStreetMap shows it: a camera within 25 m of a one-way road (each half of a dual carriageway, motorways, roundabouts) enforces that road's direction. Cameras on two-way roads, or about as close to a two-way road, are left out. Each feature carries `source`, `source_record_id` (matching the camera files), `heading_deg` (0 = north, clockwise), `osm_way_id` and `distance_m`. It is rebuilt monthly from the Geofabrik Spain extract (`npm run build-directions`).
+
+This file is derived from OpenStreetMap and licensed under the ODbL 1.0, © OpenStreetMap contributors. The rest of the repository is unchanged: code under MIT, camera datasets under their publishers' licences.
