@@ -26,13 +26,15 @@
     "prepare": "tsc -p tsconfig.build.json",
     "build-dataset": "tsx src/build-dataset.ts",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build-directions": "tsx src/directions/build.ts"
   },
   "dependencies": {
     "fast-xml-parser": "^5.12.1"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
+    "osm-pbf-parser-node": "^1.1.4",
     "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
