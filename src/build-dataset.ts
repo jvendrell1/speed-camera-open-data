@@ -12,11 +12,12 @@ import { parseCatSct } from './adapters/esCatSct.js';
 import { parseDgtDatex2 } from './adapters/esDgtDatex2.js';
 import { parseMadCity } from './adapters/esMadCity.js';
 import { parseMadRedLight } from './adapters/esMadRedLight.js';
+import { parseDonostia, parseMalagaRedLight, parseSalamancaFixed, parseSalamancaSections } from './adapters/esCityGeoJson.js';
 import { parseFrInterieur } from './adapters/frInterieur.js';
 import { downloadSource } from './fetch.js';
 import { toFeatureCollection, type RadarFeatureCollection } from './geojson.js';
 import { checkRecordCount } from './safety.js';
-import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, ES_MAD_RED_LIGHT, FR_INTERIEUR, type SourceInfo } from './sources.js';
+import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, ES_DONOSTIA, ES_MAD_RED_LIGHT, ES_MALAGA_RED_LIGHT, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, FR_INTERIEUR, type SourceInfo } from './sources.js';
 import type { AdapterResult, RejectedRecord } from './types.js';
 
 const DATA_DIR = new URL('../data/', import.meta.url);
@@ -32,6 +33,9 @@ interface ManifestEntry {
   licenceUrl: string;
   attribution: string;
   file: string;
+  /** Share-alike licence (CC BY-SA, GFDL): the file keeps its own licence note. */
+  shareAlike?: boolean;
+  licenceFile?: string;
   notes: string | null;
   /** When the data in `file` was fetched (only updated when the data changed). */
   fetchedAt: string;
@@ -56,6 +60,11 @@ const ADAPTERS: Array<{ source: SourceInfo; parse: (body: string) => AdapterResu
   { source: ES_CAT_SCT, parse: parseCatSct },
   { source: ES_MAD_CITY, parse: parseMadCity },
   { source: ES_MAD_RED_LIGHT, parse: parseMadRedLight },
+  // Share-alike sources: each writes its own file, with its licence note (see sources.ts).
+  { source: ES_MALAGA_RED_LIGHT, parse: parseMalagaRedLight },
+  { source: ES_DONOSTIA, parse: parseDonostia },
+  { source: ES_SALAMANCA_FIXED, parse: parseSalamancaFixed },
+  { source: ES_SALAMANCA_SECTIONS, parse: parseSalamancaSections },
   // ES_PAMPLONA (parsePamplona) is paused: sig.pamplona.es does not answer requests from
   // cloud hosts (GitHub Actions, Railway), so every scheduled run would fail.
   { source: FR_INTERIEUR, parse: parseFrInterieur },
@@ -118,6 +127,7 @@ async function main(): Promise<number> {
         licenceUrl: source.licenceUrl,
         attribution: source.attribution,
         file: `data/${source.output}`,
+        ...(source.shareAlike ? { shareAlike: true, licenceFile: `data/${source.licenceFile}` } : {}),
         notes: source.notes ?? null,
         // fetchedAt only moves when the data changed, so unchanged runs commit nothing.
         fetchedAt: dataChanged || !old ? new Date().toISOString() : old.fetchedAt,

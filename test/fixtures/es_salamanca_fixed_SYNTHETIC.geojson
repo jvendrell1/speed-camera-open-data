@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":"Radares_Fijos.1","geometry":{"type":"MultiPoint","coordinates":[[-5.67012994,40.95233426]]},"properties":{"fid":1,"Ubicación":"Avenida Inventada","vmax":50,"Latitud":4536899.318,"Longitud":275264.675}},
+{"type":"Feature","id":"Radares_Fijos.2","geometry":{"type":"MultiPoint","coordinates":[[-5.66292203,40.94945195]]},"properties":{"fid":2,"Ubicación":"Calle de Prueba","vmax":30,"Latitud":4536560.787,"Longitud":275861.646}},
+{"type":"Feature","id":"Radares_Fijos.3","geometry":{"type":"MultiPoint","coordinates":[]},"properties":{"fid":3,"Ubicación":"Sin posición","vmax":50}}
+]}

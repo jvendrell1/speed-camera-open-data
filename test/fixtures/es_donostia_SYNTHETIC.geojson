@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":0,"geometry":{"type":"Point","coordinates":[-1.9661588392896392,43.32214997087866]},"properties":{"FID":0,"IzenKalea":"Kale asmatua","Abiadura":30}},
+{"type":"Feature","id":1,"geometry":{"type":"Point","coordinates":[-1.9490108791554677,43.32141377957433]},"properties":{"FID":1,"IzenKalea":"Proba hiribidea","Abiadura":50}},
+{"type":"Feature","id":2,"geometry":{"type":"Point","coordinates":[-3.7,40.4]},"properties":{"FID":2,"IzenKalea":"Kanpoan","Abiadura":50}}
+]}

@@ -1,0 +1,6 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":"x.1","geometry":{"type":"Point","coordinates":[-4.44834349,36.7149806,0]},"properties":{"ID":90001,"NOMBRE":"Foto-Rojo Plaza Inventada, sentido este","DESCRIPCION":"Plaza Inventada sentido este","DIRECCION":"PLAZA INVENTADA, 1 ","TITULARIDAD":"MUNICIPAL"}},
+{"type":"Feature","id":"x.2","geometry":{"type":"Point","coordinates":[-4.47560748,36.71642191,0]},"properties":{"ID":90002,"NOMBRE":"Foto-Rojo Calle de Prueba dirección Hospital","DESCRIPCION":"C/ de Prueba nº 5 dirección Hospital","DIRECCION":"CALLE DE PRUEBA, 5 ","TITULARIDAD":"MUNICIPAL"}},
+{"type":"Feature","id":"x.3","geometry":null,"properties":{"ID":90003,"NOMBRE":"Sin posición"}},
+{"type":"Feature","id":"x.4","geometry":{"type":"Point","coordinates":[2.17,41.38]},"properties":{"ID":90004,"NOMBRE":"Fuera"}}
+]}
