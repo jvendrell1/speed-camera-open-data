@@ -1,0 +1,1670 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7010164871,
+          40.4892018945
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "109",
+        "enforcement_point": [
+          -3.7010164871,
+          40.4892018945
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. CARDENAL HERRERA ORIA, 83",
+        "device_type": null,
+        "in_service_since": "2009-03-13",
+        "original": {
+          "id": "109",
+          "nombre": "AVDA. CARDENAL HERRERA ORIA, 83",
+          "distrito": "8",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2009/03/13",
+          "utm_x": "440590.410952932",
+          "utm_y": "4482292.13425298",
+          "longitud": "-3.7010164871",
+          "latitud": "40.4892018945"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1465",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6559439952,
+          40.422857274
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1465",
+        "enforcement_point": [
+          -3.6559439952,
+          40.422857274
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. MARQUÉS CORBERA - RICARDO ORTIZ",
+        "device_type": null,
+        "in_service_since": "2016-02-02",
+        "original": {
+          "id": "1465",
+          "nombre": "AVDA. MARQUÉS CORBERA - RICARDO ORTIZ",
+          "distrito": "15",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2016/02/02",
+          "utm_x": "444355.524465807",
+          "utm_y": "4474898.49945582",
+          "longitud": "-3.6559439952",
+          "latitud": "40.422857274"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1466",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6240829937,
+          40.441637274
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1466",
+        "enforcement_point": [
+          -3.6240829937,
+          40.441637274
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "ALCALA - SAN ROMUALDO",
+        "device_type": null,
+        "in_service_since": "2016-02-02",
+        "original": {
+          "id": "1466",
+          "nombre": "ALCALA - SAN ROMUALDO",
+          "distrito": "20",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2016/02/02",
+          "utm_x": "447073.073554776",
+          "utm_y": "4476963.49414525",
+          "longitud": "-3.6240829937",
+          "latitud": "40.441637274"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1467",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6400923957,
+          40.4305566417
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1467",
+        "enforcement_point": [
+          -3.6400923957,
+          40.4305566417
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "ASCAO - EMILIO FERRARI",
+        "device_type": null,
+        "in_service_since": "2016-02-02",
+        "original": {
+          "id": "1467",
+          "nombre": "ASCAO - EMILIO FERRARI",
+          "distrito": "15",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2016/02/02",
+          "utm_x": "445706.434487921",
+          "utm_y": "4475743.26356573",
+          "longitud": "-3.6400923957",
+          "latitud": "40.4305566417"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1468",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7008300961,
+          40.4385439218
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1468",
+        "enforcement_point": [
+          -3.7008300961,
+          40.4385439218
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "JOSE ABASCAL - SANTA ENGRACIA",
+        "device_type": null,
+        "in_service_since": "2016-02-02",
+        "original": {
+          "id": "1468",
+          "nombre": "JOSE ABASCAL - SANTA ENGRACIA",
+          "distrito": "7",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2016/02/02",
+          "utm_x": "440561.568956161",
+          "utm_y": "4476668.94997951",
+          "longitud": "-3.7008300961",
+          "latitud": "40.4385439218"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1469",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6804097668,
+          40.4041263295
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1469",
+        "enforcement_point": [
+          -3.6804097668,
+          40.4041263295
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. CIUDAD BARCELONA - MENÉNDEZ PELAYO",
+        "device_type": null,
+        "in_service_since": "2016-02-02",
+        "original": {
+          "id": "1469",
+          "nombre": "AVDA. CIUDAD BARCELONA - MENÉNDEZ PELAYO",
+          "distrito": "3",
+          "id_cruce": "704",
+          "activo": "1",
+          "fecha_denuncia": "2016/02/02",
+          "utm_x": "442264.042228359",
+          "utm_y": "4472835.07029406",
+          "longitud": "-3.6804097668",
+          "latitud": "40.4041263295"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1470",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7022643634,
+          40.4798344986
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1470",
+        "enforcement_point": [
+          -3.7022643634,
+          40.4798344986
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "MONFORTE DE LEMOS - FINISTERRE",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "1470",
+          "nombre": "MONFORTE DE LEMOS - FINISTERRE",
+          "distrito": "8",
+          "id_cruce": "706",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "440476.380671942",
+          "utm_y": "4481253.18612514",
+          "longitud": "-3.7022643634",
+          "latitud": "40.4798344986"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1471",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6729404308,
+          40.4392447733
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1471",
+        "enforcement_point": [
+          -3.6729404308,
+          40.4392447733
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. AMERICA - CARTAGENA",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "1471",
+          "nombre": "AVDA. AMERICA - CARTAGENA",
+          "distrito": "5",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "442927.543009459",
+          "utm_y": "4476728.35017722",
+          "longitud": "-3.6729404308",
+          "latitud": "40.4392447733"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1472",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7933020812,
+          40.4622719402
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1472",
+        "enforcement_point": [
+          -3.7933020812,
+          40.4622719402
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "CNO BARRIAL - FDO LAZARO CARRETER",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "1472",
+          "nombre": "CNO BARRIAL - FDO LAZARO CARRETER",
+          "distrito": "9",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "432742.469120211",
+          "utm_y": "4479369.10685950",
+          "longitud": "-3.7933020812",
+          "latitud": "40.4622719402"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1473",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7743349565,
+          40.3969437376
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1473",
+        "enforcement_point": [
+          -3.7743349565,
+          40.3969437376
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "CTRA. CARABANCHEL ARAVACA - VILLAVICIOSA",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "1473",
+          "nombre": "CTRA. CARABANCHEL ARAVACA - VILLAVICIOSA",
+          "distrito": "10",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "434286.991976386",
+          "utm_y": "4472103.39180910",
+          "longitud": "-3.7743349565",
+          "latitud": "40.3969437376"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1474",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7658350497,
+          40.3695005251
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1474",
+        "enforcement_point": [
+          -3.7658350497,
+          40.3695005251
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. DE LA PESETA - CTRA BARRIO FORTUNA",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "1474",
+          "nombre": "AVDA. DE LA PESETA - CTRA  BARRIO FORTUNA",
+          "distrito": "10",
+          "id_cruce": "703",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "434981.951894882",
+          "utm_y": "4469050.93347739",
+          "longitud": "-3.7658350497",
+          "latitud": "40.3695005251"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1475",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7173362328,
+          40.3968891906
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1475",
+        "enforcement_point": [
+          -3.7173362328,
+          40.3968891906
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "GRAL RICARDOS - PSO QUINCE DE MAYO",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "1475",
+          "nombre": "GRAL RICARDOS - PSO QUINCE DE MAYO",
+          "distrito": "11",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "439124.113846667",
+          "utm_y": "4472056.52730187",
+          "longitud": "-3.7173362328",
+          "latitud": "40.3968891906"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1547",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7086700995,
+          40.4388499083
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1547",
+        "enforcement_point": [
+          -3.7086700995,
+          40.4388499083
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "CEA BERMÚDEZ - VALLEHERMOSO",
+        "device_type": null,
+        "in_service_since": "2016-02-02",
+        "original": {
+          "id": "1547",
+          "nombre": "CEA BERMÚDEZ - VALLEHERMOSO",
+          "distrito": "7",
+          "id_cruce": "703",
+          "activo": "1",
+          "fecha_denuncia": "2016/02/02",
+          "utm_x": "439896.913814858",
+          "utm_y": "4476708.21975602",
+          "longitud": "-3.7086700995",
+          "latitud": "40.4388499083"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1550",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6811544193,
+          40.4409330874
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1550",
+        "enforcement_point": [
+          -3.6811544193,
+          40.4409330874
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "JOAQUIN COSTA, 36",
+        "device_type": null,
+        "in_service_since": "2024-01-15",
+        "original": {
+          "id": "1550",
+          "nombre": "JOAQUIN COSTA, 36",
+          "distrito": "5",
+          "id_cruce": "703",
+          "activo": "1",
+          "fecha_denuncia": "2024/01/15",
+          "utm_x": "442232.349991532",
+          "utm_y": "4476921.09279313",
+          "longitud": "-3.6811544193",
+          "latitud": "40.4409330874"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:1551",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6797031586,
+          40.4394873905
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "1551",
+        "enforcement_point": [
+          -3.6797031586,
+          40.4394873905
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "FRANCISCO SILVELA, 99",
+        "device_type": null,
+        "in_service_since": "2024-01-15",
+        "original": {
+          "id": "1551",
+          "nombre": "FRANCISCO SILVELA, 99",
+          "distrito": "5",
+          "id_cruce": "704",
+          "activo": "1",
+          "fecha_denuncia": "2024/01/15",
+          "utm_x": "442354.195188835",
+          "utm_y": "4476759.67234826",
+          "longitud": "-3.6797031586",
+          "latitud": "40.4394873905"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:220",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.625218726,
+          40.420342866
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "220",
+        "enforcement_point": [
+          -3.625218726,
+          40.420342866
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "HNOS. GARCÍA NOBLEJAS 123",
+        "device_type": null,
+        "in_service_since": "2007-09-01",
+        "original": {
+          "id": "220",
+          "nombre": "HNOS. GARCÍA NOBLEJAS 123",
+          "distrito": "20",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2007/09/01",
+          "utm_x": "446960.026277017",
+          "utm_y": "4474600.50514584",
+          "longitud": "-3.625218726",
+          "latitud": "40.420342866"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:436",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7597718446,
+          40.3840856059
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "436",
+        "enforcement_point": [
+          -3.7597718446,
+          40.3840856059
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. DE LOS POBLADOS, 45",
+        "device_type": null,
+        "in_service_since": "2009-11-30",
+        "original": {
+          "id": "436",
+          "nombre": "AVDA. DE LOS POBLADOS, 45",
+          "distrito": "10",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2009/11/30",
+          "utm_x": "435510.620227769",
+          "utm_y": "4470665.42447224",
+          "longitud": "-3.7597718446",
+          "latitud": "40.3840856059"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:439",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6905586181,
+          40.4546415783
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "439",
+        "enforcement_point": [
+          -3.6905586181,
+          40.4546415783
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "PO CASTELLANA, 105",
+        "device_type": null,
+        "in_service_since": "2009-11-30",
+        "original": {
+          "id": "439",
+          "nombre": "PO CASTELLANA, 105",
+          "distrito": "6",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2009/11/30",
+          "utm_x": "441446.686823359",
+          "utm_y": "4478448.93021622",
+          "longitud": "-3.6905586181",
+          "latitud": "40.4546415783"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:535",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6547944705,
+          40.4107437065
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "535",
+        "enforcement_point": [
+          -3.6547944705,
+          40.4107437065
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "CAMINO DE LOS VINATEROS, 47",
+        "device_type": null,
+        "in_service_since": "2009-12-06",
+        "original": {
+          "id": "535",
+          "nombre": "CAMINO DE LOS VINATEROS, 47",
+          "distrito": "14",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2009/12/06",
+          "utm_x": "444443.077431011",
+          "utm_y": "4473553.17735987",
+          "longitud": "-3.6547944705",
+          "latitud": "40.4107437065"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:536",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5936820013,
+          40.4602447254
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "536",
+        "enforcement_point": [
+          -3.5936820013,
+          40.4602447254
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. LOGROÑO, 44",
+        "device_type": null,
+        "in_service_since": "2009-12-17",
+        "original": {
+          "id": "536",
+          "nombre": "AVDA. LOGROÑO, 44",
+          "distrito": "21",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2009/12/17",
+          "utm_x": "449665.206915011",
+          "utm_y": "4479011.14474543",
+          "longitud": "-3.5936820013",
+          "latitud": "40.4602447254"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:538",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7174549089,
+          40.4940829958
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "538",
+        "enforcement_point": [
+          -3.7174549089,
+          40.4940829958
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "VENTISQUERO DE LA CONDESA, 42",
+        "device_type": null,
+        "in_service_since": "2009-11-30",
+        "original": {
+          "id": "538",
+          "nombre": "VENTISQUERO DE LA CONDESA, 42",
+          "distrito": "8",
+          "id_cruce": "705",
+          "activo": "1",
+          "fecha_denuncia": "2009/11/30",
+          "utm_x": "439201.685449699",
+          "utm_y": "4482845.13942658",
+          "longitud": "-3.7174549089",
+          "latitud": "40.4940829958"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:539",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7101321157,
+          40.4400855314
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "539",
+        "enforcement_point": [
+          -3.7101321157,
+          40.4400855314
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. FILIPINAS, 18",
+        "device_type": null,
+        "in_service_since": "2009-12-08",
+        "original": {
+          "id": "539",
+          "nombre": "AVDA. FILIPINAS, 18",
+          "distrito": "7",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2009/12/08",
+          "utm_x": "439774.020292001",
+          "utm_y": "4476846.36984211",
+          "longitud": "-3.7101321157",
+          "latitud": "40.4400855314"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:541",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7121073462,
+          40.4805258079
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "541",
+        "enforcement_point": [
+          -3.7121073462,
+          40.4805258079
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. ILUSTRACIÓN - BETANZOS",
+        "device_type": null,
+        "in_service_since": "2009-11-30",
+        "original": {
+          "id": "541",
+          "nombre": "AVDA. ILUSTRACIÓN - BETANZOS",
+          "distrito": "8",
+          "id_cruce": "704",
+          "activo": "1",
+          "fecha_denuncia": "2009/11/30",
+          "utm_x": "439642.706142813",
+          "utm_y": "4481336.60727126",
+          "longitud": "-3.7121073462",
+          "latitud": "40.4805258079"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:542",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.692869844,
+          40.3417520665
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "542",
+        "enforcement_point": [
+          -3.692869844,
+          40.3417520665
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. ANDALUCÍA - METRO SAN CRISTOBAL",
+        "device_type": null,
+        "in_service_since": "2009-11-30",
+        "original": {
+          "id": "542",
+          "nombre": "AVDA. ANDALUCÍA - METRO SAN CRISTOBAL",
+          "distrito": "17",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2009/11/30",
+          "utm_x": "441152.501967866",
+          "utm_y": "4465919.82060939",
+          "longitud": "-3.692869844",
+          "latitud": "40.3417520665"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:545",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6898008507,
+          40.4622331742
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "545",
+        "enforcement_point": [
+          -3.6898008507,
+          40.4622331742
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "PO CASTELLANA, 167",
+        "device_type": null,
+        "in_service_since": "2006-10-26",
+        "original": {
+          "id": "545",
+          "nombre": "PO CASTELLANA, 167",
+          "distrito": "6",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2006/10/26",
+          "utm_x": "441517.522820745",
+          "utm_y": "4479291.09761653",
+          "longitud": "-3.6898008507",
+          "latitud": "40.4622331742"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:618",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6681907945,
+          40.4210668083
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "618",
+        "enforcement_point": [
+          -3.6681907945,
+          40.4210668083
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "O'DONNELL CARRIL CENTRAL",
+        "device_type": null,
+        "in_service_since": "2010-07-08",
+        "original": {
+          "id": "618",
+          "nombre": "O'DONNELL CARRIL CENTRAL",
+          "distrito": "4",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2010/07/08",
+          "utm_x": "443315.104089356",
+          "utm_y": "4474707.54321964",
+          "longitud": "-3.6681907945",
+          "latitud": "40.4210668083"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:718",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7138248378,
+          40.483268463
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "718",
+        "enforcement_point": [
+          -3.7138248378,
+          40.483268463
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "CARDENAL HERRERA ORIA - LA MASÓ",
+        "device_type": null,
+        "in_service_since": "2012-04-09",
+        "original": {
+          "id": "718",
+          "nombre": "CARDENAL HERRERA ORIA - LA MASÓ",
+          "distrito": "8",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2012/04/09",
+          "utm_x": "439499.595070327",
+          "utm_y": "4481642.22039295",
+          "longitud": "-3.7138248378",
+          "latitud": "40.483268463"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:720",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6364171274,
+          40.4005139447
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "720",
+        "enforcement_point": [
+          -3.6364171274,
+          40.4005139447
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "FUENTE CARRANTONA - HACIENDA PAVONES",
+        "device_type": null,
+        "in_service_since": "2012-04-09",
+        "original": {
+          "id": "720",
+          "nombre": "FUENTE CARRANTONA - HACIENDA PAVONES",
+          "distrito": "14",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2012/04/09",
+          "utm_x": "445994.162733873",
+          "utm_y": "4472406.29245765",
+          "longitud": "-3.6364171274",
+          "latitud": "40.4005139447"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6597406438,
+          40.4910061217
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "722",
+        "enforcement_point": [
+          -3.6597406438,
+          40.4910061217
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "FRANCISCO PI Y MARGALL ESQ. ANA DE AUSTRIA",
+        "device_type": null,
+        "in_service_since": "2014-07-23",
+        "original": {
+          "id": "722",
+          "nombre": "FRANCISCO PI Y MARGALL ESQ. ANA DE AUSTRIA",
+          "distrito": "16",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2014/07/23",
+          "utm_x": "444089.969701589",
+          "utm_y": "4482465.43224735",
+          "longitud": "-3.6597406438",
+          "latitud": "40.4910061217"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:724",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7109220647,
+          40.4300319733
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "724",
+        "enforcement_point": [
+          -3.7109220647,
+          40.4300319733
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "ALBERTO AGUILERA - BALTASAR GRACIÁN",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "724",
+          "nombre": "ALBERTO AGUILERA - BALTASAR GRACIÁN",
+          "distrito": "1",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "439698.043378733",
+          "utm_y": "4475730.96421596",
+          "longitud": "-3.7109220647",
+          "latitud": "40.4300319733"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:728",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6833071686,
+          40.4429457244
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "728",
+        "enforcement_point": [
+          -3.6833071686,
+          40.4429457244
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "JOAQUIN COSTA - VELAZQUEZ",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "728",
+          "nombre": "JOAQUIN COSTA - VELAZQUEZ",
+          "distrito": "5",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "442051.505618135",
+          "utm_y": "4477145.90568893",
+          "longitud": "-3.6833071686",
+          "latitud": "40.4429457244"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:734",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7184266162,
+          40.3846754884
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "734",
+        "enforcement_point": [
+          -3.7184266162,
+          40.3846754884
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "VIA LUSITANA - PL ELÍPTICA",
+        "device_type": null,
+        "in_service_since": "2016-09-26",
+        "original": {
+          "id": "734",
+          "nombre": "VIA LUSITANA - PL ELÍPTICA",
+          "distrito": "11",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2016/09/26",
+          "utm_x": "439020.562988094",
+          "utm_y": "4470701.56814429",
+          "longitud": "-3.7184266162",
+          "latitud": "40.3846754884"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:746",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7111492504,
+          40.4712392555
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "746",
+        "enforcement_point": [
+          -3.7111492504,
+          40.4712392555
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "SINESIO DELGADO GTA P. CEBRERO",
+        "device_type": null,
+        "in_service_since": "2014-06-30",
+        "original": {
+          "id": "746",
+          "nombre": "SINESIO DELGADO GTA P. CEBRERO",
+          "distrito": "8",
+          "id_cruce": "703",
+          "activo": "1",
+          "fecha_denuncia": "2014/06/30",
+          "utm_x": "439715.608156085",
+          "utm_y": "4480305.13829114",
+          "longitud": "-3.7111492504",
+          "latitud": "40.4712392555"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:768",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6775372425,
+          40.4146537827
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "768",
+        "enforcement_point": [
+          -3.6775372425,
+          40.4146537827
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "MENÉNDEZ PELAYO - NIÑO JESÚS",
+        "device_type": null,
+        "in_service_since": "2012-02-23",
+        "original": {
+          "id": "768",
+          "nombre": "MENÉNDEZ PELAYO - NIÑO JESÚS",
+          "distrito": "3",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2012/02/23",
+          "utm_x": "442516.749272585",
+          "utm_y": "4474001.73839439",
+          "longitud": "-3.6775372425",
+          "latitud": "40.4146537827"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:769",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.673091969,
+          40.4069424564
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "769",
+        "enforcement_point": [
+          -3.673091969,
+          40.4069424564
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. MEDITERRÁNEO, 32",
+        "device_type": null,
+        "in_service_since": "2011-12-12",
+        "original": {
+          "id": "769",
+          "nombre": "AVDA. MEDITERRÁNEO, 32",
+          "distrito": "3",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2011/12/12",
+          "utm_x": "442887.376718079",
+          "utm_y": "4473142.90408450",
+          "longitud": "-3.673091969",
+          "latitud": "40.4069424564"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:770",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6750225366,
+          40.4352122061
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "770",
+        "enforcement_point": [
+          -3.6750225366,
+          40.4352122061
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "FRANCISCO SILVELA, 62",
+        "device_type": null,
+        "in_service_since": "2011-12-12",
+        "original": {
+          "id": "770",
+          "nombre": "FRANCISCO SILVELA, 62",
+          "distrito": "4",
+          "id_cruce": "701",
+          "activo": "1",
+          "fecha_denuncia": "2011/12/12",
+          "utm_x": "442747.536501916",
+          "utm_y": "4476282.08317224",
+          "longitud": "-3.6750225366",
+          "latitud": "40.4352122061"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_mad_red_light:832",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6930234935,
+          40.3506812408
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_mad_red_light",
+        "source_record_id": "832",
+        "enforcement_point": [
+          -3.6930234935,
+          40.3506812408
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "MADRID",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "AVDA. ANDALUCÍA - ALCOCER",
+        "device_type": null,
+        "in_service_since": "2012-09-06",
+        "original": {
+          "id": "832",
+          "nombre": "AVDA. ANDALUCÍA - ALCOCER",
+          "distrito": "17",
+          "id_cruce": "702",
+          "activo": "1",
+          "fecha_denuncia": "2012/09/06",
+          "utm_x": "441147.213532004",
+          "utm_y": "4466911.04513080",
+          "longitud": "-3.6930234935",
+          "latitud": "40.3506812408"
+        }
+      }
+    }
+  ]
+}

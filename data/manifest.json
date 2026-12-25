@@ -135,6 +135,26 @@
       "excluded": []
     },
     {
+      "id": "es_mad_red_light",
+      "country": "ES",
+      "publisher": "Ayuntamiento de Madrid",
+      "dataset": "Semáforos con control foto-rojo (205193-0-semaforos-foto-rojo, datos.madrid.es)",
+      "sourceUrl": "https://datos.madrid.es/dataset/205193-0-semaforos-foto-rojo/resource/205193-1-semaforos-foto-rojo-csv/download/205193-1-semaforos-foto-rojo-csv.csv",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0",
+      "file": "data/es-mad-red-light.geojson",
+      "notes": "Red-light cameras: one record per controlled junction approach, active ones only. No direction is published. Updated yearly.",
+      "fetchedAt": "2026-12-25T19:40:45.257Z",
+      "publicationTime": null,
+      "recordCount": 37,
+      "countsByType": {
+        "red_light": 37
+      },
+      "rejected": [],
+      "excluded": []
+    },
+    {
       "id": "fr_interieur_fixed",
       "country": "FR",
       "publisher": "Ministère de l'Intérieur, France",
