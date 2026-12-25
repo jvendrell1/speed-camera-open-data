@@ -12,12 +12,11 @@ import { parseCatSct } from './adapters/esCatSct.js';
 import { parseDgtDatex2 } from './adapters/esDgtDatex2.js';
 import { parseMadCity } from './adapters/esMadCity.js';
 import { parseMadRedLight } from './adapters/esMadRedLight.js';
-import { parsePamplona } from './adapters/esPamplona.js';
 import { parseFrInterieur } from './adapters/frInterieur.js';
 import { downloadSource } from './fetch.js';
 import { toFeatureCollection, type RadarFeatureCollection } from './geojson.js';
 import { checkRecordCount } from './safety.js';
-import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, ES_MAD_RED_LIGHT, ES_PAMPLONA, FR_INTERIEUR, type SourceInfo } from './sources.js';
+import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, ES_MAD_RED_LIGHT, FR_INTERIEUR, type SourceInfo } from './sources.js';
 import type { AdapterResult, RejectedRecord } from './types.js';
 
 const DATA_DIR = new URL('../data/', import.meta.url);
@@ -57,7 +56,8 @@ const ADAPTERS: Array<{ source: SourceInfo; parse: (body: string) => AdapterResu
   { source: ES_CAT_SCT, parse: parseCatSct },
   { source: ES_MAD_CITY, parse: parseMadCity },
   { source: ES_MAD_RED_LIGHT, parse: parseMadRedLight },
-  { source: ES_PAMPLONA, parse: parsePamplona },
+  // ES_PAMPLONA (parsePamplona) is paused: sig.pamplona.es does not answer requests from
+  // cloud hosts (GitHub Actions, Railway), so every scheduled run would fail.
   { source: FR_INTERIEUR, parse: parseFrInterieur },
 ];
 
