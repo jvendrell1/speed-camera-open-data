@@ -1,0 +1,6 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":"SEGU_Pto_Cinemometro.1","geometry":{"type":"Point","coordinates":[-1.66448119,42.82999253]},"properties":{"FEATURE":7015,"ID":1,"ID_N":"TEST01","TIPO":"Elemento en vía pública","CATEGORIA":"Cinemómetro","UBICACION":"Avda. Inventada - Plaza Ficticia","COLOCACION":"poste"}},
+{"type":"Feature","id":"SEGU_Pto_Cinemometro.2","geometry":{"type":"Point","coordinates":[-1.66129531,42.82333393]},"properties":{"FEATURE":7015,"ID":2,"ID_N":"TEST02","TIPO":"Elemento en vía pública","CATEGORIA":"Cinemómetro","UBICACION":"Calle de Prueba","COLOCACION":"lateral"}},
+{"type":"Feature","id":"SEGU_Pto_Cinemometro.3","geometry":null,"properties":{"FEATURE":7015,"ID":3,"ID_N":"TEST03","UBICACION":null,"COLOCACION":"túnel"}},
+{"type":"Feature","id":"SEGU_Pto_Cinemometro.4","geometry":{"type":"Point","coordinates":[2.17,41.38]},"properties":{"ID":4,"ID_N":"TEST04","UBICACION":"Fuera"}}
+]}

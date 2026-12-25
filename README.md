@@ -7,6 +7,8 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | [`data/es-dgt.geojson`](data/es-dgt.geojson) | Spain, national road network (DGT): fixed cameras and average-speed sections |
 | [`data/es-cat-sct.geojson`](data/es-cat-sct.geojson) | Spain, Catalonia (Servei Català de Trànsit): fixed cameras and average-speed sections |
 | [`data/es-mad-city.geojson`](data/es-mad-city.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): fixed cameras and average-speed sections |
+| [`data/es-mad-red-light.geojson`](data/es-mad-red-light.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): red-light cameras |
+| [`data/es-pamplona-city.geojson`](data/es-pamplona-city.geojson) | Spain, city of Pamplona (Ayuntamiento de Pamplona): fixed camera sites |
 | [`data/fr-radars.geojson`](data/fr-radars.geojson) | Metropolitan France (Ministère de l'Intérieur): speed, average-speed, red-light and level-crossing cameras |
 | [`data/es-directions.geojson`](data/es-directions.geojson) | Spain: direction of travel enforced by fixed cameras, where derivable from OpenStreetMap (**ODbL**, © OpenStreetMap contributors, see [licence note](data/LICENSE-es-directions.md)) |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
@@ -18,6 +20,8 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | Spain | Dirección General de Tráfico (DGT) | [Radares fijos DGT, DATEX II](https://nap.dgt.es/datex2/dgt/PredefinedLocationsPublication/radares/content.xml) via the [National Access Point](https://nap.dgt.es/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Declared hourly; checked every 6 h | ✅ Published |
 | Spain (Catalonia) | Servei Català de Trànsit, Generalitat de Catalunya | [Radars fixos de Catalunya](https://analisi.transparenciacatalunya.cat/d/re3y-fftf) ([file](https://transit.gencat.cat/web/.content/documents/seguretat_viaria/radars.txt)) | [Llicència oberta d'ús d'informació - Catalunya](https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies) | Declared daily; no date in the file | ✅ Published |
 | Spain (Madrid city) | Ayuntamiento de Madrid | [Radares fijos y móviles](https://datos.madrid.es/dataset/300049-0-radares-fijos-moviles) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Not stated | ✅ Published |
+| Spain (Madrid city) | Ayuntamiento de Madrid | [Semáforos con control foto-rojo](https://datos.madrid.es/dataset/205193-0-semaforos-foto-rojo) (red-light cameras) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Yearly | ✅ Published |
+| Spain (Pamplona city) | Ayuntamiento de Pamplona | [Control de tráfico: cinemómetros](https://datosabiertos.navarra.es/dataset/spapamplona_segu_pto_cinemometro) (read from the city's [WFS](https://sig.pamplona.es/ogc/wfs)) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Not stated | ✅ Published |
 | France (metropolitan) | Ministère de l'Intérieur | [Liste des radars fixes en France](https://www.data.gouv.fr/datasets/liste-des-radars-fixes-en-france) (CSV; the newest file is found through the data.gouv.fr API) | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) | About once a year; checked every 6 h | ✅ Published |
 
 Only openly licensed sources are included. French overseas territories are left out for now; their records are counted in the manifest's `excluded`. **Portugal** and the **Basque Country** are intentionally excluded until their reuse terms are confirmed in writing. Other Spanish regional and municipal open datasets may be added later. Source-specific caveats are in the `notes` field of the manifest.
@@ -27,6 +31,7 @@ Only openly licensed sources are included. French overseas territories are left 
 GeoJSON follows [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946) (`[longitude, latitude]`, WGS 84).
 
 - **Fixed cameras** (`type: "fixed"`) are `Point`s. In Spain these are roadside cabins: a cabin does not hold a working camera at all times.
+- **Red-light cameras** (`type: "red_light"`) are `Point`s at the controlled junction approach (Madrid; France).
 - **Average-speed sections** (`type: "section"`) are `LineString`s from section start to section end. France publishes a single point per section, so French sections are `Point`s. Catalonia publishes each section ("radar de tram") as a kilometre-point range with one coordinate at its start, so Catalan sections are `Point`s at the start, with `section_length_m` from the range.
 - **Red-light** (`type: "red_light"`) and **level-crossing** (`type: "level_crossing"`) cameras are `Point`s (France).
 
@@ -86,6 +91,8 @@ When you use the data, credit the original publishers. The required attributions
 > Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit
 
 > Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0
+
+> Contains data from Ayuntamiento de Pamplona, CC BY 4.0
 
 > Ministère de l'Intérieur, Liste des radars fixes en France (data.gouv.fr), Licence Ouverte 2.0, with the date of the last update given in the manifest's `publicationTime`
 

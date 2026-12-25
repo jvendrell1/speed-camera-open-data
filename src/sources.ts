@@ -57,6 +57,32 @@ export const ES_MAD_CITY: SourceInfo = {
     'Directions are free text ("Sentido") and kept as direction_name. The publisher states no update frequency.',
 };
 
+export const ES_MAD_RED_LIGHT: SourceInfo = {
+  id: 'es_mad_red_light',
+  country: 'ES',
+  publisher: 'Ayuntamiento de Madrid',
+  dataset: 'Semáforos con control foto-rojo (205193-0-semaforos-foto-rojo, datos.madrid.es)',
+  url: 'https://datos.madrid.es/dataset/205193-0-semaforos-foto-rojo/resource/205193-1-semaforos-foto-rojo-csv/download/205193-1-semaforos-foto-rojo-csv.csv',
+  licence: 'CC BY 4.0',
+  licenceUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  attribution: 'Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0',
+  output: 'es-mad-red-light.geojson',
+  notes: 'Red-light cameras: one record per controlled junction approach, active ones only. No direction is published. Updated yearly.',
+};
+
+export const ES_PAMPLONA: SourceInfo = {
+  id: 'es_pamplona_city',
+  country: 'ES',
+  publisher: 'Ayuntamiento de Pamplona',
+  dataset: 'Control de tráfico: cinemómetros (SEGU_Pto_Cinemometro, via datosabiertos.navarra.es)',
+  url: 'https://sig.pamplona.es/ogc/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=SEGU_Pto_Cinemometro&outputFormat=application/json&srsName=EPSG:4326',
+  licence: 'CC BY 4.0',
+  licenceUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  attribution: 'Contains data from Ayuntamiento de Pamplona, CC BY 4.0',
+  output: 'es-pamplona-city.geojson',
+  notes: 'Fixed speed camera housings; the city may rotate cameras between them. No direction or limit is published.',
+};
+
 export const FR_INTERIEUR: SourceInfo = {
   id: 'fr_interieur_fixed',
   country: 'FR',
@@ -75,4 +101,4 @@ export const FR_INTERIEUR: SourceInfo = {
     'French law restricts how a driving aid may signal camera positions to drivers.',
 };
 
-export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY, FR_INTERIEUR];
+export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY, ES_MAD_RED_LIGHT, ES_PAMPLONA, FR_INTERIEUR];
