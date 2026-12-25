@@ -13,6 +13,7 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | [`data/es-salamanca-fixed.geojson`](data/es-salamanca-fixed.geojson), [`data/es-salamanca-sections.geojson`](data/es-salamanca-sections.geojson) | Spain, city of Salamanca: fixed cameras and average-speed sections, with limits (**GNU FDL**, see [licence note](data/LICENSE-es-salamanca.md)) |
 | [`data/fr-radars.geojson`](data/fr-radars.geojson) | Metropolitan France (Ministère de l'Intérieur): speed, average-speed, red-light and level-crossing cameras |
 | [`data/es-directions.geojson`](data/es-directions.geojson) | Spain: direction of travel enforced by fixed cameras, where derivable from OpenStreetMap (**ODbL**, © OpenStreetMap contributors, see [licence note](data/LICENSE-es-directions.md)) |
+| [`data/es-snap.geojson`](data/es-snap.geojson) | Spain: the nearest drivable road to each camera and section end, the distance from the published position to it, and whether it is one carriageway of a divided road, from OpenStreetMap (**ODbL**, © OpenStreetMap contributors, see [licence note](data/LICENSE-es-directions.md)) |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
 
 ## Sources

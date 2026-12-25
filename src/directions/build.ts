@@ -1,6 +1,11 @@
 /**
- * Build data/es-directions.geojson: the direction of travel each Spanish fixed camera enforces,
- * where it can be derived from OpenStreetMap. The official records do not give one.
+ * Build, from OpenStreetMap:
+ * - data/es-directions.geojson: the direction of travel each Spanish fixed camera enforces,
+ *   where it can be derived. The official records do not give one.
+ * - data/es-snap.geojson: for every camera and every section end, the nearest point on a
+ *   drivable road, how far the published position is from it, and whether that road is one
+ *   carriageway of a divided road. Published positions are sometimes tens or hundreds of
+ *   metres off the road; users can place the camera on the road and flag the far ones.
  *
  * Method: a camera standing within 25 m of a one-way road (each half of a dual carriageway,
  * motorways, roundabouts) enforces that road's direction of travel. Cameras on two-way roads,
@@ -11,7 +16,7 @@
  *
  * Output licence: ODbL 1.0, © OpenStreetMap contributors (see data/LICENSE-es-directions.md).
  *
- * Usage: npm run build-directions -- https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf
+ * Usage: npm run build-directions [-- extract.osm.pbf ...] (default: Spain and the Canary Islands from Geofabrik)
  */
 import { createReadStream } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
@@ -21,10 +26,12 @@ import { fileURLToPath } from 'node:url';
 
 import { OSMTransform } from 'osm-pbf-parser-node';
 
-import { inferHeading, onewayDirection, type OsmWay } from './fromWays.js';
+import { inferHeading, onewayDirection, snapToRoad, type OsmWay } from './fromWays.js';
 
 const DATA_DIR = new URL('../../data/', import.meta.url);
-const SOURCES = ['es-dgt', 'es-cat-sct', 'es-mad-city'];
+// Share-alike sources (CC BY-SA, GFDL) are left out so that these ODbL files mix no
+// share-alike data.
+const SOURCES = ['es-dgt', 'es-cat-sct', 'es-mad-city', 'es-mad-red-light'];
 /** Keep OSM nodes this close to a camera: long road segments need their far end too. */
 const KEEP_RADIUS_M = 600;
 const CELL = 0.01; // degrees, ~1.1 km
@@ -36,11 +43,34 @@ export interface Camera {
   lon: number;
   /** The publisher's direction code (DGT: positive / negative kilometre direction). */
   direction?: string;
+  /** Where on the record this position is: the camera, or a section's start or end. */
+  role?: 'point' | 'start' | 'end';
 }
 
 interface PointFeature {
   geometry: { type: string; coordinates: [number, number] | Array<[number, number]> };
   properties: { type: string; source: string; source_record_id: string; direction?: string };
+}
+
+/** Every position to snap: cameras, and both ends of each section (a single point for start-only sections). */
+export async function loadPositions(dir = DATA_DIR): Promise<Camera[]> {
+  const out: Camera[] = [];
+  for (const name of SOURCES) {
+    const fc = JSON.parse(await readFile(new URL(`${name}.geojson`, dir), 'utf8')) as { features: PointFeature[] };
+    for (const f of fc.features) {
+      const base = { source: f.properties.source, sourceRecordId: f.properties.source_record_id };
+      if (f.geometry.type === 'Point') {
+        const [lon, lat] = f.geometry.coordinates as [number, number];
+        out.push({ ...base, lat, lon, role: f.properties.type === 'section' ? 'start' : 'point' });
+      } else if (f.geometry.type === 'LineString') {
+        const line = f.geometry.coordinates as Array<[number, number]>;
+        const [slon, slat] = line[0]!;
+        const [elon, elat] = line[line.length - 1]!;
+        out.push({ ...base, lat: slat, lon: slon, role: 'start' }, { ...base, lat: elat, lon: elon, role: 'end' });
+      }
+    }
+  }
+  return out;
 }
 
 export async function loadCameras(dir = DATA_DIR): Promise<Camera[]> {
@@ -90,13 +120,19 @@ export interface DirectionsResult {
   cameras: number;
   withDirection: number;
   features: Array<Record<string, unknown>>;
+  /** One feature per snapped position (see snapToRoad). */
+  snaps: Array<Record<string, unknown>>;
   extract: { source: string; replicationTimestamp: string | null };
 }
 
-/** Stream the extract once: keep nodes near cameras, then build the roads through them. */
-export async function buildDirections(input: string, cameras: Camera[]): Promise<DirectionsResult> {
+/**
+ * Stream the extracts once each (mainland and islands, into the same tables): keep nodes near
+ * cameras, then build the roads through them.
+ */
+export async function buildDirections(input: string | string[], cameras: Camera[], positions: Camera[] = []): Promise<DirectionsResult> {
+  const inputs = Array.isArray(input) ? input : [input];
   const grid = new Map<string, Camera[]>();
-  for (const c of cameras) {
+  for (const c of [...cameras, ...positions]) {
     const k = cellKey(c.lat, c.lon);
     (grid.get(k) ?? grid.set(k, []).get(k)!).push(c);
   }
@@ -112,6 +148,9 @@ export async function buildDirections(input: string, cameras: Camera[]): Promise
   const nodes = new Map<number, [number, number]>();
   const waysByCell = new Map<string, OsmWay[]>();
   let replicationTimestamp: string | null = null;
+  for (const one of inputs) await readExtract(one);
+
+  async function readExtract(input: string) {
   const stream = (await openInput(input)).pipe(
     new OSMTransform({ withTags: { node: false, way: ['highway', 'oneway', 'junction'], relation: false }, withInfo: false }),
   );
@@ -142,9 +181,12 @@ export async function buildDirections(input: string, cameras: Camera[]): Promise
         }
         flush();
       } else if (item.osmosis_replication_timestamp) {
-        replicationTimestamp = new Date((item.osmosis_replication_timestamp as number) * 1000).toISOString();
+        const ts = new Date((item.osmosis_replication_timestamp as number) * 1000).toISOString();
+        // The oldest extract's date: every part is at least that fresh.
+        if (!replicationTimestamp || ts < replicationTimestamp) replicationTimestamp = ts;
       }
     }
+  }
   }
 
   const features: Array<Record<string, unknown>> = [];
@@ -169,7 +211,36 @@ export async function buildDirections(input: string, cameras: Camera[]): Promise
     });
   }
   const kept = dropBothWays(cameras, features);
-  return { cameras: cameras.length, withDirection: kept.length, features: kept, extract: { source: input, replicationTimestamp } };
+
+  const snaps: Array<Record<string, unknown>> = [];
+  for (const c of positions) {
+    const ci = Math.floor(c.lat / CELL);
+    const cj = Math.floor(c.lon / CELL);
+    const near = new Set<OsmWay>();
+    for (let di = -1; di <= 1; di++) for (let dj = -1; dj <= 1; dj++) for (const w of waysByCell.get(`${ci + di}:${cj + dj}`) ?? []) near.add(w);
+    const s = snapToRoad(c, [...near]);
+    snaps.push({
+      type: 'Feature',
+      geometry: s ? { type: 'Point', coordinates: [s.point[1], s.point[0]] } : null,
+      properties: {
+        source: c.source,
+        source_record_id: c.sourceRecordId,
+        role: c.role ?? 'point',
+        published: [c.lon, c.lat],
+        offset_m: s ? s.offset : null,
+        road: s ? s.road : null,
+        highway: s ? s.highway : null,
+        osm_way_id: s ? s.wayId : null,
+      },
+    });
+  }
+  return {
+    cameras: cameras.length,
+    withDirection: kept.length,
+    features: kept,
+    snaps,
+    extract: { source: inputs.join(' + '), replicationTimestamp },
+  };
 }
 
 /**
@@ -197,10 +268,15 @@ export function dropBothWays(cameras: readonly Camera[], features: Array<Record<
 export { onewayDirection };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const input = process.argv[2] ?? 'https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf';
+  // Mainland Spain with the Balearics, and the Canary Islands (a separate Geofabrik extract).
+  const input =
+    process.argv.length > 2
+      ? process.argv.slice(2)
+      : ['https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf', 'https://download.geofabrik.de/africa/canary-islands-latest.osm.pbf'];
   const cameras = await loadCameras();
+  const positions = await loadPositions();
   const started = Date.now();
-  const r = await buildDirections(input, cameras);
+  const r = await buildDirections(input, cameras, positions);
   const fc = {
     type: 'FeatureCollection',
     license: 'ODbL-1.0',
@@ -212,5 +288,20 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     features: r.features,
   };
   await writeFile(new URL('es-directions.geojson', DATA_DIR), `${JSON.stringify(fc)}\n`);
+  const snapped = r.snaps.filter((f) => (f.properties as { offset_m: number | null }).offset_m !== null).length;
+  const snapFile = {
+    type: 'FeatureCollection',
+    license: 'ODbL-1.0',
+    attribution: '© OpenStreetMap contributors',
+    description:
+      'Nearest drivable OpenStreetMap road to each published Spanish camera position and section end: snapped point, ' +
+      'distance from the published position (offset_m), and whether the road is one carriageway of a divided road (road: dual) ' +
+      'or not (single). geometry is null when no road lies within 300 m. The published position is kept in "published".',
+    osm_extract: r.extract,
+    generated_at: new Date().toISOString(),
+    features: r.snaps,
+  };
+  await writeFile(new URL('es-snap.geojson', DATA_DIR), `${JSON.stringify(snapFile)}\n`);
+  console.log(`positions ${r.snaps.length}, snapped within 300 m ${snapped}`);
   console.log(`cameras ${r.cameras}, with direction ${r.withDirection}, in ${Math.round((Date.now() - started) / 1000)} s`);
 }
