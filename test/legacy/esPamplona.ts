@@ -1,5 +1,5 @@
-import { ES_PAMPLONA } from '../sources.js';
-import type { AdapterResult, Radar } from '../types.js';
+import { ES_PAMPLONA } from '../../src/sources.js';
+import type { AdapterResult, Radar } from '../../src/types.js';
 
 /**
  * Adapter for the Ayuntamiento de Pamplona fixed speed camera sites ("Control de tráfico:

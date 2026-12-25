@@ -1,6 +1,6 @@
-import { haversineM } from '../geo.js';
-import { ES_DONOSTIA, ES_MALAGA_RED_LIGHT, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, type SourceInfo } from '../sources.js';
-import type { AdapterResult, LatLon, Radar, RadarType } from '../types.js';
+import { haversineM } from '../../src/geo.js';
+import { ES_DONOSTIA, ES_MALAGA_RED_LIGHT, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, type SourceInfo } from '../../src/sources.js';
+import type { AdapterResult, LatLon, Radar, RadarType } from '../../src/types.js';
 
 /**
  * Adapters for small city layers published as GeoJSON in WGS84 (WFS or ArcGIS REST queries).

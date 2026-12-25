@@ -8,16 +8,11 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
-import { parseCatSct } from './adapters/esCatSct.js';
-import { parseDgtDatex2 } from './adapters/esDgtDatex2.js';
-import { parseMadCity } from './adapters/esMadCity.js';
-import { parseMadRedLight } from './adapters/esMadRedLight.js';
-import { parseDonostia, parseMalagaRedLight, parseSalamancaFixed, parseSalamancaSections } from './adapters/esCityGeoJson.js';
-import { parseFrInterieur } from './adapters/frInterieur.js';
+import { FEEDS, parseWith } from './feeds/registry.js';
 import { downloadSource } from './fetch.js';
 import { toFeatureCollection, type RadarFeatureCollection } from './geojson.js';
 import { checkRecordCount } from './safety.js';
-import { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, ES_DONOSTIA, ES_MAD_RED_LIGHT, ES_MALAGA_RED_LIGHT, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, FR_INTERIEUR, type SourceInfo } from './sources.js';
+import type { SourceInfo } from './sources.js';
 import type { AdapterResult, RejectedRecord } from './types.js';
 
 const DATA_DIR = new URL('../data/', import.meta.url);
@@ -55,20 +50,10 @@ interface Manifest {
   sources: ManifestEntry[];
 }
 
-const ADAPTERS: Array<{ source: SourceInfo; parse: (body: string) => AdapterResult }> = [
-  { source: ES_DGT, parse: parseDgtDatex2 },
-  { source: ES_CAT_SCT, parse: parseCatSct },
-  { source: ES_MAD_CITY, parse: parseMadCity },
-  { source: ES_MAD_RED_LIGHT, parse: parseMadRedLight },
-  // Share-alike sources: each writes its own file, with its licence note (see sources.ts).
-  { source: ES_MALAGA_RED_LIGHT, parse: parseMalagaRedLight },
-  { source: ES_DONOSTIA, parse: parseDonostia },
-  { source: ES_SALAMANCA_FIXED, parse: parseSalamancaFixed },
-  { source: ES_SALAMANCA_SECTIONS, parse: parseSalamancaSections },
-  // ES_PAMPLONA (parsePamplona) is paused: sig.pamplona.es does not answer requests from
-  // cloud hosts (GitHub Actions, Railway), so every scheduled run would fail.
-  { source: FR_INTERIEUR, parse: parseFrInterieur },
-];
+// Every scheduled feed of the registry (paused ones are kept for manual runs only).
+const ADAPTERS: Array<{ source: SourceInfo; parse: (body: string) => AdapterResult }> = FEEDS.filter(
+  (f) => f.refresh.status === 'scheduled',
+).map((f) => ({ source: f.source, parse: (body: string) => parseWith(f, body) }));
 
 async function readJson<T>(url: URL): Promise<T | undefined> {
   try {
@@ -156,6 +141,29 @@ async function main(): Promise<number> {
       sources: [...entries.values()].sort((a, b) => a.id.localeCompare(b.id)),
     };
     await writeFile(MANIFEST, json(manifest));
+    // The registry as data: every feed, scheduled or paused, for people and other tools.
+    await writeFile(
+      new URL('registry.json', DATA_DIR),
+      json({
+        description: 'Every official feed this repository reads: publisher, area, coverage, format, licence and refresh status. See src/feeds/registry.ts.',
+        feeds: FEEDS.map((f) => ({
+          id: f.source.id,
+          publisher: f.source.publisher,
+          dataset: f.source.dataset,
+          area: f.area,
+          covers: f.covers,
+          format: f.format,
+          url: f.source.url,
+          licence: f.source.licence,
+          licenceUrl: f.source.licenceUrl,
+          attribution: f.source.attribution,
+          shareAlike: f.source.shareAlike === true,
+          refresh: f.refresh,
+          reader: 'spec' in f.read ? 'generic' : 'custom',
+          file: `data/${f.source.output}`,
+        })),
+      }),
+    );
   }
   return failures === 0 ? 0 : 1;
 }

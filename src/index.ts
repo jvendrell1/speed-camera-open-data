@@ -5,11 +5,21 @@
 export type { AdapterResult, CountryCode, Direction, LatLon, Radar, RadarType, RejectedRecord } from './types.js';
 export { parseDgtDatex2 } from './adapters/esDgtDatex2.js';
 export { parseCatSct } from './adapters/esCatSct.js';
-export { parseMadCity } from './adapters/esMadCity.js';
-export { parseMadRedLight } from './adapters/esMadRedLight.js';
-export { parsePamplona } from './adapters/esPamplona.js';
-export { parseDonostia, parseMalagaRedLight, parseSalamancaFixed, parseSalamancaSections } from './adapters/esCityGeoJson.js';
-export { parseFrInterieur } from './adapters/frInterieur.js';
+export {
+  FEEDS,
+  feedById,
+  parseDonostia,
+  parseFrInterieur,
+  parseMadCity,
+  parseMadRedLight,
+  parseMalagaRedLight,
+  parsePamplona,
+  parseSalamancaFixed,
+  parseSalamancaSections,
+  parseWith,
+  type Feed,
+} from './feeds/registry.js';
+export { parseFeed, type FeedSpec, type Field, type TypeRule } from './feeds/generic.js';
 export { decodeBody, downloadSource, latestDataGouvCsv, USER_AGENT } from './fetch.js';
 export { parseCsv, csvRecords } from './csv.js';
 export { utmToLatLon } from './utm.js';

@@ -1,0 +1,39 @@
+name: Look for new official camera datasets
+
+# Weekly search of official open-data catalogues (datos.gob.es, Generalitat de Catalunya,
+# Junta de Andalucía) for datasets that may list camera positions. New candidates are listed
+# in a GitHub issue for a person to review. Nothing is ever ingested from here.
+on:
+  schedule:
+    - cron: '41 6 * * 1' # Mondays, 06:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Search the catalogues
+        run: npm run -s discover -- --json > discovery.json
+      - name: Open or update the review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fresh=$(node -e "console.log(require('./discovery.json').fresh.length)")
+          if [ "$fresh" = "0" ]; then echo "nothing new"; exit 0; fi
+          npm run -s discover > body.md
+          title="New official datasets to review"
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then gh issue comment "$number" --body-file body.md
+          else gh issue create --title "$title" --body-file body.md
+          fi

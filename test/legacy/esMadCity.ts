@@ -1,7 +1,7 @@
-import { csvRecords } from '../csv.js';
-import { haversineM } from '../geo.js';
-import { ES_MAD_CITY } from '../sources.js';
-import type { AdapterResult, LatLon, Radar } from '../types.js';
+import { csvRecords } from '../../src/csv.js';
+import { haversineM } from '../../src/geo.js';
+import { ES_MAD_CITY } from '../../src/sources.js';
+import type { AdapterResult, LatLon, Radar } from '../../src/types.js';
 
 /**
  * Adapter for the Ayuntamiento de Madrid speed camera list (datos.madrid.es, CC BY 4.0).

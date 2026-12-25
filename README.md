@@ -14,6 +14,7 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | [`data/fr-radars.geojson`](data/fr-radars.geojson) | Metropolitan France (Ministère de l'Intérieur): speed, average-speed, red-light and level-crossing cameras |
 | [`data/es-directions.geojson`](data/es-directions.geojson) | Spain: direction of travel enforced by fixed cameras, where derivable from OpenStreetMap (**ODbL**, © OpenStreetMap contributors, see [licence note](data/LICENSE-es-directions.md)) |
 | [`data/es-snap.geojson`](data/es-snap.geojson) | Spain: the nearest drivable road to each camera and section end, the distance from the published position to it, and whether it is one carriageway of a divided road, from OpenStreetMap (**ODbL**, © OpenStreetMap contributors, see [licence note](data/LICENSE-es-directions.md)) |
+| [`data/registry.json`](data/registry.json) | Every feed this repository reads (publisher, area, coverage, format, licence, refresh status), from [`src/feeds/registry.ts`](src/feeds/registry.ts) |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
 
 ## Sources
@@ -31,6 +32,12 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | France (metropolitan) | Ministère de l'Intérieur | [Liste des radars fixes en France](https://www.data.gouv.fr/datasets/liste-des-radars-fixes-en-france) (CSV; the newest file is found through the data.gouv.fr API) | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) | About once a year; checked every 6 h | ✅ Published |
 
 Only openly licensed sources are included. French overseas territories are left out for now; their records are counted in the manifest's `excluded`. **Portugal** and the **Basque Country** are intentionally excluded until their reuse terms are confirmed in writing. Other Spanish regional and municipal open datasets may be added later. Source-specific caveats are in the `notes` field of the manifest.
+
+## Adding a source
+
+Every feed is one entry in [`src/feeds/registry.ts`](src/feeds/registry.ts), with its publisher and licence in `src/sources.ts`. A CSV or GeoJSON feed needs no new code: its entry describes where the id, position, type, limit and other fields are, and the area it covers, and the generic reader (`src/feeds/generic.ts`) reads it. It also warns when a described field disappears from the data. Only DGT DATEX II and the Catalan fixed-width file have adapters of their own. A paused feed (for example a server that does not answer cloud hosts) stays registered for manual runs.
+
+A weekly job ([`discovery.yml`](.github/workflows/discovery.yml)) searches datos.gob.es, the Generalitat de Catalunya and the Junta de Andalucía catalogues for camera datasets that are not yet registered or reviewed (`data/discovery-reviewed.json`), and lists them in a GitHub issue. Nothing is added automatically.
 
 ## Data model
 

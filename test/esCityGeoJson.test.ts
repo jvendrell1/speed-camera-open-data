@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
-import { parseDonostia, parseMalagaRedLight, parseSalamancaFixed, parseSalamancaSections } from '../src/adapters/esCityGeoJson.js';
+import { parseDonostia, parseMalagaRedLight, parseSalamancaFixed, parseSalamancaSections } from '../src/feeds/registry.js';
 import { SOURCES } from '../src/sources.js';
 
 // Synthetic fixtures (see fixtures/README.md).
