@@ -1,0 +1,91 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "es_salamanca_sections:1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.69108462,
+            40.95486928
+          ],
+          [
+            -5.68603896,
+            40.95491575
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_salamanca_sections",
+        "source_record_id": "1",
+        "enforcement_point": [
+          -5.68603896,
+          40.95491575
+        ],
+        "section_length_m": 424,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "1",
+          "VMAX": "30"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_sections:2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.68286491,
+            40.96529924
+          ],
+          [
+            -5.68927198,
+            40.96214545
+          ]
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "section",
+        "source": "es_salamanca_sections",
+        "source_record_id": "2",
+        "enforcement_point": [
+          -5.68927198,
+          40.96214545
+        ],
+        "section_length_m": 660,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "2",
+          "VMAX": "30"
+        }
+      }
+    }
+  ]
+}

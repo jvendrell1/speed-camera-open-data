@@ -114,6 +114,28 @@
       "excluded": []
     },
     {
+      "id": "es_donostia_city",
+      "country": "ES",
+      "publisher": "Ayuntamiento de Donostia / San Sebastián",
+      "dataset": "Servicio de mapas web de transporte, capa «Radarra» (datos.gob.es l01200697)",
+      "sourceUrl": "https://www.donostia.eus/geozerbitzuak/rest/services/ext/GARRAIOA/MapServer/41/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Contains data from Ayuntamiento de Donostia / San Sebastián, CC BY-SA 3.0",
+      "file": "data/es-donostia-city.geojson",
+      "shareAlike": true,
+      "licenceFile": "data/LICENSE-es-donostia-city.md",
+      "notes": "Fixed speed cameras with their speed limit. Read as GeoJSON from the map service the dataset publishes.",
+      "fetchedAt": "2026-12-25T19:48:36.893Z",
+      "publicationTime": null,
+      "recordCount": 12,
+      "countsByType": {
+        "fixed": 12
+      },
+      "rejected": [],
+      "excluded": []
+    },
+    {
       "id": "es_mad_city",
       "country": "ES",
       "publisher": "Ayuntamiento de Madrid",
@@ -153,6 +175,81 @@
       },
       "rejected": [],
       "excluded": []
+    },
+    {
+      "id": "es_malaga_red_light",
+      "country": "ES",
+      "publisher": "Ayuntamiento de Málaga",
+      "dataset": "Foto-rojo (datosabiertos.malaga.eu)",
+      "sourceUrl": "https://datosabiertos.malaga.eu/recursos/transporte/trafico/da_transporteFotoRojo-4326.geojson",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Contains data from Ayuntamiento de Málaga (datosabiertos.malaga.eu), CC BY-SA 4.0",
+      "file": "data/es-malaga-red-light.geojson",
+      "shareAlike": true,
+      "licenceFile": "data/LICENSE-es-malaga-red-light.md",
+      "notes": "Red-light cameras. The portal lists both CC BY 4.0 and CC BY-SA 4.0 for this dataset; the stricter CC BY-SA 4.0 is applied. The direction is only given as text and kept as direction_name.",
+      "fetchedAt": "2026-12-25T19:48:36.190Z",
+      "publicationTime": null,
+      "recordCount": 9,
+      "countsByType": {
+        "red_light": 9
+      },
+      "rejected": [],
+      "excluded": []
+    },
+    {
+      "id": "es_salamanca_fixed",
+      "country": "ES",
+      "publisher": "Ayuntamiento de Salamanca",
+      "dataset": "Radares fijos (opendata.aytosalamanca.es)",
+      "sourceUrl": "https://ide.aytosalamanca.es/geoserver/ide_salamanca_tic/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ide_salamanca_tic%3ARadares_Fijos&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+      "licence": "GNU Free Documentation License",
+      "licenceUrl": "https://www.gnu.org/licenses/fdl-1.3.html",
+      "attribution": "Contains data from Ayuntamiento de Salamanca (opendata.aytosalamanca.es), GNU Free Documentation License",
+      "file": "data/es-salamanca-fixed.geojson",
+      "shareAlike": true,
+      "licenceFile": "data/LICENSE-es-salamanca.md",
+      "notes": "Fixed speed cameras with their speed limit. The fields named Latitud/Longitud hold UTM metres; the geometry is used.",
+      "fetchedAt": "2026-12-25T19:48:37.904Z",
+      "publicationTime": null,
+      "recordCount": 20,
+      "countsByType": {
+        "fixed": 20
+      },
+      "rejected": [],
+      "excluded": []
+    },
+    {
+      "id": "es_salamanca_sections",
+      "country": "ES",
+      "publisher": "Ayuntamiento de Salamanca",
+      "dataset": "Radar de tramo (opendata.aytosalamanca.es)",
+      "sourceUrl": "https://ide.aytosalamanca.es/geoserver/ide_salamanca_movilidad/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ide_salamanca_movilidad%3ARADAR_TRAMO&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+      "licence": "GNU Free Documentation License",
+      "licenceUrl": "https://www.gnu.org/licenses/fdl-1.3.html",
+      "attribution": "Contains data from Ayuntamiento de Salamanca (opendata.aytosalamanca.es), GNU Free Documentation License",
+      "file": "data/es-salamanca-sections.geojson",
+      "shareAlike": true,
+      "licenceFile": "data/LICENSE-es-salamanca.md",
+      "notes": "Average-speed sections as lines; the layer lists each section twice and repeats are dropped. No direction is published.",
+      "fetchedAt": "2026-12-25T19:48:38.111Z",
+      "publicationTime": null,
+      "recordCount": 2,
+      "countsByType": {
+        "section": 2
+      },
+      "rejected": [],
+      "excluded": [
+        {
+          "sourceRecordId": "3",
+          "reason": "same line as another record"
+        },
+        {
+          "sourceRecordId": "4",
+          "reason": "same line as another record"
+        }
+      ]
     },
     {
       "id": "fr_interieur_fixed",

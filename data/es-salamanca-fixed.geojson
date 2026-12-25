@@ -1,0 +1,805 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67012994,
+          40.95233426
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "1",
+        "enforcement_point": [
+          -5.67012994,
+          40.95233426
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Avenida Saavedra y Fajardo",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "1",
+          "Ubicación": "Avenida Saavedra y Fajardo",
+          "vmax": "50",
+          "Latitud": "4536899.318",
+          "Longitud": "275264.675"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6487966,
+          40.97653319
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "10",
+        "enforcement_point": [
+          -5.6487966,
+          40.97653319
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Avenida de los Cipreses",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "10",
+          "Ubicación": "Avenida de los Cipreses",
+          "vmax": "30",
+          "Latitud": "4539531.349",
+          "Longitud": "277141.896"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66006091,
+          40.97163752
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "11",
+        "enforcement_point": [
+          -5.66006091,
+          40.97163752
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Avenida de Portugal (Pérez Oliva), 79",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "11",
+          "Ubicación": "Avenida de Portugal (Pérez Oliva), 79",
+          "vmax": "30",
+          "Latitud": "4539016.619",
+          "Longitud": "276177.511"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67451913,
+          40.9731228
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "12",
+        "enforcement_point": [
+          -5.67451913,
+          40.9731228
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Avenida de Portugal (Villar y Macías)",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "12",
+          "Ubicación": "Avenida de Portugal (Villar y Macías)",
+          "vmax": "30",
+          "Latitud": "4539218.688",
+          "Longitud": "274965.895"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67876,
+          40.96813549
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "13",
+        "enforcement_point": [
+          -5.67876,
+          40.96813549
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Avenida el Doctor Ramos del Manzano",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "13",
+          "Ubicación": "Avenida el Doctor Ramos del Manzano",
+          "vmax": "50",
+          "Latitud": "4538675.906",
+          "Longitud": "274592.045"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6857569,
+          40.96879527
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "14",
+        "enforcement_point": [
+          -5.6857569,
+          40.96879527
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Avenida Luis de Camoens",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "14",
+          "Ubicación": "Avenida Luis de Camoens",
+          "vmax": "50",
+          "Latitud": "4538767.245",
+          "Longitud": "274005.473"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.68933784,
+          40.95180263
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "15",
+        "enforcement_point": [
+          -5.68933784,
+          40.95180263
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Calle Alcalde Cruz Hernández",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "15",
+          "Ubicación": "Calle Alcalde Cruz Hernández",
+          "vmax": "30",
+          "Latitud": "4536889.893",
+          "Longitud": "273646.029"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.68313547,
+          40.96720059
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "16",
+        "enforcement_point": [
+          -5.68313547,
+          40.96720059
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Calle Manuel Ramos Andrade",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "16",
+          "Ubicación": "Calle Manuel Ramos Andrade",
+          "vmax": "30",
+          "Latitud": "4538583.411",
+          "Longitud": "274220.638"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6770885,
+          40.96286521
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "17",
+        "enforcement_point": [
+          -5.6770885,
+          40.96286521
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Paseo de la Transición Española",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "17",
+          "Ubicación": "Paseo de la Transición Española",
+          "vmax": "50",
+          "Latitud": "4538086.454",
+          "Longitud": "274714.773"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64917278,
+          40.96857859
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "18",
+        "enforcement_point": [
+          -5.64917278,
+          40.96857859
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Avenida de Comuneros, 44",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "18",
+          "Ubicación": "Avenida de Comuneros, 44",
+          "vmax": "30",
+          "Latitud": "4538649.143",
+          "Longitud": "277083.448"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6812415,
+          40.97356852
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "19",
+        "enforcement_point": [
+          -5.6812415,
+          40.97356852
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Avenida Obispo Sancho de Castilla",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "19",
+          "Ubicación": "Avenida Obispo Sancho de Castilla",
+          "vmax": "50",
+          "Latitud": "4539285.523",
+          "Longitud": "274401.736"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66292203,
+          40.94945195
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "2",
+        "enforcement_point": [
+          -5.66292203,
+          40.94945195
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Calle Hilario Goyenechea",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "2",
+          "Ubicación": "Calle Hilario Goyenechea",
+          "vmax": "30",
+          "Latitud": "4536560.787",
+          "Longitud": "275861.646"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6354047,
+          40.9711487
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "20",
+        "enforcement_point": [
+          -5.6354047,
+          40.9711487
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Avenida de Santiago Madrigal",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "20",
+          "Ubicación": "Avenida de Santiago Madrigal",
+          "vmax": "30",
+          "Latitud": "4538899.433",
+          "Longitud": "278250.701"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65937848,
+          40.95222867
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "3",
+        "enforcement_point": [
+          -5.65937848,
+          40.95222867
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Vía Helmántica",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "3",
+          "Ubicación": "Vía Helmántica",
+          "vmax": "50",
+          "Latitud": "4536859.987",
+          "Longitud": "276169.322"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67864791,
+          40.95505481
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "4",
+        "enforcement_point": [
+          -5.67864791,
+          40.95505481
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Avenida de Lasalle, 24",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "4",
+          "Ubicación": "Avenida de Lasalle, 24",
+          "vmax": "30",
+          "Latitud": "4537223.321",
+          "Longitud": "274556.935"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6815662,
+          40.9515257
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "5",
+        "enforcement_point": [
+          -5.6815662,
+          40.9515257
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Calle Cordel de Merinas, 117",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "5",
+          "Ubicación": "Calle Cordel de Merinas, 117",
+          "vmax": "50",
+          "Latitud": "4536839.035",
+          "Longitud": "274299.269"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65963307,
+          40.95994519
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "6",
+        "enforcement_point": [
+          -5.65963307,
+          40.95994519
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Paseo de Canalejas (Calasanz), 139",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "6",
+          "Ubicación": "Paseo de Canalejas (Calasanz), 139",
+          "vmax": "30",
+          "Latitud": "4537717.371",
+          "Longitud": "276173.979"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65765633,
+          40.96598834
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "7",
+        "enforcement_point": [
+          -5.65765633,
+          40.96598834
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Paseo de Canalejas (Padilla), 31",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "7",
+          "Ubicación": "Paseo de Canalejas (Padilla), 31",
+          "vmax": "30",
+          "Latitud": "4538383.252",
+          "Longitud": "276360.769"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64495834,
+          40.96532266
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "8",
+        "enforcement_point": [
+          -5.64495834,
+          40.96532266
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Avenida Reina Berenguela",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "8",
+          "Ubicación": "Avenida Reina Berenguela",
+          "vmax": "50",
+          "Latitud": "4538276.901",
+          "Longitud": "277427.163"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_salamanca_fixed:9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64166766,
+          40.97091766
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_salamanca_fixed",
+        "source_record_id": "9",
+        "enforcement_point": [
+          -5.64166766,
+          40.97091766
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "SALAMANCA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Calle Jesús de Arambarri",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "fid": "9",
+          "Ubicación": "Calle Jesús de Arambarri",
+          "vmax": "30",
+          "Latitud": "4538889.707",
+          "Longitud": "277722.892"
+        }
+      }
+    }
+  ]
+}

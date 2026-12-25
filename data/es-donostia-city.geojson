@@ -1,0 +1,461 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9661588392896392,
+          43.32214997087866
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "0",
+        "enforcement_point": [
+          -1.9661588392896392,
+          43.32214997087866
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Nafarroa hiribidea",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "0",
+          "IzenKalea": "Nafarroa hiribidea",
+          "Abiadura": "30"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9490108791554677,
+          43.32141377957433
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "1",
+        "enforcement_point": [
+          -1.9490108791554677,
+          43.32141377957433
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Jose Elosegi Alkatearen hiribidea",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "1",
+          "IzenKalea": "Jose Elosegi Alkatearen hiribidea",
+          "Abiadura": "30"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9616522195800727,
+          43.31537817301874
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "10",
+        "enforcement_point": [
+          -1.9616522195800727,
+          43.31537817301874
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Sibilia",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "10",
+          "IzenKalea": "Sibilia",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.97742297165616,
+          43.31465112446211
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "11",
+        "enforcement_point": [
+          -1.97742297165616,
+          43.31465112446211
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Federico Garcia Lorca pasealekua",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "11",
+          "IzenKalea": "Federico Garcia Lorca pasealekua",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9528638090524248,
+          43.32145278731268
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "2",
+        "enforcement_point": [
+          -1.9528638090524248,
+          43.32145278731268
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Jose Elosegi Alkatearen hiribidea",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "2",
+          "IzenKalea": "Jose Elosegi Alkatearen hiribidea",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9617209233419746,
+          43.31994606071012
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "3",
+        "enforcement_point": [
+          -1.9617209233419746,
+          43.31994606071012
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Fernando Sasiain",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "3",
+          "IzenKalea": "Fernando Sasiain",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9793202666756784,
+          43.311357370191274
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "4",
+        "enforcement_point": [
+          -1.9793202666756784,
+          43.311357370191274
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Bizkaia pasealekua",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "4",
+          "IzenKalea": "Bizkaia pasealekua",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9734457773595142,
+          43.311652056039954
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "5",
+        "enforcement_point": [
+          -1.9734457773595142,
+          43.311652056039954
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Loiolako Erribera pasealekua",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "5",
+          "IzenKalea": "Loiolako Erribera pasealekua",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9528570115843968,
+          43.31049150155884
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "6",
+        "enforcement_point": [
+          -1.9528570115843968,
+          43.31049150155884
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Otxoki pasealekua",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "6",
+          "IzenKalea": "Otxoki pasealekua",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9734455903108072,
+          43.29165893106
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "7",
+        "enforcement_point": [
+          -1.9734455903108072,
+          43.29165893106
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 30,
+        "lane": null,
+        "location_name": "Begiristain Doktorearen pasealekua",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "7",
+          "IzenKalea": "Begiristain Doktorearen pasealekua",
+          "Abiadura": "30"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.009735902155068,
+          43.308278705258424
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "8",
+        "enforcement_point": [
+          -2.009735902155068,
+          43.308278705258424
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Tolosa hiribidea",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "8",
+          "IzenKalea": "Tolosa hiribidea",
+          "Abiadura": "50"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_donostia_city:9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9700406658745582,
+          43.30571002692263
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_donostia_city",
+        "source_record_id": "9",
+        "enforcement_point": [
+          -1.9700406658745582,
+          43.30571002692263
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "GIPUZKOA",
+        "road_category": null,
+        "speed_limit_kmh": 50,
+        "lane": null,
+        "location_name": "Zorroaga pasealekua",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "FID": "9",
+          "IzenKalea": "Zorroaga pasealekua",
+          "Abiadura": "50"
+        }
+      }
+    }
+  ]
+}

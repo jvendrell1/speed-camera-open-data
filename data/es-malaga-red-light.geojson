@@ -1,0 +1,428 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:79132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.47603337,
+          36.71666042
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "79132",
+        "enforcement_point": [
+          -4.47603337,
+          36.71666042
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "dirección centro ciudad",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Jiménez Fraud dirección dirección centro ciudad",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "79132",
+          "NOMBRE": "Foto-Rojo Jiménez Fraud dirección dirección centro ciudad",
+          "DESCRIPCION": "C/ Jiménez Fraud nº 5 dirección centro ciudad",
+          "DIRECCION": "CALLE DE JIMÉNEZ FRAUD, 5",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:79133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.47560748,
+          36.71642191
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "79133",
+        "enforcement_point": [
+          -4.47560748,
+          36.71642191
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "dirección Hospital Clínico",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Jiménez Fraud dirección Hospital Clínico",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "79133",
+          "NOMBRE": "Foto-Rojo Jiménez Fraud dirección Hospital Clínico",
+          "DESCRIPCION": "C/ Jiménez Fraud nº 5 dirección Hospital Clínico",
+          "DIRECCION": "CALLE DE JIMÉNEZ FRAUD, 5",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:79134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.44464438,
+          36.72900942
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "79134",
+        "enforcement_point": [
+          -4.44464438,
+          36.72900942
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "sentido este (intersección Camino Suárez)",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Av. Valle-Inclán, nº 20, sentido este",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "79134",
+          "NOMBRE": "Foto-Rojo Av. Valle-Inclán, nº 20, sentido este",
+          "DESCRIPCION": "Avda. Valle-Inclán nº 20 sentido este (intersección Camino Suárez)",
+          "DIRECCION": "AVENIDA DE VALLE-INCLÁN, 20",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:79136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.4332437,
+          36.73617295
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "79136",
+        "enforcement_point": [
+          -4.4332437,
+          36.73617295
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "sentido este (intersección Avda. Simón Bolívar)",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Av. Valle-Inclán, nº9, sentido este",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "79136",
+          "NOMBRE": "Foto-Rojo Av. Valle-Inclán, nº9, sentido este",
+          "DESCRIPCION": "Avda. Valle-Inclán nº 9 sentido este (intersección Avda. Simón Bolívar)",
+          "DIRECCION": "AVENIDA DE VALLE-INCLÁN, 9",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:79137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.43334854,
+          36.73640191
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "79137",
+        "enforcement_point": [
+          -4.43334854,
+          36.73640191
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "sentido oeste (intersección Avda. Simón Bolívar)",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Av. Valle-Inclán, nº 12, sentido oeste",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "79137",
+          "NOMBRE": "Foto-Rojo Av. Valle-Inclán, nº 12, sentido oeste",
+          "DESCRIPCION": "Avda. Valle-Inclán nº 12 sentido oeste (intersección Avda. Simón Bolívar)",
+          "DIRECCION": "AVENIDA DE VALLE-INCLÁN, 12",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:79138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.42696025,
+          36.73743972
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "79138",
+        "enforcement_point": [
+          -4.42696025,
+          36.73743972
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "sentido este (intersección Avda. de la Palmilla)",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Av. Valle-Inclán, nº 3, sentido este",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "79138",
+          "NOMBRE": "Foto-Rojo Av. Valle-Inclán, nº 3, sentido este",
+          "DESCRIPCION": "Avda. Valle-Inclán nº 3 sentido este (intersección Avda. de la Palmilla)",
+          "DIRECCION": "AVENIDA DE VALLE-INCLÁN, 3",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:81456",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.43114878,
+          36.71307263
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "81456",
+        "enforcement_point": [
+          -4.43114878,
+          36.71307263
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "sentido oeste",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Mendívil, sentido oeste",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "81456",
+          "NOMBRE": "Foto-Rojo Mendívil, sentido oeste",
+          "DESCRIPCION": "C Mendívil sentido oeste",
+          "DIRECCION": "CALLE MENDÍVIL, 1",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:81457",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.44834349,
+          36.7149806
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "81457",
+        "enforcement_point": [
+          -4.44834349,
+          36.7149806
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "sentido este",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Plz Manuel Azaña, sentido este",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "81457",
+          "NOMBRE": "Foto-Rojo Plz Manuel Azaña, sentido este",
+          "DESCRIPCION": "Plaza Manuel Azaña sentido este",
+          "DIRECCION": "PLAZA DE MANUEL AZAÑA, 1",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_malaga_red_light:81458",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.45533333,
+          36.72410305
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_malaga_red_light",
+        "source_record_id": "81458",
+        "enforcement_point": [
+          -4.45533333,
+          36.72410305
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": "sentido este",
+        "province": "MÁLAGA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Foto-Rojo Av Carlos de Haya, sentido este",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "ID": "81458",
+          "NOMBRE": "Foto-Rojo Av Carlos de Haya, sentido este",
+          "DESCRIPCION": "Avenida Carlos de Haya sentido este",
+          "DIRECCION": "AVENIDA CARLOS DE HAYA, 139",
+          "URL": "",
+          "EMAIL": "",
+          "CONTACTO": "",
+          "HORARIOS": "",
+          "PRECIOS": "",
+          "TITULARIDAD": "MUNICIPAL",
+          "TARJETAJOVEN": "No",
+          "ACCESOPMR": "No"
+        }
+      }
+    }
+  ]
+}
