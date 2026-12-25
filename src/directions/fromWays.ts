@@ -91,6 +91,11 @@ export interface Snap {
   road: RoadKind;
   highway: string;
   wayId: number;
+  /**
+   * Bearing of the road at that point, degrees from north in the way's drawing order
+   * (0–360). The street's axis is this bearing or its opposite.
+   */
+  bearing: number;
 }
 
 const MAIN = /^(motorway|trunk|primary|secondary|tertiary)$/;
@@ -98,7 +103,7 @@ const MAIN = /^(motorway|trunk|primary|secondary|tertiary)$/;
 /** Nearest drivable road within `maxDistance` metres, with the road kind there. */
 export function snapToRoad(point: { lat: number; lon: number }, ways: readonly OsmWay[], maxDistance = 300): Snap | null {
   const p: [number, number] = [point.lat, point.lon];
-  let best: { d: number; at: [number, number]; way: OsmWay } | null = null;
+  let best: { d: number; at: [number, number]; way: OsmWay; bearing: number } | null = null;
   for (const w of ways) {
     if (!w.tags.highway || !ROAD.test(w.tags.highway)) continue;
     for (let i = 0; i + 1 < w.coords.length; i++) {
@@ -112,7 +117,7 @@ export function snapToRoad(point: { lat: number; lon: number }, ways: readonly O
       const t = len2 > 0 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2)) : 0;
       const d = Math.hypot(ax + t * dx, ay + t * dy);
       if (d <= maxDistance && (!best || d < best.d))
-        best = { d, at: [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])], way: w };
+        best = { d, at: [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])], way: w, bearing: ((Math.atan2(dx, dy) * 180) / Math.PI + 360) % 360 };
     }
   }
   if (!best) return null;
@@ -124,5 +129,6 @@ export function snapToRoad(point: { lat: number; lon: number }, ways: readonly O
     road: dual ? 'dual' : 'single',
     highway: hw,
     wayId: best.way.id,
+    bearing: Math.round(best.bearing) % 360,
   };
 }

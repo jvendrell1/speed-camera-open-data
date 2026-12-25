@@ -231,6 +231,7 @@ export async function buildDirections(input: string | string[], cameras: Camera[
         road: s ? s.road : null,
         highway: s ? s.highway : null,
         osm_way_id: s ? s.wayId : null,
+        road_bearing: s ? s.bearing : null,
       },
     });
   }
@@ -296,7 +297,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     description:
       'Nearest drivable OpenStreetMap road to each published Spanish camera position and section end: snapped point, ' +
       'distance from the published position (offset_m), and whether the road is one carriageway of a divided road (road: dual) ' +
-      'or not (single). geometry is null when no road lies within 300 m. The published position is kept in "published".',
+      'or not (single), and the road\'s bearing there (road_bearing, in the way\'s drawing order). geometry is null when no road lies within 300 m. ' +
+      'The published position is kept in "published".',
     osm_extract: r.extract,
     generated_at: new Date().toISOString(),
     features: r.snaps,

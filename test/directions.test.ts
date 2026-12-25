@@ -77,6 +77,7 @@ describe('snapToRoad', () => {
     expect(s.offset).toBeCloseTo(30, 0);
     expect(s.point[1]).toBeCloseTo(lon0 + dLon(40), 6);
     expect(s.point[0]).toBeCloseTo(lat0 + dLat(500), 6);
+    expect(s.bearing).toBe(0); // the street runs north
   });
 
   it('a carriageway of a motorway is a dual road', () => {
