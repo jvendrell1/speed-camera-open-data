@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
-import { parseFrInterieur } from '../src/adapters/frInterieur.js';
+import { parseFrInterieur } from '../src/feeds/registry.js';
 import { decodeBody } from '../src/fetch.js';
 
 // Synthetic fixture (see fixtures/README.md), Windows-1252 like the published file.

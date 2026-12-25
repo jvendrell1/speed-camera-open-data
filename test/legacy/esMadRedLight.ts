@@ -1,6 +1,6 @@
-import { csvRecords } from '../csv.js';
-import { ES_MAD_RED_LIGHT } from '../sources.js';
-import type { AdapterResult, Radar } from '../types.js';
+import { csvRecords } from '../../src/csv.js';
+import { ES_MAD_RED_LIGHT } from '../../src/sources.js';
+import type { AdapterResult, Radar } from '../../src/types.js';
 
 /**
  * Adapter for the Ayuntamiento de Madrid list of traffic lights with red-light cameras

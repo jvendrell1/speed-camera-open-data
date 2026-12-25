@@ -1,6 +1,6 @@
-import { csvRecords } from '../csv.js';
-import { FR_INTERIEUR } from '../sources.js';
-import type { AdapterResult, LatLon, Radar, RadarType } from '../types.js';
+import { csvRecords } from '../../src/csv.js';
+import { FR_INTERIEUR } from '../../src/sources.js';
+import type { AdapterResult, LatLon, Radar, RadarType } from '../../src/types.js';
 
 /**
  * Adapter for "Liste des radars fixes en France" (Ministère de l'Intérieur, data.gouv.fr,

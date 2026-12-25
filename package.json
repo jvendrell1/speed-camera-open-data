@@ -27,7 +27,8 @@
     "build-dataset": "tsx src/build-dataset.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "build-directions": "tsx src/directions/build.ts"
+    "build-directions": "tsx src/directions/build.ts",
+    "discover": "tsx src/discovery/discover.ts"
   },
   "dependencies": {
     "fast-xml-parser": "^5.12.1"

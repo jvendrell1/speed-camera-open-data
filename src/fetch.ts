@@ -49,7 +49,7 @@ export async function latestDataGouvCsv(datasetApiUrl: string): Promise<{ url: s
 /** Download a source's raw body; data.gouv.fr datasets resolve to their newest CSV first. */
 export async function downloadSource(
   url: string,
-): Promise<{ body: string; status: number; resolvedUrl: string; publicationTime?: string }> {
+): Promise<{ body: string; status: number; resolvedUrl: string; publicationTime?: string; lastModified?: string }> {
   if (url.startsWith('https://www.data.gouv.fr/api/1/datasets/')) {
     const latest = await latestDataGouvCsv(url);
     const res = await fetchBytes(latest.url);
@@ -62,5 +62,5 @@ export async function downloadSource(
     return out;
   }
   const res = await fetchBytes(url);
-  return { body: res.body, status: res.status, resolvedUrl: url };
+  return { body: res.body, status: res.status, resolvedUrl: url, ...(res.lastModified ? { lastModified: res.lastModified } : {}) };
 }

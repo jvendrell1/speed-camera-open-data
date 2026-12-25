@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
-import { parsePamplona } from '../src/adapters/esPamplona.js';
+import { parsePamplona } from '../src/feeds/registry.js';
 
 // Synthetic fixture (see fixtures/README.md).
 const body = readFileSync(new URL('./fixtures/es_pamplona_SYNTHETIC.geojson', import.meta.url), 'utf8');

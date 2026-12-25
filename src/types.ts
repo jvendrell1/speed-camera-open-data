@@ -72,4 +72,9 @@ export interface AdapterResult {
   rejected: RejectedRecord[];
   /** Valid records deliberately left out of scope (e.g. overseas territories), with a reason. */
   excluded?: RejectedRecord[];
+  /**
+   * Signs the publisher changed the file's layout (schema drift), such as a described field
+   * that is no longer in the data. The records are still read; a person should look.
+   */
+  warnings?: string[];
 }

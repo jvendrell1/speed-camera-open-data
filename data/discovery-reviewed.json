@@ -1,0 +1,341 @@
+{
+ "description": "Catalogue datasets already looked at by a person. The weekly discovery search lists only datasets not in here.",
+ "reviewed": [
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-dataset-espanol-para-clasificacion-automatica-de-procesos-de-deformacion-terrestre-traduccion-automatica",
+   "title": "Dataset Español para Clasificación Automática de Procesos de Deformación Terrestre (Traducción automática)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e05068001-datos-de-radares",
+   "title": "Datos de radares",
+   "note": "not usable: AEMET weather radar",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e00003301-catalogo-industria-espanola-de-defensa-sexta-edicion-armamento-y-municion",
+   "title": "Catálogo industria española de Defensa. Sexta edición - Armamento y Munición",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e00003301-catalogo-industria-espanola-de-defensa-sexta-edicion-terrestre",
+   "title": "Catálogo industria española de Defensa. Sexta edición - Terrestre",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e00003301-catalogo-industria-espanola-de-defensa-sexta-edicion-electronica-y-comunicaciones-tic",
+   "title": "Catálogo industria española de Defensa. Sexta edición - Electrónica y Comunicaciones TIC",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e00003301-catalogo-industria-espanola-de-defensa-sexta-edicion-consultoria-e-ingenieria",
+   "title": "Catálogo industria española de Defensa. Sexta edición - Consultoría e Ingeniería",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e00003301-catalogo-industria-espanola-de-defensa-sexta-edicion-aeroespacial",
+   "title": "Catálogo industria española de Defensa. Sexta edición - Aeroespacial",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e00003301-catalogo-industria-espanola-de-defensa-sexta-edicion-logistica-auxiliar",
+   "title": "Catálogo industria española de Defensa. Sexta edición - Logística Auxiliar",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-definiciones-para-variables-de-ensayo-principales-protocolo-de-estudio-para-un-ensayo-clinico-aleatorizado-para-evaluar-7-versus-14-dias-de-tratamiento-para-las-infecciones-del-torrente-sanguineo-pseudomonas-aeruginosa-ensayo-shat-2-traduccion-automatica",
+   "title": "Definiciones para variables de ensayo principales. Protocolo de estudio para un ensayo clínico aleatorizado para evaluar 7 versus 14 días de tratamiento para las infecciones del torrente sanguíneo Pseudomonas aeruginosa (ensayo SHAT-2) (Traducción automática)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "a05003423-poblacion-de-18-y-mas-anos-que-no-tiene-instalada-en-su-telefono-movil-la-aplicacion-radar-covid-segun-motivos-por-comarcas-de-canarias-2020",
+   "title": "Población de 18 y más años que no tiene instalada en su teléfono móvil la aplicación Radar COVID según motivos por comarcas de Canarias. 2020",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "a05003423-poblacion-de-18-y-mas-anos-que-no-tiene-instalada-en-su-telefono-movil-la-aplicacion-radar-covid-segun-motivos-sexos-y-grupos-de-edad-canarias-2020",
+   "title": "Población de 18 y más años que no tiene instalada en su teléfono móvil la aplicación Radar COVID según motivos, sexos y grupos de edad. Canarias. 2020",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "a05003423-poblacion-de-18-y-mas-anos-segun-tiene-instalada-en-su-telefono-movil-la-aplicacion-radar-covid-por-comarcas-de-canarias-2020",
+   "title": "Población de 18 y más años según tiene instalada en su teléfono móvil la aplicación Radar COVID por comarcas de Canarias. 2020",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "a05003423-poblacion-de-18-y-mas-anos-segun-tiene-instalada-en-su-telefono-movil-la-aplicacion-radar-covid-sexos-y-grupos-de-edad-canarias-2020",
+   "title": "Población de 18 y más años según tiene instalada en su teléfono móvil la aplicación Radar COVID, sexos y grupos de edad. Canarias. 2020",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "l01280148-seguridad-ciudadana-campana-dgt-control-de-velocidad-2015",
+   "title": "Seguridad ciudadana. Campaña DGT control de velocidad. 2015",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "l01380380-foto-rojo1",
+   "title": "Foto Rojo",
+   "note": "not usable: portal in maintenance, data from 2019",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "a09002970-radares-fijos-de-cataluna",
+   "title": "Radares fijos de Cataluña",
+   "note": "in registry (es_cat_sct)",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "l01290672-foto-rojo",
+   "title": "Foto Rojo",
+   "note": "in registry (es_malaga_red_light)",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "l01280796-trafico-semaforos-con-control-foto-rojo1",
+   "title": "Tráfico. Semáforos con control foto-rojo",
+   "note": "in registry (es_mad_red_light)",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "l01280796-trafico-velocidad-media-diaria-anual-por-tramos",
+   "title": "Tráfico. Velocidad media diaria anual por tramos",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "l01280796-radares1",
+   "title": "Radares",
+   "note": "in registry (es_mad_city)",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "e00003301-catalogo-industria-espanola-de-defensa-sexta-edicion-naval",
+   "title": "Catálogo industria española de Defensa. Sexta edición - Naval",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-lista-de-centros-participantes-protocolo-de-estudio-para-un-ensayo-clinico-aleatorizado-para-evaluar-7-versus-14-dias-de-tratamiento-para-las-infecciones-del-torrente-sanguineo-pseudomonas-aeruginosa-ensayo-shat-2-traduccion-automatica",
+   "title": "Lista de centros participantes. Protocolo de estudio para un ensayo clínico aleatorizado para evaluar 7 versus 14 días de tratamiento para las infecciones del torrente sanguíneo Pseudomonas aeruginosa (ensayo SHAT-2) (Traducción automática)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-estimaciones-de-contenido-de-humedad-de-combustible-en-vivo-en-los-ee-uu-occidentales-mediante-sinergia-radiometer-radar-lidar-traduccion-automatica",
+   "title": "Estimaciones de contenido de humedad de combustible en vivo en los EE.UU. occidentales mediante sinergia radiometer-radar-lidar (Traducción automática)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-protocolo-de-estudio-de-longitud-completa-espanol-protocolo-de-estudio-para-un-ensayo-clinico-aleatorizado-para-evaluar-7-versus-14-dias-de-tratamiento-para-las-infecciones-del-torrente-sanguineo-pseudomonas-aeruginosa-ensayo-shat-2-traduccion-automatica-full-length-study-protocol-spa",
+   "title": "Protocolo de estudio de longitud completa (español). Protocolo de estudio para un ensayo clínico aleatorizado para evaluar 7 versus 14 días de tratamiento para las infecciones del torrente sanguíneo Pseudomonas aeruginosa (ensayo SHAT-2) (Traducción automática) | Full-length study protocol (Spanish). Study protocol for a randomized clinical trial to assess 7 versus 14-days of treatment for Pseudomonas aeruginosa bloodstream infections (SHORTEN-2 trial)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-resultados-de-la-encuesta-entre-los-centros-participantes-sobre-rutinas-diagnosticas-y-clinicas-para-la-gestion-de-bsi-pa-traduccion-automatica",
+   "title": "Resultados de la encuesta entre los centros participantes sobre rutinas diagnósticas y clínicas para la gestión de BSI-PA (Traducción automática)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-protocolo-de-estudio-de-longitud-completa-ingles-protocolo-de-estudio-para-un-ensayo-clinico-aleatorizado-para-evaluar-7-versus-14-dias-de-tratamiento-para-las-infecciones-del-torrente-sanguineo-pseudomonas-aeruginosa-ensayo-shat-2-traduccion-automatica",
+   "title": "Protocolo de estudio de longitud completa (inglés). Protocolo de estudio para un ensayo clínico aleatorizado para evaluar 7 versus 14 días de tratamiento para las infecciones del torrente sanguíneo Pseudomonas aeruginosa (ensayo SHAT-2) (Traducción automática)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "datos.gob.es",
+   "id": "ea0041268-material-suplementario-para-potencial-de-energia-geotermica-de-baja-inhalacion-para-degradar-contaminantes-organicos-de-creciente-preocupacion-en-las-aguas-subterraneas-urbanas-traduccion-automatica",
+   "title": "Material suplementario para: Potencial de energía geotérmica de baja inhalación para degradar contaminantes orgánicos de creciente preocupación en las aguas subterráneas urbanas (Traducción automática)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "re3y-fftf",
+   "title": "Radars fixos de Catalunya",
+   "note": "in registry (es_cat_sct)",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "kn6s-hhtn",
+   "title": "Volumi Radar Bormio - 14-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "6kug-4h8m",
+   "title": "Volumi Radar Bormio - 08-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "bagq-3aea",
+   "title": "Volumi Radar Bormio - 22-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "r7bj-zt7f",
+   "title": "Volumi Radar Bormio - 13-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "xkpw-mi4p",
+   "title": "Volumi Radar Bormio - 12-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "jnfg-u23a",
+   "title": "Volumi Radar Bormio - 21-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "rx6d-w2zd",
+   "title": "Volumi Radar Bormio - 09-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "sa9x-xd8w",
+   "title": "Volumi Radar Bormio - 19-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "3g92-yta4",
+   "title": "Volumi Radar Bormio - 10-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "62k8-bz7u",
+   "title": "Volumi Radar Bormio - 06-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "s3wx-57gc",
+   "title": "Volumi Radar Bormio - 07-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "2ccw-mdfa",
+   "title": "Volumi Radar Bormio - 17-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "4n56-e6ed",
+   "title": "Volumi Radar Bormio - 16-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "we4u-7uj5",
+   "title": "Volumi Radar Bormio - 20-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "tyxd-cpe4",
+   "title": "Volumi Radar Bormio - 15-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "w88n-wsjb",
+   "title": "Volumi Radar Bormio - 11-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "r8h2-e7y6",
+   "title": "Volumi Radar Bormio - 18-02-2026",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Generalitat de Catalunya",
+   "id": "cywt-i78c",
+   "title": "Relació de llocs de treball del personal funcionari dels departaments de l’Administració de la Generalitat de Catalunya",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Junta de Andalucía",
+   "id": "zonas-inundadas-en-la-cuenca-del-guadalquivir-diciembre-2010-terrasar-x",
+   "title": "Zonas inundadas en la Cuenca del Guadalquivir, diciembre 2010 (TerraSAR-X)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  },
+  {
+   "catalogue": "Junta de Andalucía",
+   "id": "zonas-inundadas-en-las-cuencas-del-guadalquivir-y-guadalete-febrero-marzo-2010-terrasar-x",
+   "title": "Zonas inundadas en las Cuencas del Guadalquivir y Guadalete, febrero-marzo 2010 (TerraSAR-X)",
+   "note": "not camera positions",
+   "reviewed": "2026-12-25"
+  }
+ ]
+}

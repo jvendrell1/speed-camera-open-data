@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
-import { parseMadCity } from '../src/adapters/esMadCity.js';
+import { parseMadCity } from '../src/feeds/registry.js';
 
 // Synthetic fixture (see fixtures/README.md).
 const csv = readFileSync(new URL('./fixtures/es_mad_city_SYNTHETIC.csv', import.meta.url), 'utf8');
