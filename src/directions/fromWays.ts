@@ -76,3 +76,53 @@ export function inferHeading(point: { lat: number; lon: number }, ways: readonly
   if (bestTwoWay <= best.d + 3) return null;
   return { heading: Math.round(best.bearing), wayId: best.way.id, distance: Math.round(best.d * 10) / 10 };
 }
+
+export type RoadKind = 'single' | 'dual';
+
+export interface Snap {
+  /** Nearest point on a drivable road, [lat, lon]. */
+  point: [number, number];
+  /** Distance from the published position to that point, metres. */
+  offset: number;
+  /**
+   * `dual`: one carriageway of a divided road (a one-way main road that is not a roundabout or
+   * a slip road): the other direction runs on a separate carriageway. `single`: anything else.
+   */
+  road: RoadKind;
+  highway: string;
+  wayId: number;
+}
+
+const MAIN = /^(motorway|trunk|primary|secondary|tertiary)$/;
+
+/** Nearest drivable road within `maxDistance` metres, with the road kind there. */
+export function snapToRoad(point: { lat: number; lon: number }, ways: readonly OsmWay[], maxDistance = 300): Snap | null {
+  const p: [number, number] = [point.lat, point.lon];
+  let best: { d: number; at: [number, number]; way: OsmWay } | null = null;
+  for (const w of ways) {
+    if (!w.tags.highway || !ROAD.test(w.tags.highway)) continue;
+    for (let i = 0; i + 1 < w.coords.length; i++) {
+      const a = w.coords[i]!;
+      const b = w.coords[i + 1]!;
+      const [ax, ay] = local(p, a);
+      const [bx, by] = local(p, b);
+      const dx = bx - ax;
+      const dy = by - ay;
+      const len2 = dx * dx + dy * dy;
+      const t = len2 > 0 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2)) : 0;
+      const d = Math.hypot(ax + t * dx, ay + t * dy);
+      if (d <= maxDistance && (!best || d < best.d))
+        best = { d, at: [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])], way: w };
+    }
+  }
+  if (!best) return null;
+  const hw = best.way.tags.highway!;
+  const dual = onewayDirection(best.way.tags) !== 0 && MAIN.test(hw) && best.way.tags.junction !== 'roundabout';
+  return {
+    point: [Math.round(best.at[0] * 1e6) / 1e6, Math.round(best.at[1] * 1e6) / 1e6],
+    offset: Math.round(best.d * 10) / 10,
+    road: dual ? 'dual' : 'single',
+    highway: hw,
+    wayId: best.way.id,
+  };
+}
