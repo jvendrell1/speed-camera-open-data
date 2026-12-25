@@ -12,6 +12,13 @@ export interface SourceInfo {
   output: string;
   /** Caveats users of the data should know. */
   notes?: string;
+  /**
+   * The licence requires adaptations to be shared under the same terms (CC BY-SA, GFDL):
+   * its data file carries its own licence note under data/ and is never merged with others.
+   */
+  shareAlike?: boolean;
+  /** Licence note shipped next to the data file, for share-alike sources. */
+  licenceFile?: string;
 }
 
 export const ES_DGT: SourceInfo = {
@@ -83,6 +90,68 @@ export const ES_PAMPLONA: SourceInfo = {
   notes: 'Fixed speed camera housings; the city may rotate cameras between them. No direction or limit is published.',
 };
 
+export const ES_MALAGA_RED_LIGHT: SourceInfo = {
+  id: 'es_malaga_red_light',
+  country: 'ES',
+  publisher: 'Ayuntamiento de Málaga',
+  dataset: 'Foto-rojo (datosabiertos.malaga.eu)',
+  url: 'https://datosabiertos.malaga.eu/recursos/transporte/trafico/da_transporteFotoRojo-4326.geojson',
+  licence: 'CC BY-SA 4.0',
+  licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  attribution: 'Contains data from Ayuntamiento de Málaga (datosabiertos.malaga.eu), CC BY-SA 4.0',
+  output: 'es-malaga-red-light.geojson',
+  notes:
+    'Red-light cameras. The portal lists both CC BY 4.0 and CC BY-SA 4.0 for this dataset; the stricter CC BY-SA 4.0 is applied. ' +
+    'The direction is only given as text and kept as direction_name.',
+  shareAlike: true,
+  licenceFile: 'LICENSE-es-malaga-red-light.md',
+};
+
+export const ES_DONOSTIA: SourceInfo = {
+  id: 'es_donostia_city',
+  country: 'ES',
+  publisher: 'Ayuntamiento de Donostia / San Sebastián',
+  dataset: 'Servicio de mapas web de transporte, capa «Radarra» (datos.gob.es l01200697)',
+  url: 'https://www.donostia.eus/geozerbitzuak/rest/services/ext/GARRAIOA/MapServer/41/query?where=1%3D1&outFields=*&outSR=4326&f=geojson',
+  licence: 'CC BY-SA 3.0',
+  licenceUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+  attribution: 'Contains data from Ayuntamiento de Donostia / San Sebastián, CC BY-SA 3.0',
+  output: 'es-donostia-city.geojson',
+  notes: 'Fixed speed cameras with their speed limit. Read as GeoJSON from the map service the dataset publishes.',
+  shareAlike: true,
+  licenceFile: 'LICENSE-es-donostia-city.md',
+};
+
+export const ES_SALAMANCA_FIXED: SourceInfo = {
+  id: 'es_salamanca_fixed',
+  country: 'ES',
+  publisher: 'Ayuntamiento de Salamanca',
+  dataset: 'Radares fijos (opendata.aytosalamanca.es)',
+  url: 'https://ide.aytosalamanca.es/geoserver/ide_salamanca_tic/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ide_salamanca_tic%3ARadares_Fijos&outputFormat=application%2Fjson&srsName=EPSG%3A4326',
+  licence: 'GNU Free Documentation License',
+  licenceUrl: 'https://www.gnu.org/licenses/fdl-1.3.html',
+  attribution: 'Contains data from Ayuntamiento de Salamanca (opendata.aytosalamanca.es), GNU Free Documentation License',
+  output: 'es-salamanca-fixed.geojson',
+  notes: 'Fixed speed cameras with their speed limit. The fields named Latitud/Longitud hold UTM metres; the geometry is used.',
+  shareAlike: true,
+  licenceFile: 'LICENSE-es-salamanca.md',
+};
+
+export const ES_SALAMANCA_SECTIONS: SourceInfo = {
+  id: 'es_salamanca_sections',
+  country: 'ES',
+  publisher: 'Ayuntamiento de Salamanca',
+  dataset: 'Radar de tramo (opendata.aytosalamanca.es)',
+  url: 'https://ide.aytosalamanca.es/geoserver/ide_salamanca_movilidad/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ide_salamanca_movilidad%3ARADAR_TRAMO&outputFormat=application%2Fjson&srsName=EPSG%3A4326',
+  licence: 'GNU Free Documentation License',
+  licenceUrl: 'https://www.gnu.org/licenses/fdl-1.3.html',
+  attribution: 'Contains data from Ayuntamiento de Salamanca (opendata.aytosalamanca.es), GNU Free Documentation License',
+  output: 'es-salamanca-sections.geojson',
+  notes: 'Average-speed sections as lines; the layer lists each section twice and repeats are dropped. No direction is published.',
+  shareAlike: true,
+  licenceFile: 'LICENSE-es-salamanca.md',
+};
+
 export const FR_INTERIEUR: SourceInfo = {
   id: 'fr_interieur_fixed',
   country: 'FR',
@@ -101,4 +170,4 @@ export const FR_INTERIEUR: SourceInfo = {
     'French law restricts how a driving aid may signal camera positions to drivers.',
 };
 
-export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY, ES_MAD_RED_LIGHT, ES_PAMPLONA, FR_INTERIEUR];
+export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY, ES_MAD_RED_LIGHT, ES_PAMPLONA, ES_MALAGA_RED_LIGHT, ES_DONOSTIA, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, FR_INTERIEUR];

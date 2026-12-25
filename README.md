@@ -8,6 +8,9 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | [`data/es-cat-sct.geojson`](data/es-cat-sct.geojson) | Spain, Catalonia (Servei Català de Trànsit): fixed cameras and average-speed sections |
 | [`data/es-mad-city.geojson`](data/es-mad-city.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): fixed cameras and average-speed sections |
 | [`data/es-mad-red-light.geojson`](data/es-mad-red-light.geojson) | Spain, city of Madrid (Ayuntamiento de Madrid): red-light cameras |
+| [`data/es-malaga-red-light.geojson`](data/es-malaga-red-light.geojson) | Spain, city of Málaga: red-light cameras (**CC BY-SA 4.0**, see [licence note](data/LICENSE-es-malaga-red-light.md)) |
+| [`data/es-donostia-city.geojson`](data/es-donostia-city.geojson) | Spain, city of Donostia / San Sebastián: fixed cameras with limits (**CC BY-SA 3.0**, see [licence note](data/LICENSE-es-donostia-city.md)) |
+| [`data/es-salamanca-fixed.geojson`](data/es-salamanca-fixed.geojson), [`data/es-salamanca-sections.geojson`](data/es-salamanca-sections.geojson) | Spain, city of Salamanca: fixed cameras and average-speed sections, with limits (**GNU FDL**, see [licence note](data/LICENSE-es-salamanca.md)) |
 | [`data/fr-radars.geojson`](data/fr-radars.geojson) | Metropolitan France (Ministère de l'Intérieur): speed, average-speed, red-light and level-crossing cameras |
 | [`data/es-directions.geojson`](data/es-directions.geojson) | Spain: direction of travel enforced by fixed cameras, where derivable from OpenStreetMap (**ODbL**, © OpenStreetMap contributors, see [licence note](data/LICENSE-es-directions.md)) |
 | [`data/manifest.json`](data/manifest.json) | Per source: publisher, source URL, licence, attribution, fetch time, publication time, record counts and rejected records |
@@ -21,6 +24,9 @@ Official, openly licensed data on **speed camera locations**, normalised to GeoJ
 | Spain (Madrid city) | Ayuntamiento de Madrid | [Radares fijos y móviles](https://datos.madrid.es/dataset/300049-0-radares-fijos-moviles) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Not stated | ✅ Published |
 | Spain (Madrid city) | Ayuntamiento de Madrid | [Semáforos con control foto-rojo](https://datos.madrid.es/dataset/205193-0-semaforos-foto-rojo) (red-light cameras) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Yearly | ✅ Published |
 | Spain (Pamplona city) | Ayuntamiento de Pamplona | [Control de tráfico: cinemómetros](https://datosabiertos.navarra.es/dataset/spapamplona_segu_pto_cinemometro) (read from the city's [WFS](https://sig.pamplona.es/ogc/wfs)) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Not stated | ⏸ Paused: the city's server does not answer cloud hosts; the adapter is kept |
+| Spain (Málaga city) | Ayuntamiento de Málaga | [Foto-rojo](https://datosabiertos.malaga.eu/dataset/foto-rojo) (red-light cameras) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (the portal also lists CC BY 4.0; the stricter applies) | Not stated | ✅ Published |
+| Spain (Donostia / San Sebastián) | Ayuntamiento de Donostia | Map service «Radarra» ([datos.gob.es](https://datos.gob.es/es/catalogo/l01200697-servicio-de-mapas-web-de-transporte-de-donostia1)) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Not stated | ✅ Published |
+| Spain (Salamanca city) | Ayuntamiento de Salamanca | [Radares fijos](https://opendata.aytosalamanca.es/datosabiertos/catalogo/dataset/radares-fijos) (fixed cameras and sections, from the city's WFS) | GNU Free Documentation License | Not stated | ✅ Published |
 | France (metropolitan) | Ministère de l'Intérieur | [Liste des radars fixes en France](https://www.data.gouv.fr/datasets/liste-des-radars-fixes-en-france) (CSV; the newest file is found through the data.gouv.fr API) | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) | About once a year; checked every 6 h | ✅ Published |
 
 Only openly licensed sources are included. French overseas territories are left out for now; their records are counted in the manifest's `excluded`. **Portugal** and the **Basque Country** are intentionally excluded until their reuse terms are confirmed in writing. Other Spanish regional and municipal open datasets may be added later. Source-specific caveats are in the `notes` field of the manifest.
@@ -93,6 +99,12 @@ When you use the data, credit the original publishers. The required attributions
 
 > Contains data from Ayuntamiento de Pamplona, CC BY 4.0
 
+> Contains data from Ayuntamiento de Málaga (datosabiertos.malaga.eu), CC BY-SA 4.0
+
+> Contains data from Ayuntamiento de Donostia / San Sebastián, CC BY-SA 3.0
+
+> Contains data from Ayuntamiento de Salamanca (opendata.aytosalamanca.es), GNU Free Documentation License
+
 > Ministère de l'Intérieur, Liste des radars fixes en France (data.gouv.fr), Licence Ouverte 2.0, with the date of the last update given in the manifest's `publicationTime`
 
 The Catalan licence also asks reusers not to alter or distort the information and to state its last update date. This repository keeps the original values in `original`; the publisher's file states no update date, so the manifest gives the fetch time instead.
@@ -106,7 +118,7 @@ This is an **unofficial redistribution** of official open data. It may be outdat
 ## Licence
 
 - **Code:** [MIT](LICENSE).
-- **Data:** each source keeps its original licence (see the table above and the manifest).
+- **Data:** each source keeps its original licence (see the table above and the manifest). Share-alike sources (Málaga, Donostia, Salamanca) are kept in their own files, each with a licence note in `data/`, and are never merged with other data; adaptations of those files must keep the same licence.
 
 ## Camera directions (Spain)
 

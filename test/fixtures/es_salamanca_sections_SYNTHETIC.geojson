@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":"RADAR_TRAMO.1","geometry":{"type":"LineString","coordinates":[[-5.69108462,40.95486928],[-5.68603896,40.95491575]]},"properties":{"fid":1,"VMAX":30}},
+{"type":"Feature","id":"RADAR_TRAMO.2","geometry":{"type":"LineString","coordinates":[[-5.68286491,40.96529924],[-5.6855,40.9640],[-5.68927198,40.96214545]]},"properties":{"fid":2,"VMAX":30}},
+{"type":"Feature","id":"RADAR_TRAMO.3","geometry":{"type":"LineString","coordinates":[[-5.69108462,40.95486928],[-5.68603896,40.95491575]]},"properties":{"fid":3,"VMAX":30}}
+]}
