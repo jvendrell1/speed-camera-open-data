@@ -31,7 +31,7 @@ import { inferHeading, onewayDirection, snapToRoad, type OsmWay } from './fromWa
 const DATA_DIR = new URL('../../data/', import.meta.url);
 // Share-alike sources (CC BY-SA, GFDL) are left out so that these ODbL files mix no
 // share-alike data.
-const SOURCES = ['es-dgt', 'es-cat-sct', 'es-mad-city', 'es-mad-red-light'];
+const SOURCES = ['es-dgt', 'es-cat-sct', 'es-mad-city', 'es-mad-red-light', 'es-bcn-city', 'es-lleida-city'];
 /** Keep OSM nodes this close to a camera: long road segments need their far end too. */
 const KEEP_RADIUS_M = 600;
 const CELL = 0.01; // degrees, ~1.1 km

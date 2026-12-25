@@ -152,6 +152,35 @@ export const ES_SALAMANCA_SECTIONS: SourceInfo = {
   licenceFile: 'LICENSE-es-salamanca.md',
 };
 
+export const ES_BCN_CITY: SourceInfo = {
+  id: 'es_bcn_city',
+  country: 'ES',
+  publisher: 'Ajuntament de Barcelona',
+  dataset: 'Infraestructures: inventari de semàfors (opendata-ajuntament.barcelona.cat), elements de càmera',
+  url: 'https://opendata-ajuntament.barcelona.cat/data/dataset/802c9d1b-11d5-4f74-a319-0fcf23b96d56/resource/20bd3dd1-efb0-490e-acd1-c7d0be170419/download',
+  licence: 'CC BY 4.0',
+  licenceUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  attribution: 'Contains data from Ajuntament de Barcelona (opendata-ajuntament.barcelona.cat), CC BY 4.0',
+  output: 'es-bcn-city.geojson',
+  notes:
+    'From the traffic-light inventory: CamFotoControl (red-light camera), RadarCabina (ronda speed cabin) and RadarCiutat30 ' +
+    '(Ciutat 30 speed radar). The inventory lists each piece of hardware, so elements of the same type within 40 m are one site. ' +
+    'It has no active flag and cabins can stand empty; no direction or limit is published.',
+};
+
+export const ES_LLEIDA_CITY: SourceInfo = {
+  id: 'es_lleida_city',
+  country: 'ES',
+  publisher: 'Ajuntament de Lleida',
+  dataset: 'Mapa dels semàfors vermells i radars de Lleida (dadesobertes.seu-e.cat)',
+  url: 'https://services-eu1.arcgis.com/b3xvlitgAlvZlUNZ/arcgis/rest/services/Semafors_foto_Senyals_i_Radars/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson',
+  licence: 'CC0 1.0',
+  licenceUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  attribution: 'Ajuntament de Lleida (dadesobertes.seu-e.cat), CC0',
+  output: 'es-lleida-city.geojson',
+  notes: 'Red-light cameras and speed radars; the warning signs in the same layer are left out, and inactive devices are excluded.',
+};
+
 export const FR_INTERIEUR: SourceInfo = {
   id: 'fr_interieur_fixed',
   country: 'FR',
@@ -170,4 +199,4 @@ export const FR_INTERIEUR: SourceInfo = {
     'French law restricts how a driving aid may signal camera positions to drivers.',
 };
 
-export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY, ES_MAD_RED_LIGHT, ES_PAMPLONA, ES_MALAGA_RED_LIGHT, ES_DONOSTIA, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, FR_INTERIEUR];
+export const SOURCES: readonly SourceInfo[] = [ES_DGT, ES_CAT_SCT, ES_MAD_CITY, ES_MAD_RED_LIGHT, ES_PAMPLONA, ES_MALAGA_RED_LIGHT, ES_DONOSTIA, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, ES_BCN_CITY, ES_LLEIDA_CITY, FR_INTERIEUR];

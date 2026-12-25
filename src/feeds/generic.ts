@@ -60,6 +60,17 @@ export interface FeedSpec {
   original: 'raw' | 'text';
   /** Always return an `excluded` list (empty when nothing was excluded). */
   listExcluded?: boolean;
+  /**
+   * The feed is a wider inventory (traffic lights, signs): rows whose type matches no rule are
+   * not cameras and are skipped without a record.
+   */
+  onlyTypes?: boolean;
+  /**
+   * One record per piece of hardware (camera, flash, controller): records of the same type
+   * this close together, in metres, are one site. The site keeps the first record's id and
+   * fields, sits at the members' mean position, and lists every member in original.merged_ids.
+   */
+  mergeWithin?: number;
 }
 
 type Row = Record<string, unknown>;
@@ -168,6 +179,13 @@ export function parseFeed(sourceId: string, spec: FeedSpec, body: string): Adapt
       if (id) break;
     }
     if (!id) continue;
+
+    if (spec.onlyTypes && 'field' in spec.type) {
+      const lower = text(val(row, spec.type.field)).toLowerCase();
+      const upperCode = lower.toUpperCase();
+      const up = spec.type.upperCase === true;
+      if (!spec.type.rules.some((r) => (r.equals !== undefined ? (up ? upperCode === r.equals : lower === r.equals) : lower.includes(r.includes!)))) continue;
+    }
 
     if (spec.keepIf && text(val(row, spec.keepIf.field)) !== spec.keepIf.equals) {
       exclude(id, spec.keepIf.reason);
@@ -311,5 +329,27 @@ export function parseFeed(sourceId: string, spec: FeedSpec, body: string): Adapt
     }
     result.radars.push(radar);
   }
+  if (spec.mergeWithin) result.radars = mergeNearby(result.radars, spec.mergeWithin);
   return result;
+}
+
+/** Group records of the same type within `metres` of a group's first record into one site. */
+function mergeNearby(radars: Radar[], metres: number): Radar[] {
+  const groups: Radar[][] = [];
+  for (const r of radars) {
+    const g = groups.find((m) => m[0]!.type === r.type && haversineM(m[0]!.point, r.point) <= metres);
+    if (g) g.push(r);
+    else groups.push([r]);
+  }
+  return groups.map((m) => {
+    const first = m[0]!;
+    if (m.length === 1) return first;
+    const lat = m.reduce((a, r) => a + r.point.lat, 0) / m.length;
+    const lon = m.reduce((a, r) => a + r.point.lon, 0) / m.length;
+    return {
+      ...first,
+      point: { lat: Math.round(lat * 1e7) / 1e7, lon: Math.round(lon * 1e7) / 1e7 },
+      original: { ...(first.original ?? {}), merged_ids: m.map((r) => r.sourceRecordId).join(',') },
+    };
+  });
 }

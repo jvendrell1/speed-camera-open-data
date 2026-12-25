@@ -56,6 +56,8 @@ export interface Radar {
    * licence asks that the content not be altered. Normalised fields are derived from these.
    */
   original?: Record<string, string>;
+  /** Set when a published value was corrected (what and why); `original` keeps the published values. */
+  correction?: string;
 }
 
 export interface RejectedRecord {

@@ -21,11 +21,13 @@ jobs:
       - run: npm ci
       # Streams the Geofabrik Spain and Canary Islands extracts (about 1.5 GB); nothing large is stored.
       - run: npm run build-directions
+      # Barcelona camera-fine locations (CC BY 4.0), the evidence that a city camera works.
+      - run: npm run build-evidence
       - name: Commit if changed
         run: |
-          if git diff --quiet -- data/es-directions.geojson && git diff --quiet -- data/es-snap.geojson && [ -z "$(git ls-files --others --exclude-standard data/es-snap.geojson)" ]; then echo "no change"; exit 0; fi
+          if git diff --quiet -- data/es-directions.geojson && git diff --quiet -- data/es-snap.geojson data/es-bcn-fine-locations.geojson && [ -z "$(git ls-files --others --exclude-standard data/es-snap.geojson data/es-bcn-fine-locations.geojson)" ]; then echo "no change"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/es-directions.geojson data/es-snap.geojson
+          git add data/es-directions.geojson data/es-snap.geojson data/es-bcn-fine-locations.geojson
           git commit -m "Refresh camera directions and road positions from OpenStreetMap"
           git push
