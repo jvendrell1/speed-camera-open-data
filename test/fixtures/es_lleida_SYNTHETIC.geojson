@@ -1,0 +1,6 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","id":1,"geometry":{"type":"Point","coordinates":[0.631772447082107,41.6119031687699]},"properties":{"OBJECTID":1,"NOM":"Semàfor foto-vermell","ESTAT":"ACTIU","UBICACIO":"Avinguda Inventada amb Avinguda de Prova","VELOCITAT":null,"ALTRES":"Semàfor"}},
+{"type":"Feature","id":7,"geometry":{"type":"Point","coordinates":[0.618398,41.607131]},"properties":{"OBJECTID":7,"NOM":"Radar control velocitat","ESTAT":"ACTIU","UBICACIO":"Carretera inventada","VELOCITAT":"50","ALTRES":null}},
+{"type":"Feature","id":8,"geometry":{"type":"Point","coordinates":[0.62,41.61]},"properties":{"OBJECTID":8,"NOM":"Radar control velocitat","ESTAT":"NO_ACTIU","UBICACIO":"Carrer de prova","VELOCITAT":null,"ALTRES":null}},
+{"type":"Feature","id":9,"geometry":{"type":"Point","coordinates":[0.625,41.615]},"properties":{"OBJECTID":9,"NOM":"Senyal radar pròxim","ESTAT":"ACTIU","UBICACIO":"Carrer del senyal","VELOCITAT":null,"ALTRES":null}}
+]}

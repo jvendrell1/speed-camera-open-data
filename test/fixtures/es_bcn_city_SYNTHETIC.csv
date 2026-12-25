@@ -1,0 +1,9 @@
+ID_Semafor,Codi_Semafor,Codi_Districte,Nom_Districte,Codi_Barri,Nom_Barri,Longitud,Latitud,X_ETRS89,Y_ETRS89,Data_Alta
+900001,ArmarioSim,,,,,2.0948962,41.3755428,424312.672,4580842.381,1900/01/01
+900002,CamFotoControl,1,Districte Inventat,1,Barri Inventat,2.1701646,41.3751851,430606.511,4580739.706,2024/01/26
+900003,CamFotoControl,1,Districte Inventat,1,Barri Inventat,2.1702646,41.3752851,430614.866,4580750.787,2024/01/26
+900004,FotoControl,1,Districte Inventat,1,Barri Inventat,2.1701946,41.3751951,430609.0,4580741.0,2024/01/26
+900005,RadarCiutat30,2,Districte de Prova,7,Barri de Prova,2.1722744,41.3889292,430797.506,4582263.893,2023/04/01
+900006,RadarCabina,1,Districte Inventat,3,Barri Tercer,2.1903533,41.3841869,432304.109,4581723.088,2002/10/15
+900007,CamFotoControl,,,,,,,,,2024/01/26
+900008,RadarCabina,9,Fora,9,Fora,2.0,41.0,0,0,2002/10/15

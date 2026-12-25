@@ -51,6 +51,7 @@ export function toFeatureCollection(radars: readonly Radar[]): RadarFeatureColle
         device_type: r.deviceType ?? null,
         in_service_since: r.inServiceSince ?? null,
         original: r.original ?? null,
+        ...(r.correction ? { correction: r.correction } : {}),
       },
     };
   });

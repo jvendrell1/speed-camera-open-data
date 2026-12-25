@@ -1,6 +1,7 @@
 import { ES_CAT_SCT } from '../sources.js';
 import type { AdapterResult, LatLon, Radar } from '../types.js';
 import { utmToLatLon } from '../utm.js';
+import { SCT_COORDINATE_FIXES } from './esCatSctCorrections.js';
 
 /**
  * Adapter for the Servei Català de Trànsit fixed speed camera list (radars.txt).
@@ -54,8 +55,10 @@ export function parseCatSct(text: string): AdapterResult {
     seen.set(base, n);
     const id = n === 1 ? base : `${base}|${n}`;
 
-    const easting = decimal(x);
-    const northing = decimal(y);
+    // A known lost decimal point (see esCatSctCorrections.ts), for the row and its repeats.
+    const fix = SCT_COORDINATE_FIXES.find((f) => f.id === base);
+    const easting = fix ? fix.x : decimal(x);
+    const northing = fix ? fix.y : decimal(y);
     if (!via || easting === undefined || northing === undefined) {
       result.rejected.push({ sourceRecordId: id, reason: 'missing road or coordinates' });
       continue;
@@ -77,6 +80,7 @@ export function parseCatSct(text: string): AdapterResult {
       province: 'CATALUNYA',
       original: { Via: via, PK: pk, Velocitat: velocitat, X: x, Y: y },
     };
+    if (fix) radar.correction = `decimal point restored in X and Y (published ${x} / ${y}); ${fix.check}`;
     if (range) {
       const from = decimal(range[1]!)!;
       const to = decimal(range[2]!)!;

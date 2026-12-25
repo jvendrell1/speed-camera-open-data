@@ -1,0 +1,299 @@
+{
+  "description": "Every official feed this repository reads: publisher, area, coverage, format, licence and refresh status. See src/feeds/registry.ts.",
+  "feeds": [
+    {
+      "id": "es_dgt_datex2",
+      "publisher": "Dirección General de Tráfico (DGT), Spain",
+      "dataset": "Radares fijos DGT (DATEX II PredefinedLocationsPublication), National Access Point",
+      "area": {
+        "country": "ES",
+        "region": "national roads"
+      },
+      "covers": [
+        "fixed",
+        "section"
+      ],
+      "format": "DATEX II XML",
+      "url": "https://nap.dgt.es/datex2/dgt/PredefinedLocationsPublication/radares/content.xml",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Dirección General de Tráfico (DGT), CC BY",
+      "shareAlike": false,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "custom",
+      "file": "data/es-dgt.geojson"
+    },
+    {
+      "id": "es_cat_sct",
+      "publisher": "Servei Català de Trànsit, Departament d'Interior i Seguretat Pública, Generalitat de Catalunya",
+      "dataset": "Radars fixos de Catalunya (re3y-fftf, Dades obertes de Catalunya)",
+      "area": {
+        "country": "ES",
+        "region": "Catalunya"
+      },
+      "covers": [
+        "fixed",
+        "section"
+      ],
+      "format": "fixed-width text",
+      "url": "https://transit.gencat.cat/web/.content/documents/seguretat_viaria/radars.txt",
+      "licence": "Llicència oberta d'ús d'informació - Catalunya",
+      "licenceUrl": "https://web.gencat.cat/ca/generalitat/dades-indicadors/dades-obertes/llicencies",
+      "attribution": "Generalitat de Catalunya. Departament d'Interior i Seguretat Pública. Servei Català de Trànsit",
+      "shareAlike": false,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "custom",
+      "file": "data/es-cat-sct.geojson"
+    },
+    {
+      "id": "es_mad_city",
+      "publisher": "Ayuntamiento de Madrid",
+      "dataset": "Radares fijos y móviles (300049-0-radares-fijos-moviles, datos.madrid.es)",
+      "area": {
+        "country": "ES",
+        "region": "Comunidad de Madrid",
+        "city": "Madrid"
+      },
+      "covers": [
+        "fixed",
+        "section"
+      ],
+      "format": "CSV",
+      "url": "https://datos.madrid.es/dataset/300049-0-radares-fijos-moviles/resource/300049-1-radares-fijos-moviles-csv/download/300049-1-radares-fijos-moviles-csv.csv",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0",
+      "shareAlike": false,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-mad-city.geojson"
+    },
+    {
+      "id": "es_mad_red_light",
+      "publisher": "Ayuntamiento de Madrid",
+      "dataset": "Semáforos con control foto-rojo (205193-0-semaforos-foto-rojo, datos.madrid.es)",
+      "area": {
+        "country": "ES",
+        "region": "Comunidad de Madrid",
+        "city": "Madrid"
+      },
+      "covers": [
+        "red_light"
+      ],
+      "format": "CSV",
+      "url": "https://datos.madrid.es/dataset/205193-0-semaforos-foto-rojo/resource/205193-1-semaforos-foto-rojo-csv/download/205193-1-semaforos-foto-rojo-csv.csv",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Ayuntamiento de Madrid (datos.madrid.es), CC BY 4.0",
+      "shareAlike": false,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-mad-red-light.geojson"
+    },
+    {
+      "id": "es_pamplona_city",
+      "publisher": "Ayuntamiento de Pamplona",
+      "dataset": "Control de tráfico: cinemómetros (SEGU_Pto_Cinemometro, via datosabiertos.navarra.es)",
+      "area": {
+        "country": "ES",
+        "region": "Navarra",
+        "city": "Pamplona"
+      },
+      "covers": [
+        "fixed"
+      ],
+      "format": "GeoJSON",
+      "url": "https://sig.pamplona.es/ogc/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=SEGU_Pto_Cinemometro&outputFormat=application/json&srsName=EPSG:4326",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Ayuntamiento de Pamplona, CC BY 4.0",
+      "shareAlike": false,
+      "refresh": {
+        "status": "paused",
+        "reason": "sig.pamplona.es does not answer cloud hosts (GitHub Actions, Railway)"
+      },
+      "reader": "generic",
+      "file": "data/es-pamplona-city.geojson"
+    },
+    {
+      "id": "es_malaga_red_light",
+      "publisher": "Ayuntamiento de Málaga",
+      "dataset": "Foto-rojo (datosabiertos.malaga.eu)",
+      "area": {
+        "country": "ES",
+        "region": "Andalucía",
+        "city": "Málaga"
+      },
+      "covers": [
+        "red_light"
+      ],
+      "format": "GeoJSON",
+      "url": "https://datosabiertos.malaga.eu/recursos/transporte/trafico/da_transporteFotoRojo-4326.geojson",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Contains data from Ayuntamiento de Málaga (datosabiertos.malaga.eu), CC BY-SA 4.0",
+      "shareAlike": true,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-malaga-red-light.geojson"
+    },
+    {
+      "id": "es_donostia_city",
+      "publisher": "Ayuntamiento de Donostia / San Sebastián",
+      "dataset": "Servicio de mapas web de transporte, capa «Radarra» (datos.gob.es l01200697)",
+      "area": {
+        "country": "ES",
+        "region": "Euskadi",
+        "city": "Donostia / San Sebastián"
+      },
+      "covers": [
+        "fixed"
+      ],
+      "format": "GeoJSON",
+      "url": "https://www.donostia.eus/geozerbitzuak/rest/services/ext/GARRAIOA/MapServer/41/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Contains data from Ayuntamiento de Donostia / San Sebastián, CC BY-SA 3.0",
+      "shareAlike": true,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-donostia-city.geojson"
+    },
+    {
+      "id": "es_salamanca_fixed",
+      "publisher": "Ayuntamiento de Salamanca",
+      "dataset": "Radares fijos (opendata.aytosalamanca.es)",
+      "area": {
+        "country": "ES",
+        "region": "Castilla y León",
+        "city": "Salamanca"
+      },
+      "covers": [
+        "fixed"
+      ],
+      "format": "GeoJSON",
+      "url": "https://ide.aytosalamanca.es/geoserver/ide_salamanca_tic/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ide_salamanca_tic%3ARadares_Fijos&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+      "licence": "GNU Free Documentation License",
+      "licenceUrl": "https://www.gnu.org/licenses/fdl-1.3.html",
+      "attribution": "Contains data from Ayuntamiento de Salamanca (opendata.aytosalamanca.es), GNU Free Documentation License",
+      "shareAlike": true,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-salamanca-fixed.geojson"
+    },
+    {
+      "id": "es_salamanca_sections",
+      "publisher": "Ayuntamiento de Salamanca",
+      "dataset": "Radar de tramo (opendata.aytosalamanca.es)",
+      "area": {
+        "country": "ES",
+        "region": "Castilla y León",
+        "city": "Salamanca"
+      },
+      "covers": [
+        "section"
+      ],
+      "format": "GeoJSON",
+      "url": "https://ide.aytosalamanca.es/geoserver/ide_salamanca_movilidad/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ide_salamanca_movilidad%3ARADAR_TRAMO&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+      "licence": "GNU Free Documentation License",
+      "licenceUrl": "https://www.gnu.org/licenses/fdl-1.3.html",
+      "attribution": "Contains data from Ayuntamiento de Salamanca (opendata.aytosalamanca.es), GNU Free Documentation License",
+      "shareAlike": true,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-salamanca-sections.geojson"
+    },
+    {
+      "id": "es_bcn_city",
+      "publisher": "Ajuntament de Barcelona",
+      "dataset": "Infraestructures: inventari de semàfors (opendata-ajuntament.barcelona.cat), elements de càmera",
+      "area": {
+        "country": "ES",
+        "region": "Catalunya",
+        "city": "Barcelona"
+      },
+      "covers": [
+        "red_light",
+        "fixed"
+      ],
+      "format": "CSV",
+      "url": "https://opendata-ajuntament.barcelona.cat/data/dataset/802c9d1b-11d5-4f74-a319-0fcf23b96d56/resource/20bd3dd1-efb0-490e-acd1-c7d0be170419/download",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains data from Ajuntament de Barcelona (opendata-ajuntament.barcelona.cat), CC BY 4.0",
+      "shareAlike": false,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-bcn-city.geojson"
+    },
+    {
+      "id": "es_lleida_city",
+      "publisher": "Ajuntament de Lleida",
+      "dataset": "Mapa dels semàfors vermells i radars de Lleida (dadesobertes.seu-e.cat)",
+      "area": {
+        "country": "ES",
+        "region": "Catalunya",
+        "city": "Lleida"
+      },
+      "covers": [
+        "red_light",
+        "fixed"
+      ],
+      "format": "GeoJSON",
+      "url": "https://services-eu1.arcgis.com/b3xvlitgAlvZlUNZ/arcgis/rest/services/Semafors_foto_Senyals_i_Radars/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Ajuntament de Lleida (dadesobertes.seu-e.cat), CC0",
+      "shareAlike": false,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/es-lleida-city.geojson"
+    },
+    {
+      "id": "fr_interieur_fixed",
+      "publisher": "Ministère de l'Intérieur, France",
+      "dataset": "Liste des radars fixes en France (data.gouv.fr)",
+      "area": {
+        "country": "FR",
+        "region": "metropolitan France"
+      },
+      "covers": [
+        "fixed",
+        "section",
+        "red_light",
+        "level_crossing"
+      ],
+      "format": "CSV",
+      "url": "https://www.data.gouv.fr/api/1/datasets/6712583387af110196942793/",
+      "licence": "Licence Ouverte / Open Licence 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "attribution": "Ministère de l'Intérieur, Liste des radars fixes en France (data.gouv.fr), Licence Ouverte 2.0",
+      "shareAlike": false,
+      "refresh": {
+        "status": "scheduled"
+      },
+      "reader": "generic",
+      "file": "data/fr-radars.geojson"
+    }
+  ]
+}

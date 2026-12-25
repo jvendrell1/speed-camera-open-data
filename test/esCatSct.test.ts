@@ -39,3 +39,29 @@ describe('Servei Català de Trànsit adapter', () => {
     expect(ids).toEqual(['X-4|18,5|430500,0000|4580000,0000', 'X-4|18,5|430500,0000|4580000,0000|2']);
   });
 });
+
+describe('known lost decimal points', () => {
+  const file = [
+    '(ETRS89)',
+    '',
+    'Via       PK              Velocitat X              Y',
+    'B-10      18,5            80        42552972       457695385',
+    'B-10      18,5            80        42552972       457695385',
+    'C-16      2,103-5,148     80        42617478       42412504',
+    '',
+  ].join('\n');
+  const r = parseCatSct(file);
+
+  it('restores the decimal point of a listed record (and its repeat), keeping the published values', () => {
+    expect(r.radars.map((x) => x.sourceRecordId)).toEqual(['B-10|18,5|42552972|457695385', 'B-10|18,5|42552972|457695385|2']);
+    const p = r.radars[0]!;
+    expect(p.point.lat).toBeCloseTo(41.3406, 3);
+    expect(p.point.lon).toBeCloseTo(2.1099, 3);
+    expect(p.original).toMatchObject({ X: '42552972', Y: '457695385' });
+    expect(p.correction).toMatch(/decimal point restored/);
+  });
+
+  it('leaves other invalid rows rejected', () => {
+    expect(r.rejected.map((x) => x.sourceRecordId)).toEqual(['C-16|2,103-5,148|42617478|42412504']);
+  });
+});

@@ -1203,6 +1203,88 @@
     },
     {
       "type": "Feature",
+      "id": "es_cat_sct:B-10|18,5|42552972|457695385",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1099258,
+          41.3406337
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_cat_sct",
+        "source_record_id": "B-10|18,5|42552972|457695385",
+        "enforcement_point": [
+          2.1099258,
+          41.3406337
+        ],
+        "section_length_m": null,
+        "road": "B-10",
+        "km": 18.5,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "CATALUNYA",
+        "road_category": null,
+        "speed_limit_kmh": 80,
+        "lane": null,
+        "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "Via": "B-10",
+          "PK": "18,5",
+          "Velocitat": "80",
+          "X": "42552972",
+          "Y": "457695385"
+        },
+        "correction": "decimal point restored in X and Y (published 42552972 / 457695385); 13 m from the B-10 (OpenStreetMap, 2026-12-25)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_cat_sct:B-10|18,5|42552972|457695385|2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1099258,
+          41.3406337
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_cat_sct",
+        "source_record_id": "B-10|18,5|42552972|457695385|2",
+        "enforcement_point": [
+          2.1099258,
+          41.3406337
+        ],
+        "section_length_m": null,
+        "road": "B-10",
+        "km": 18.5,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "CATALUNYA",
+        "road_category": null,
+        "speed_limit_kmh": 80,
+        "lane": null,
+        "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "Via": "B-10",
+          "PK": "18,5",
+          "Velocitat": "80",
+          "X": "42552972",
+          "Y": "457695385"
+        },
+        "correction": "decimal point restored in X and Y (published 42552972 / 457695385); 13 m from the B-10 (OpenStreetMap, 2026-12-25)"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "es_cat_sct:B-124|4,7|424093,9879|4604619,0056",
       "geometry": {
         "type": "Point",
@@ -3199,6 +3281,47 @@
           "X": "406181,7514",
           "Y": "4658812,4156"
         }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_cat_sct:C-17|33,546|43952336|461854323",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2729828,
+          41.7163881
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_cat_sct",
+        "source_record_id": "C-17|33,546|43952336|461854323",
+        "enforcement_point": [
+          2.2729828,
+          41.7163881
+        ],
+        "section_length_m": null,
+        "road": "C-17",
+        "km": 33.546,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "CATALUNYA",
+        "road_category": null,
+        "speed_limit_kmh": 80,
+        "lane": null,
+        "location_name": null,
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "Via": "C-17",
+          "PK": "33,546",
+          "Velocitat": "80",
+          "X": "43952336",
+          "Y": "461854323"
+        },
+        "correction": "decimal point restored in X and Y (published 43952336 / 461854323); 3 m from the C-17 (OpenStreetMap, 2026-12-25)"
       }
     },
     {

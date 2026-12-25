@@ -25,5 +25,5 @@ export { parseCsv, csvRecords } from './csv.js';
 export { utmToLatLon } from './utm.js';
 export { toFeatureCollection, type RadarFeature, type RadarFeatureCollection } from './geojson.js';
 export { checkRecordCount, MAX_DROP, type SafetyVerdict } from './safety.js';
-export { ES_CAT_SCT, ES_DGT, ES_MAD_CITY, ES_DONOSTIA, ES_MAD_RED_LIGHT, ES_MALAGA_RED_LIGHT, ES_PAMPLONA, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, FR_INTERIEUR, SOURCES, type SourceInfo } from './sources.js';
+export { ES_BCN_CITY, ES_LLEIDA_CITY, ES_CAT_SCT, ES_DGT, ES_MAD_CITY, ES_DONOSTIA, ES_MAD_RED_LIGHT, ES_MALAGA_RED_LIGHT, ES_PAMPLONA, ES_SALAMANCA_FIXED, ES_SALAMANCA_SECTIONS, FR_INTERIEUR, SOURCES, type SourceInfo } from './sources.js';
 export { haversineM } from './geo.js';

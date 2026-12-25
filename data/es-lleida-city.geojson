@@ -1,0 +1,349 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.631772447082107,
+          41.6119031687699
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_lleida_city",
+        "source_record_id": "1",
+        "enforcement_point": [
+          0.631772447082107,
+          41.6119031687699
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Avinguda de les Garrigues amb Avinguda Alacant",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "1",
+          "NOM": "Semàfor foto-vermell",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "Avinguda de les Garrigues amb Avinguda Alacant",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Semàfor"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.619636251538789,
+          41.6130875585146
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_lleida_city",
+        "source_record_id": "3",
+        "enforcement_point": [
+          0.619636251538789,
+          41.6130875585146
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Rambla d'Aragó amb carrer Canonge Brugulat",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "3",
+          "NOM": "Semàfor foto-vermell",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "Rambla d'Aragó amb carrer Canonge Brugulat",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Semàfor"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:404",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.618236727008464,
+          41.6213412001596
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_lleida_city",
+        "source_record_id": "404",
+        "enforcement_point": [
+          0.618236727008464,
+          41.6213412001596
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Avinguda d'Alcalde Rovira Roure, 28",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "404",
+          "NOM": "Semàfor foto-vermell",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "Avinguda d'Alcalde Rovira Roure, 28",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Senyal"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:407",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.622501105458978,
+          41.6202752600125
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_lleida_city",
+        "source_record_id": "407",
+        "enforcement_point": [
+          0.622501105458978,
+          41.6202752600125
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Avinguda de Prat de la Riba, 36",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "407",
+          "NOM": "Semàfor foto-vermell",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "Avinguda de Prat de la Riba, 36",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Senyal"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:410",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.613334507867248,
+          41.6166995183033
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_lleida_city",
+        "source_record_id": "410",
+        "enforcement_point": [
+          0.613334507867248,
+          41.6166995183033
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "GRAN PASSEIG DE RONDA (Carrefour)",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "410",
+          "NOM": "Radar control velocitat",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "GRAN PASSEIG DE RONDA (Carrefour)",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Radar"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.627731103688015,
+          41.6228068948276
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "red_light",
+        "source": "es_lleida_city",
+        "source_record_id": "5",
+        "enforcement_point": [
+          0.627731103688015,
+          41.6228068948276
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Carrer del Príncep de Viana amb Avinguda de Prat de la Riba",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "5",
+          "NOM": "Semàfor foto-vermell",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "Carrer del Príncep de Viana amb Avinguda de Prat de la Riba",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Semàfor"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.618398492627162,
+          41.6071305568059
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_lleida_city",
+        "source_record_id": "7",
+        "enforcement_point": [
+          0.618398492627162,
+          41.6071305568059
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "LL-11 amb carrer Joana Raspall",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "7",
+          "NOM": "Radar control velocitat",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "LL-11 amb carrer Joana Raspall",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Radar"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "es_lleida_city:9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.63714561146883,
+          41.6037403062908
+        ]
+      },
+      "properties": {
+        "country": "ES",
+        "type": "fixed",
+        "source": "es_lleida_city",
+        "source_record_id": "9",
+        "enforcement_point": [
+          0.63714561146883,
+          41.6037403062908
+        ],
+        "section_length_m": null,
+        "road": null,
+        "km": null,
+        "direction": "unknown",
+        "direction_name": null,
+        "province": "LLEIDA",
+        "road_category": null,
+        "speed_limit_kmh": null,
+        "lane": null,
+        "location_name": "Avinguda Miquel Batllori, 52",
+        "device_type": null,
+        "in_service_since": null,
+        "original": {
+          "OBJECTID": "9",
+          "NOM": "Radar control velocitat",
+          "ESTAT": "ACTIU",
+          "UBICACIO": "Avinguda Miquel Batllori, 52",
+          "OBSERVACIONS": "",
+          "URL": "",
+          "VELOCITAT": "",
+          "ALTRES": "Radar"
+        }
+      }
+    }
+  ]
+}
